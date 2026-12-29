@@ -1,0 +1,81 @@
+{
+ "columns": [
+  "xmm0:f",
+  "CF",
+  "ZF",
+  "PF",
+  "SF"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [Small]",
+   "1.5",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "comiss xmm0, [Large]",
+   "1.5",
+   "1",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "comiss xmm0, [Small]",
+   "1.5",
+   "0",
+   "1",
+   "0",
+   "0"
+  ],
+  [
+   "movss xmm0, [Large]",
+   "2.5",
+   "0",
+   "1",
+   "0",
+   "0"
+  ],
+  [
+   "ucomiss xmm0, [Small]",
+   "2.5",
+   "0",
+   "0",
+   "0",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff702041458 <main+8>:\tcomiss xmm0,DWORD PTR [rip+0x1ba5]        # 0x7ff702043004 <Large>\n"
+  ],
+  [
+   "info registers eflags",
+   "eflags         0x206               [ PF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eflags",
+   "eflags         0x203               [ CF IF ]\n"
+  ]
+ ]
+}

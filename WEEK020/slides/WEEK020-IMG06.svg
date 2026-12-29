@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">What fits</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 20: Numbers Below Zero: Two's Complement, movsx and movzx</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">There is one number more below zero than above, because 0 takes</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">a place on the right side. That has a strange result. There is</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">no +128 in a byte.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">A number without a sign is called unsigned, and one with a sign</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">is called signed.</text>
+<rect x="40" y="355" width="1120" height="318" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="390" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Bits</text>
+<text x="157.4" y="390" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Without a sign</text>
+<text x="660.4" y="390" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">With a sign</text>
+<line x1="50" y1="408" x2="1150" y2="408" stroke="#1a1a2e"/>
+<text x="60" y="439" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">8</text>
+<text x="157.4" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0 to 255</text>
+<text x="660.4" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">−128 to 127</text>
+<line x1="50" y1="456" x2="1150" y2="456" stroke="#1a1a2e"/>
+<text x="60" y="487" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">16</text>
+<text x="157.4" y="487" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0 to 65,535</text>
+<text x="660.4" y="487" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">−32,768 to 32,767</text>
+<line x1="50" y1="505" x2="1150" y2="505" stroke="#1a1a2e"/>
+<text x="60" y="536" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">32</text>
+<text x="157.4" y="536" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0 to 4,294,967,295</text>
+<text x="660.4" y="536" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">−2,147,483,648 to</text>
+<text x="660.4" y="570" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">2,147,483,647</text>
+<line x1="50" y1="587" x2="1150" y2="587" stroke="#1a1a2e"/>
+<text x="60" y="618" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">64</text>
+<text x="157.4" y="618" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0 to</text>
+<text x="157.4" y="652" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">18,446,744,073,709,551,615</text>
+<text x="660.4" y="618" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">about ± 9.2 million million</text>
+<text x="660.4" y="652" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">million</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 020</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

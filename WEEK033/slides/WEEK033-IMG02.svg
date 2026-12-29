@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Two instructions, taken apart</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 33: The Stack: push and pop, Byte by Byte</text>
+<rect x="40" y="120" width="1120" height="49" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">The stack is ordinary memory. Nothing about these bytes is special.</text>
+<rect x="40" y="179" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="209" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="209" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">(There is one small difference. push and pop don't change the flags,</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">and sub and add do.)</text>
+<rect x="40" y="269" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="299" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="299" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">push always moves 8 bytes in our programs. You can push a register</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">with 64 bits, a small number, or a qword in memory. push eax does not</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">exist. NASM refuses it.</text>
+<rect x="40" y="396" width="1120" height="97" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="438" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 8      </text>
+<text x="448.9" y="438" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; go down by 8 bytes</text>
+<text x="60" y="472" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       [rsp], rax  </text>
+<text x="448.9" y="472" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; store the number there</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 033</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

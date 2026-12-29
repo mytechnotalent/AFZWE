@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Data that knows what to do</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 49: Structs: Offsets, Padding and Data That Knows What to Do</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Every enemy should behave in its own way. One walks, one sleeps,</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">one guards a door. You could write a long list of questions: is</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">it a walker? Is it a sleeper?</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The loop doesn't know what a walker is. It says to each thing:</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">do what you do. If you invent a new kind of enemy next year,</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">this loop stays the same.</text>
+<rect x="40" y="389" width="1120" height="304" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="431" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">struc Thing    </text>
+<text x="303.0" y="431" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; something that lives</text>
+<text x="60" y="465" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.think:</text>
+<text x="60" y="500" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  resq      1  </text>
+<text x="303.0" y="500" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; address of its function</text>
+<text x="60" y="534" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.x:</text>
+<text x="60" y="569" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  resd      1  </text>
+<text x="303.0" y="569" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; column</text>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.speed:</text>
+<text x="60" y="638" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  resd      1  </text>
+<text x="303.0" y="638" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; places that it moves</text>
+<text x="60" y="673" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">endstruc</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 049</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

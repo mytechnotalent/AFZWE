@@ -1,0 +1,11 @@
+square 0
+wayback 0
+clamp 0
+order 42
+gaps 20
+broken 2
+fixed 1
+trace 22
+cube 125
+apart 20
+hit 0

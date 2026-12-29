@@ -1,0 +1,11 @@
+score 0
+wrap 0
+coins 96
+order 130
+gaps 42
+trace 1
+broken 125
+fixed 90
+fence 42
+seven 91
+march 119

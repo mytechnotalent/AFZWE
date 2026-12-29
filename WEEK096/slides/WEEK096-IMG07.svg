@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 96: Sound and Music: Numbers That You Can Hear</text>
+<rect x="40" y="120" width="1120" height="104" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="159" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="159" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">It crackles. Silence was taken for 0 and not for 128,</text>
+<text x="105" y="199" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">or a sample has two bytes and you read only one.</text>
+<rect x="40" y="236" width="1120" height="144" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="275" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="275" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">It sounds like a chipmunk. The rate is wrong. If a</text>
+<text x="105" y="315" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">sound with 11,025 samples per second is played at</text>
+<text x="105" y="356" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">22,050, it is twice as quick and one octave too high.</text>
+<rect x="40" y="393" width="1120" height="104" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="432" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">The sound comes 60 times per second. The bits weren't</text>
+<text x="105" y="472" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">set back.</text>
+<rect x="40" y="509" width="1120" height="144" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="548" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="548" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">The program waits until the sound is over. Then</text>
+<text x="105" y="588" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">nothing moves for so long. A sound must run beside the</text>
+<text x="105" y="628" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">game.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 096</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">07</text>
+</svg>

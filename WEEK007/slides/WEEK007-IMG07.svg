@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Subtracting without a new machine</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 7: The Adder: How Gates Calculate and What a Carry Is</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">On a clock, going back 3 hours is the same as going forward 9</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">hours, because 12 is the full circle. In a byte the full circle</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">is 256.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">XOR is a NOT that can be turned on. If the red wire is 0, b goes</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">through unchanged. If it is 1, all bits of b turn around, and</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">the same wire is the carry that adds 1.</text>
+<rect x="40" y="389" width="1120" height="202" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="424" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Step</text>
+<text x="417.0" y="424" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Bits</text>
+<text x="579.3" y="424" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Number</text>
+<line x1="50" y1="442" x2="1150" y2="442" stroke="#1a1a2e"/>
+<text x="60" y="473" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">the number</text>
+<text x="417.0" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">00010111</text>
+<text x="579.3" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">23</text>
+<line x1="50" y1="490" x2="1150" y2="490" stroke="#1a1a2e"/>
+<text x="60" y="521" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">turn all bits around</text>
+<text x="417.0" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">11101000</text>
+<text x="579.3" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">232</text>
+<line x1="50" y1="539" x2="1150" y2="539" stroke="#1a1a2e"/>
+<text x="60" y="570" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">add 1</text>
+<text x="417.0" y="570" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">11101001</text>
+<text x="579.3" y="570" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">233</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 007</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">07</text>
+</svg>

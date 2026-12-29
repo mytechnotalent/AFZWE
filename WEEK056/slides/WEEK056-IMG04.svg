@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Which one do I take?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 56: Trees and Hash Tables: Finding Things Quickly</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">If you are not sure, take an array. It is simple, small, and for</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">less than a few hundred things nearly always the fastest.</text>
+<rect x="40" y="224" width="1120" height="435" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">You need</text>
+<text x="303.4" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Array</text>
+<text x="563.0" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Chain</text>
+<text x="741.5" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Tree</text>
+<text x="903.8" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Hash table</text>
+<line x1="50" y1="277" x2="1150" y2="277" stroke="#1a1a2e"/>
+<text x="60" y="308" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">number 5,000</text>
+<text x="303.4" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">at once</text>
+<text x="563.0" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">very slow</text>
+<text x="741.5" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">slow</text>
+<text x="903.8" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no order</text>
+<line x1="50" y1="325" x2="1150" y2="325" stroke="#1a1a2e"/>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">put in at the</text>
+<text x="60" y="390" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">front</text>
+<text x="303.4" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">very slow</text>
+<text x="563.0" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">at once</text>
+<text x="741.5" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no front</text>
+<text x="903.8" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no order</text>
+<line x1="50" y1="408" x2="1150" y2="408" stroke="#1a1a2e"/>
+<text x="60" y="439" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">find by name</text>
+<text x="60" y="472" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">or number</text>
+<text x="303.4" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">slow</text>
+<text x="563.0" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">slow</text>
+<text x="741.5" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">fast</text>
+<text x="903.8" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">nearly at once</text>
+<line x1="50" y1="490" x2="1150" y2="490" stroke="#1a1a2e"/>
+<text x="60" y="521" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">all in sorted</text>
+<text x="60" y="555" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">order</text>
+<text x="303.4" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">if it is</text>
+<text x="303.4" y="555" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">sorted</text>
+<text x="563.0" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no</text>
+<text x="741.5" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">yes</text>
+<text x="903.8" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no</text>
+<line x1="50" y1="572" x2="1150" y2="572" stroke="#1a1a2e"/>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">good for the</text>
+<text x="60" y="637" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">cache</text>
+<text x="303.4" y="603" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">very</text>
+<text x="563.0" y="603" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no</text>
+<text x="741.5" y="603" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no</text>
+<text x="903.8" y="603" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">a little</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 056</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

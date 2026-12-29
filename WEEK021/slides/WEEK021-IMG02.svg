@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The register rflags</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 21: Flags: ZF, SF, CF and OF and How They Are Made</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">There is one more that you will see in the debugger, PF, the</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">parity flag. It says if the lowest byte has an even number of</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">ones. It was useful for telephone lines in the 1970s.</text>
+<rect x="40" y="257" width="1120" height="285" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="292" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Flag</text>
+<text x="157.4" y="292" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Name</text>
+<text x="400.8" y="292" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Bit</text>
+<text x="481.9" y="292" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">It is 1 when</text>
+<line x1="50" y1="310" x2="1150" y2="310" stroke="#1a1a2e"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">CF</text>
+<text x="157.4" y="341" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">carry flag</text>
+<text x="400.8" y="341" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="481.9" y="341" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">the result did not fit, seen without a</text>
+<text x="481.9" y="374" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">sign</text>
+<line x1="50" y1="392" x2="1150" y2="392" stroke="#1a1a2e"/>
+<text x="60" y="423" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">ZF</text>
+<text x="157.4" y="423" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">zero flag</text>
+<text x="400.8" y="423" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">6</text>
+<text x="481.9" y="423" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">the result is zero</text>
+<line x1="50" y1="441" x2="1150" y2="441" stroke="#1a1a2e"/>
+<text x="60" y="472" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">SF</text>
+<text x="157.4" y="472" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">sign flag</text>
+<text x="400.8" y="472" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">7</text>
+<text x="481.9" y="472" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">the highest bit of the result is 1</text>
+<line x1="50" y1="489" x2="1150" y2="489" stroke="#1a1a2e"/>
+<text x="60" y="520" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">OF</text>
+<text x="157.4" y="520" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">overflow flag</text>
+<text x="400.8" y="520" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">11</text>
+<text x="481.9" y="520" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">the result did not fit, seen with a sign</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 021</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

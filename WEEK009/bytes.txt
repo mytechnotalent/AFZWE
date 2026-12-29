@@ -1,0 +1,4 @@
+Number + 0 holds 78
+Number + 1 holds 56
+Number + 2 holds 34
+Number + 3 holds 12

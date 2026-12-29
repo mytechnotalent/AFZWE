@@ -1,0 +1,2 @@
+average 30, rest 0
+average 2, rest 2

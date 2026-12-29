@@ -1,0 +1,1 @@
+first 42, last 99, rest of the address 0

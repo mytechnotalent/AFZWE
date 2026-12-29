@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">From a number to text</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 48: Text: ASCII, UTF-8, UTF-16 and Numbers as Letters</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">In chapter 29 you turned 507 into a number. In chapter 24 you</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">went the other way with the help of the stack. Here is a version</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">that writes directly into memory.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The function returns the address of the first digit. It can't</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">know before how many digits there will be. With this function</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">you no longer need printf for numbers.</text>
+<rect x="40" y="389" width="1120" height="354" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="423" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">To_Text:</text>
+<text x="60" y="444" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.To_Text_Start:</text>
+<text x="60" y="466" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       eax, ecx       </text>
+<text x="335.4" y="466" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the number</text>
+<text x="60" y="488" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r10, rdx       </text>
+<text x="335.4" y="488" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; begin behind the last place</text>
+<text x="60" y="510" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r11d, 10       </text>
+<text x="335.4" y="510" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the divisor</text>
+<text x="60" y="531" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  dec       r10            </text>
+<text x="335.4" y="531" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; go one place back</text>
+<text x="60" y="553" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       byte [r10], 0  </text>
+<text x="335.4" y="553" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; the text ends here</text>
+<text x="60" y="575" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.To_Text_Next:</text>
+<text x="60" y="597" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       edx, edx       </text>
+<text x="335.4" y="597" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; clear the upper half</text>
+<text x="60" y="618" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  div       r11d           </text>
+<text x="335.4" y="618" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; take the last digit off</text>
+<text x="60" y="640" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  add       edx, '0'       </text>
+<text x="335.4" y="640" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; make it a letter</text>
+<text x="60" y="662" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  dec       r10            </text>
+<text x="335.4" y="662" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; go one place back</text>
+<text x="60" y="684" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       [r10], dl      </text>
+<text x="335.4" y="684" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; store the letter</text>
+<text x="60" y="705" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  cmp       eax, 0         </text>
+<text x="335.4" y="705" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; is anything left?</text>
+<text x="60" y="727" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 048</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

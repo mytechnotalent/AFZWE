@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Bytes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 3: Binary: Counting with Two Digits and Naming the Bits of a Byte</text>
+<rect x="40" y="120" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Bits are too small to work with one by one. So the computer always moves</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">them in groups. The most important group has eight bits and is called a</text>
+<text x="105" y="205" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">byte.</text>
+<rect x="40" y="231" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The smallest is 00000000, which is 0. The largest is 11111111, which is 255.</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">It is not 256, because 0 is one of them.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">dword stands for double word and qword for quad word, four words. The names</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">come from the 1970s, when processors worked with 16 bits at a time.</text>
+<rect x="40" y="402" width="1120" height="251" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Name</text>
+<text x="173.6" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Bytes</text>
+<text x="287.2" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Bits</text>
+<text x="384.5" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Largest number</text>
+<line x1="50" y1="455" x2="1150" y2="455" stroke="#1a1a2e"/>
+<text x="60" y="486" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">byte</text>
+<text x="173.6" y="486" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="287.2" y="486" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">8</text>
+<text x="384.5" y="486" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">255</text>
+<line x1="50" y1="503" x2="1150" y2="503" stroke="#1a1a2e"/>
+<text x="60" y="534" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">word</text>
+<text x="173.6" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">2</text>
+<text x="287.2" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">16</text>
+<text x="384.5" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">65,535</text>
+<line x1="50" y1="552" x2="1150" y2="552" stroke="#1a1a2e"/>
+<text x="60" y="583" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">dword</text>
+<text x="173.6" y="583" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">4</text>
+<text x="287.2" y="583" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">32</text>
+<text x="384.5" y="583" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">4,294,967,295</text>
+<line x1="50" y1="600" x2="1150" y2="600" stroke="#1a1a2e"/>
+<text x="60" y="631" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">qword</text>
+<text x="173.6" y="631" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">8</text>
+<text x="287.2" y="631" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">64</text>
+<text x="384.5" y="631" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">18,446,744,073,709,551,615</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 003</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

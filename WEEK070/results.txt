@@ -1,0 +1,10 @@
+map 0
+walk 0
+broken 0
+fixed 0
+game 0
+key 0
+clock 0
+gold 0
+hunt 0
+record 0

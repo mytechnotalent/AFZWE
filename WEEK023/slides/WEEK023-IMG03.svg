@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The debugger gdb</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 23: Debugging with GDB: Breakpoints, Registers, Memory and Crashes</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">If you press Enter without a command, gdb repeats the last one.</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">So you type si once and then only press Enter.</text>
+<rect x="40" y="218" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="250" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">x stands for examine. After the slash you say how many, in which</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">form (x hex, d decimal, i instructions) and how large (b 1 byte,</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">h 2 bytes, w 4 bytes, g 8 bytes).</text>
+<rect x="40" y="355" width="1120" height="384" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="381" font-family="'Courier New',monospace" font-size="19" font-weight="bold" fill="#00d4ff" xml:space="preserve">Command</text>
+<text x="242.7" y="381" font-family="'Courier New',monospace" font-size="19" font-weight="bold" fill="#00d4ff" xml:space="preserve">short</text>
+<text x="334.1" y="381" font-family="'Courier New',monospace" font-size="19" font-weight="bold" fill="#00d4ff" xml:space="preserve">What it does</text>
+<line x1="50" y1="393" x2="1150" y2="393" stroke="#1a1a2e"/>
+<text x="60" y="415" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">break main</text>
+<text x="242.7" y="415" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">b main</text>
+<text x="334.1" y="415" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">stop when main is reached</text>
+<line x1="50" y1="427" x2="1150" y2="427" stroke="#1a1a2e"/>
+<text x="60" y="449" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">run</text>
+<text x="242.7" y="449" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">r</text>
+<text x="334.1" y="449" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">start the program</text>
+<line x1="50" y1="462" x2="1150" y2="462" stroke="#1a1a2e"/>
+<text x="60" y="483" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">stepi</text>
+<text x="242.7" y="483" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">si</text>
+<text x="334.1" y="483" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">run one instruction. At a call it goes into the function</text>
+<line x1="50" y1="496" x2="1150" y2="496" stroke="#1a1a2e"/>
+<text x="60" y="518" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">nexti</text>
+<text x="242.7" y="518" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">ni</text>
+<text x="334.1" y="518" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">run one instruction. At a call it runs the whole function</text>
+<line x1="50" y1="530" x2="1150" y2="530" stroke="#1a1a2e"/>
+<text x="60" y="552" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">continue</text>
+<text x="242.7" y="552" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">c</text>
+<text x="334.1" y="552" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">run on until the next breakpoint</text>
+<line x1="50" y1="564" x2="1150" y2="564" stroke="#1a1a2e"/>
+<text x="60" y="586" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">info registers</text>
+<text x="242.7" y="586" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">i r</text>
+<text x="334.1" y="586" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">show the registers. You can add names, such as i r eax ecx</text>
+<line x1="50" y1="598" x2="1150" y2="598" stroke="#1a1a2e"/>
+<text x="60" y="620" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">x/8i $rip</text>
+<text x="242.7" y="620" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="334.1" y="620" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">show the next 8 instructions</text>
+<line x1="50" y1="633" x2="1150" y2="633" stroke="#1a1a2e"/>
+<text x="60" y="654" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">x/4xb ADDRESS</text>
+<text x="242.7" y="654" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="334.1" y="654" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">show 4 bytes of memory in hex</text>
+<line x1="50" y1="667" x2="1150" y2="667" stroke="#1a1a2e"/>
+<text x="60" y="689" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">backtrace</text>
+<text x="242.7" y="689" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">bt</text>
+<text x="334.1" y="689" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">show which functions were called</text>
+<line x1="50" y1="701" x2="1150" y2="701" stroke="#1a1a2e"/>
+<text x="60" y="723" font-family="'Courier New',monospace" font-size="19" fill="#00ff41" xml:space="preserve">quit</text>
+<text x="242.7" y="723" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">q</text>
+<text x="334.1" y="723" font-family="'Courier New',monospace" font-size="19" fill="#c0c0c0" xml:space="preserve">leave</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 023</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

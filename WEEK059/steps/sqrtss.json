@@ -1,0 +1,45 @@
+{
+ "columns": [
+  "xmm0:f",
+  "xmm1:f"
+ ],
+ "step": 2,
+ "ask": [
+  "print $xmm1.v4_float[0]"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [Square]",
+   "2",
+   "?"
+  ],
+  [
+   "sqrtss xmm1, xmm0",
+   "2",
+   "1.414214"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff609831458 <main+8>:\tsqrtss xmm1,xmm0\n"
+  ],
+  [
+   "print $xmm1.v4_float[0]",
+   "$1 = 1.51339244e+13\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm1.v4_float[0]",
+   "$2 = 1.41421354\n"
+  ]
+ ]
+}

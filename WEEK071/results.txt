@@ -1,0 +1,6 @@
+empty 0
+clock 0
+broken 0
+fixed 0
+bars 0
+slow 0

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The frame</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 36: Frames: Local Variables and rbp as a Fixed Point</text>
+<rect x="40" y="120" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="146" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="146" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">The part of the stack that belongs to one call of a function is its frame. Think</text>
+<text x="105" y="174" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">of a workbench in a shop. When a new job begins, you get an empty bench.</text>
+<rect x="40" y="199" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="225" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="225" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">The numbers in a frame are called local variables. They exist only while the</text>
+<text x="105" y="252" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">function runs.</text>
+<rect x="40" y="278" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="304" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="304" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">You could find them with rsp, as in the last chapter: [rsp+4], [rsp+8]. But rsp</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">moves with every push. Then the same number would suddenly lie at [rsp+12].</text>
+<rect x="40" y="362" width="1120" height="132" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="404" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  push      rbp       </text>
+<text x="416.5" y="404" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; push rbp to the stack</text>
+<text x="60" y="438" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       rbp, rsp  </text>
+<text x="416.5" y="438" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the frame begins here</text>
+<text x="60" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 16   </text>
+<text x="416.5" y="473" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; make room</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 036</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

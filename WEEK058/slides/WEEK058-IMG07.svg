@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The Code: search.asm</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Finds a number in a sorted list.</text>
+<rect x="40" y="125" width="1120" height="617" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="161" font-family="'Courier New',monospace" font-size="20.0" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="187" font-family="'Courier New',monospace" font-size="20.0" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="212" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40         </text>
+<text x="396.1" y="212" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="238" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Numbers]  </text>
+<text x="396.1" y="238" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load address of the list</text>
+<text x="60" y="263" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  mov       edx, 60         </text>
+<text x="396.1" y="263" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load the number</text>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  mov       r8d, 6          </text>
+<text x="396.1" y="289" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load the count</text>
+<text x="60" y="315" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  call      Search          </text>
+<text x="396.1" y="315" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; search it</text>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text]     </text>
+<text x="396.1" y="340" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="366" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  mov       edx, 60         </text>
+<text x="396.1" y="366" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load the number</text>
+<text x="60" y="391" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  mov       r8d, eax        </text>
+<text x="396.1" y="391" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load the index</text>
+<text x="60" y="417" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  call      printf          </text>
+<text x="396.1" y="417" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="443" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Numbers]  </text>
+<text x="396.1" y="443" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load address of the list</text>
+<text x="60" y="468" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  mov       edx, 40         </text>
+<text x="396.1" y="468" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load the number</text>
+<text x="60" y="494" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  mov       r8d, 6          </text>
+<text x="396.1" y="494" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load the count</text>
+<text x="60" y="519" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  call      Search          </text>
+<text x="396.1" y="519" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; search it</text>
+<text x="60" y="545" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text]     </text>
+<text x="396.1" y="545" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="571" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  mov       edx, 40         </text>
+<text x="396.1" y="571" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load the number</text>
+<text x="60" y="596" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  mov       r8d, eax        </text>
+<text x="396.1" y="596" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load the index</text>
+<text x="60" y="622" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  call      printf          </text>
+<text x="396.1" y="622" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="647" font-family="'Courier New',monospace" font-size="20.0" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="673" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax        </text>
+<text x="396.1" y="673" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; load 0, all is well</text>
+<text x="60" y="699" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  add       rsp, 40         </text>
+<text x="396.1" y="699" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; release the stack</text>
+<text x="60" y="724" font-family="'Courier New',monospace" font-size="20.0" fill="#c0c0c0" xml:space="preserve">  ret                       </text>
+<text x="396.1" y="724" font-family="'Courier New',monospace" font-size="20.0" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 058</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">07</text>
+</svg>

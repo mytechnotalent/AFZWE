@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Which size should you use?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 17: Registers: One Box, Many Names from rax down to al</text>
+<rect x="40" y="120" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Our rule is simple. Addresses are always 64 bits.</text>
+<rect x="40" y="190" width="1120" height="386" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="225" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Size</text>
+<text x="206.0" y="225" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Largest number</text>
+<text x="660.4" y="225" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Good for</text>
+<line x1="50" y1="243" x2="1150" y2="243" stroke="#1a1a2e"/>
+<text x="60" y="274" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">64 bits</text>
+<text x="206.0" y="274" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">18,446,744,073,709,551,615</text>
+<text x="660.4" y="274" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">every address, and very large</text>
+<text x="660.4" y="307" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">numbers</text>
+<line x1="50" y1="325" x2="1150" y2="325" stroke="#1a1a2e"/>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">32 bits</text>
+<text x="206.0" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">4,294,967,295</text>
+<text x="660.4" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">all usual numbers: points,</text>
+<text x="660.4" y="390" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">health, counters</text>
+<line x1="50" y1="407" x2="1150" y2="407" stroke="#1a1a2e"/>
+<text x="60" y="438" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">16 bits</text>
+<text x="206.0" y="438" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">65,535</text>
+<text x="660.4" y="438" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">almost only data in files</text>
+<text x="660.4" y="472" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">that is stored this way</text>
+<line x1="50" y1="490" x2="1150" y2="490" stroke="#1a1a2e"/>
+<text x="60" y="521" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">8 bits</text>
+<text x="206.0" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">255</text>
+<text x="660.4" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">letters, parts of colors,</text>
+<text x="660.4" y="554" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">single bytes</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 017</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

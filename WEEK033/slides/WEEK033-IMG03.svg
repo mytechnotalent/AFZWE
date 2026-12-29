@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Watch rsp move</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 33: The Stack: push and pop, Byte by Byte</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Two pushes are 16 bytes, four are 32. After two pops the 22 is</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">on top again. Nobody has touched it in the meantime.</text>
+<rect x="40" y="218" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="250" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Three down, one up, one down: together three places, 24 bytes.</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">In hex 24 is 18, so rsp is 0x6FE8.</text>
+<rect x="40" y="315" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="348" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="348" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Makes rsp smaller by 8 and stores its operand there.</text>
+<rect x="40" y="385" width="1120" height="354" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="419" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="440" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="462" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      rbx        </text>
+<text x="294.6" y="462" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="484" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rbx, rsp   </text>
+<text x="294.6" y="484" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; remember where rsp is now</text>
+<text x="60" y="506" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push:</text>
+<text x="60" y="527" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      11         </text>
+<text x="294.6" y="527" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; first number</text>
+<text x="60" y="549" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      22         </text>
+<text x="294.6" y="549" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; second number</text>
+<text x="60" y="571" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Show       </text>
+<text x="294.6" y="571" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show the top</text>
+<text x="60" y="593" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      33         </text>
+<text x="294.6" y="593" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; third number</text>
+<text x="60" y="614" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      44         </text>
+<text x="294.6" y="614" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; fourth number</text>
+<text x="60" y="636" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Show       </text>
+<text x="294.6" y="636" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show the top</text>
+<text x="60" y="658" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Pop:</text>
+<text x="60" y="680" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  pop       rax        </text>
+<text x="294.6" y="680" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; take 44 off</text>
+<text x="60" y="701" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  pop       rax        </text>
+<text x="294.6" y="701" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; take 33 off</text>
+<text x="60" y="723" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 033</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

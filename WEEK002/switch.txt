@@ -1,0 +1,6 @@
+The switch is 0
+The switch is 1
+The switch is 0
+The switch is 1
+The switch is 0
+The switch is 1

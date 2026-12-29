@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Rule 3: rsp and the number 16</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 39: The Windows x64 Calling Convention: Alignment, Shadow Space and the C Library</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">At every call the address in rsp must be divisible by 16. We say</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">rsp is aligned to 16 bytes. The reason is a family of fast</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">instructions that move 16 bytes at once.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Now count. Before main was called, rsp was aligned. The call</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">pushed 8 bytes for the return address.</text>
+<rect x="40" y="355" width="1120" height="376" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="389" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="410" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       eax, esp     </text>
+<text x="315.0" y="432" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; copy the lower half of rsp</text>
+<text x="60" y="454" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40      </text>
+<text x="315.0" y="454" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="476" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Calculate:</text>
+<text x="60" y="497" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  and       eax, 15      </text>
+<text x="315.0" y="497" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; keep the lowest four bits</text>
+<text x="60" y="519" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ecx, esp     </text>
+<text x="315.0" y="519" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; copy the lower half of rsp</text>
+<text x="60" y="541" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  and       ecx, 15      </text>
+<text x="315.0" y="541" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; keep the lowest four bits</text>
+<text x="60" y="563" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Show:</text>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r8d, ecx     </text>
+<text x="315.0" y="584" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the second number</text>
+<text x="60" y="606" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, eax     </text>
+<text x="315.0" y="606" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the first number</text>
+<text x="60" y="628" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text]  </text>
+<text x="315.0" y="628" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="650" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf       </text>
+<text x="315.0" y="650" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show both</text>
+<text x="60" y="671" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="693" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax     </text>
+<text x="315.0" y="693" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load 0, all is well</text>
+<text x="60" y="715" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 039</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

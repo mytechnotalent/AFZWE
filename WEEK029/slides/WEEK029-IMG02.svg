@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Shifts</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 29: Bits: Shifts and Several Things in One Number</text>
+<rect x="40" y="120" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="149" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="149" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">shl eax, 1 moves to the left. A 0 comes in at the right, and the highest</text>
+<text x="105" y="179" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">bit falls out. shr eax, 1 moves to the right. A 0 comes in at the left,</text>
+<text x="105" y="209" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">and the lowest bit falls out.</text>
+<rect x="40" y="236" width="1120" height="77" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="265" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="265" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">You already know what a move to the left does with a number. Each place</text>
+<text x="105" y="295" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">is worth twice as much as the one to its right.</text>
+<rect x="40" y="322" width="1120" height="47" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="351" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">A shift takes one beat. The division that it replaces takes ten or more.</text>
+<rect x="40" y="385" width="1120" height="154" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="420" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">42</text>
+<text x="287.2" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="335.9" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="384.5" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="433.2" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="481.9" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="530.6" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="579.3" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="627.9" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<line x1="50" y1="438" x2="1150" y2="438" stroke="#1a1a2e"/>
+<text x="60" y="469" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">shl by 1: 84</text>
+<text x="287.2" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="335.9" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="384.5" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="433.2" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="481.9" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="530.6" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="579.3" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="627.9" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<line x1="50" y1="486" x2="1150" y2="486" stroke="#1a1a2e"/>
+<text x="60" y="517" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">shr by 1: 21</text>
+<text x="287.2" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="335.9" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="384.5" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="433.2" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="481.9" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="530.6" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="579.3" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="627.9" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 029</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

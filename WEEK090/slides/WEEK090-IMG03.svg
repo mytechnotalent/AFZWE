@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">A table of all kinds</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 90: Things: Flat Pictures That Always Face You</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Things is the second table: all things that exist right now. An</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">entry with the kind 0 is free. Load_Things goes through the</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">places of the map and calls Add_Thing for each.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">This is data-driven programming. Do you want a new kind of</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">barrel? Add three lines, not a function. The numbers and names</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">are those of Doom, so the editor knows all of them.</text>
+<rect x="40" y="389" width="1120" height="158" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="429" font-family="'Courier New',monospace" font-size="25.3" fill="#00d4ff" xml:space="preserve">Kinds:</text>
+<text x="60" y="462" font-family="'Courier New',monospace" font-size="25.3" fill="#c0c0c0" xml:space="preserve">  dd        3004, 'POSS', SOLID | ENEMY     </text>
+<text x="728.0" y="462" font-family="'Courier New',monospace" font-size="25.3" fill="#888" xml:space="preserve">; soldier</text>
+<text x="60" y="494" font-family="'Courier New',monospace" font-size="25.3" fill="#c0c0c0" xml:space="preserve">  dd        20.0, 56.0, 20, 800.0, 9, 75.0  </text>
+<text x="728.0" y="494" font-family="'Courier New',monospace" font-size="25.3" fill="#888" xml:space="preserve">; size, health and fight</text>
+<text x="60" y="526" font-family="'Courier New',monospace" font-size="25.3" fill="#c0c0c0" xml:space="preserve">  dd        0, 11, 7                        </text>
+<text x="728.0" y="526" font-family="'Courier New',monospace" font-size="25.3" fill="#888" xml:space="preserve">; gift, amount and pictures</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 090</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

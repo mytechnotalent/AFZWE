@@ -1,0 +1,11 @@
+write 0
+hexdump 0
+load 0
+direct 0
+order 0
+broken 0
+fixed 0
+best 0
+level 0
+words 0
+copy 0

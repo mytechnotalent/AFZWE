@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">How can a processor calculate this?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 73: Angles, Sine and Cosine: Calculating Them Yourself and Going Back</text>
+<rect x="40" y="120" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="146" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="146" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">There is no instruction sine among the SSE instructions. The processor can only</text>
+<text x="105" y="174" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">add, subtract, multiply, divide and take roots. So where does 0.5 come from?</text>
+<rect x="40" y="199" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="225" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="225" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">First we need another unit. A radian measures an angle by the way along the edge</text>
+<text x="105" y="252" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">of the circle with radius 1. The whole edge is 2 × π long, about 6.2832.</text>
+<rect x="40" y="278" width="1120" height="98" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="304" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="304" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">Five parts are enough: a float can't show much more. Where do 6, 120 and 5040</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">come from? They are 1×2×3, then 1×2×3×4×5, and so on. You calculated them in</text>
+<text x="105" y="358" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">chapter 30.</text>
+<rect x="40" y="390" width="1120" height="300" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="425" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Parts</text>
+<text x="173.6" y="425" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Result</text>
+<text x="319.6" y="425" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Too much or too little by</text>
+<line x1="50" y1="443" x2="1150" y2="443" stroke="#1a1a2e"/>
+<text x="60" y="474" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">1</text>
+<text x="173.6" y="474" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1.57080</text>
+<text x="319.6" y="474" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0.57080</text>
+<line x1="50" y1="491" x2="1150" y2="491" stroke="#1a1a2e"/>
+<text x="60" y="522" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">2</text>
+<text x="173.6" y="522" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0.92483</text>
+<text x="319.6" y="522" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0.07517</text>
+<line x1="50" y1="540" x2="1150" y2="540" stroke="#1a1a2e"/>
+<text x="60" y="571" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">3</text>
+<text x="173.6" y="571" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1.00452</text>
+<text x="319.6" y="571" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0.00452</text>
+<line x1="50" y1="588" x2="1150" y2="588" stroke="#1a1a2e"/>
+<text x="60" y="619" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">4</text>
+<text x="173.6" y="619" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0.99984</text>
+<text x="319.6" y="619" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0.00016</text>
+<line x1="50" y1="637" x2="1150" y2="637" stroke="#1a1a2e"/>
+<text x="60" y="668" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">5</text>
+<text x="173.6" y="668" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1.00000</text>
+<text x="319.6" y="668" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0.000004</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 073</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

@@ -1,0 +1,4 @@
+ 10 bytes: place 0
+ 40 bytes: place 16
+100 bytes: place 64
+200 bytes: place -1

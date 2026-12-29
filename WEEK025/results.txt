@@ -1,0 +1,9 @@
+health 0
+sizes 0
+swap 9
+order 200
+gaps 42
+trace 18
+broken 100
+fixed 70
+player 104

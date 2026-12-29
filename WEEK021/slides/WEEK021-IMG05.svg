@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Let the processor show it</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 21: Flags: ZF, SF, CF and OF and How They Are Made</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">128 + 128 is wrong in both ways. With a sign it is −128 + −128 =</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">−256, and that does not fit either.</text>
+<rect x="40" y="218" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="250" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The last two are interesting. 251 + 5 is 256, and the byte</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">becomes 0. So ZF is 1 and CF is 1. But with a sign 251 is −5,</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">and −5 + 5 = 0 is completely right. So OF is 0.</text>
+<rect x="40" y="355" width="1120" height="376" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="389" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="410" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      rbx                  </text>
+<text x="396.7" y="432" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="454" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      r12                  </text>
+<text x="396.7" y="454" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push r12 to the stack</text>
+<text x="60" y="476" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      r13                  </text>
+<text x="396.7" y="476" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push r13 to the stack</text>
+<text x="60" y="497" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 32              </text>
+<text x="396.7" y="497" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="519" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rbx, [Pairs]         </text>
+<text x="396.7" y="519" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the first pair</text>
+<text x="60" y="541" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r12d, PAIRS          </text>
+<text x="396.7" y="541" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the number of pairs</text>
+<text x="60" y="563" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Add:</text>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       al, [rbx]            </text>
+<text x="396.7" y="584" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the first number</text>
+<text x="60" y="606" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  add       al, [rbx+1]          </text>
+<text x="396.7" y="606" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; add the second one</text>
+<text x="60" y="628" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  setc      [Flags]              </text>
+<text x="396.7" y="628" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; store the carry flag</text>
+<text x="60" y="650" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  setz      [Flags+1]            </text>
+<text x="396.7" y="650" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; store the zero flag</text>
+<text x="60" y="671" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sets      [Flags+2]            </text>
+<text x="396.7" y="671" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; store the sign flag</text>
+<text x="60" y="693" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  seto      [Flags+3]            </text>
+<text x="396.7" y="693" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; store the overflow flag</text>
+<text x="60" y="715" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 021</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

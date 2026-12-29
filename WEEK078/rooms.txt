@@ -1,0 +1,16 @@
+room  0  floor    0  ceiling  128  light 160  tag 0
+room  1  floor    0  ceiling  136  light 224  tag 0
+room  2  floor    0  ceiling  128  light 176  tag 0
+room  3  floor    0  ceiling    0  light 176  tag 0
+room  4  floor    0  ceiling  128  light 176  tag 0
+room  5  floor    0  ceiling  192  light 144  tag 0
+room  6  floor   64  ceiling  224  light 128  tag 0
+room  7  floor   16  ceiling  224  light 144  tag 0
+room  8  floor   32  ceiling  224  light 144  tag 0
+room  9  floor   48  ceiling  224  light 144  tag 0
+room 10  floor   64  ceiling  224  light 144  tag 0
+room 11  floor    0  ceiling  200  light 216  tag 0
+room 12  floor   64  ceiling  232  light 216  tag 0
+room 13  floor   96  ceiling  224  light 176  tag 1
+room 14  floor   96  ceiling  224  light 136  tag 0
+room 15  floor   96  ceiling  232  light 216  tag 0

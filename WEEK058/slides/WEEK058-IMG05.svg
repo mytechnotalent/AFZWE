@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Searching in a sorted list</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 58: Sorting: Quicksort, the Race and Binary Search</text>
+<rect x="40" y="120" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Why do we sort at all? Because searching becomes easy. You had this</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">idea in your guessing game in chapter 31: always ask for the middle.</text>
+<rect x="40" y="210" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">r10d and r11d are the lowest and the highest index that are still</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">possible. Each question throws away half of what is left.</text>
+<rect x="40" y="300" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">For 1,000,000 numbers at most 20 questions are needed. If you look at</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">every number instead, it is half a million on average.</text>
+<rect x="40" y="396" width="1120" height="333" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="430" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.Search_Look:</text>
+<text x="60" y="451" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       eax, -1           </text>
+<text x="366.1" y="451" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; expect that it is not there</text>
+<text x="60" y="473" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  cmp       r10d, r11d        </text>
+<text x="366.1" y="473" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; is anything left?</text>
+<text x="60" y="495" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  jg        .Search_Done      </text>
+<text x="366.1" y="495" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; no, stop</text>
+<text x="60" y="517" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       eax, [r10+r11]    </text>
+<text x="366.1" y="517" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; add both ends</text>
+<text x="60" y="538" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  shr       eax, 1            </text>
+<text x="366.1" y="538" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; the half is the middle</text>
+<text x="60" y="560" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  cmp       [rcx+rax*4], edx  </text>
+<text x="366.1" y="560" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; compare with the middle</text>
+<text x="60" y="582" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  je        .Search_Done      </text>
+<text x="366.1" y="582" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; found</text>
+<text x="60" y="604" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  jl        .Search_Right     </text>
+<text x="366.1" y="604" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; the middle is too small</text>
+<text x="60" y="625" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       r11d, [rax-1]     </text>
+<text x="366.1" y="625" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; go on in the left half</text>
+<text x="60" y="647" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  jmp       .Search_Look      </text>
+<text x="366.1" y="647" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; look again</text>
+<text x="60" y="669" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.Search_Right:</text>
+<text x="60" y="691" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       r10d, [rax+1]     </text>
+<text x="366.1" y="691" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; go on in the right half</text>
+<text x="60" y="712" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 058</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Where am I?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 83: Floors and Ceilings: Convex Shapes and the Tree of Cuts</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Before we draw anything, look at what this tree can do. The</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">question “in which room is the player?” will be asked hundreds</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">of times in every picture.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Each question throws away about half of the map. After 10</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">questions, 1,000 leaves are down to about one.</text>
+<rect x="40" y="355" width="1120" height="376" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="389" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.Find_Leaf_Next:</text>
+<text x="60" y="410" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  test      ebx, LEAF_BIT       </text>
+<text x="386.5" y="410" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; is it a piece, not a cut?</text>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  jnz       .Find_Leaf_Found    </text>
+<text x="386.5" y="432" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; branch if it is</text>
+<text x="60" y="454" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ecx, ebx            </text>
+<text x="386.5" y="454" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the number</text>
+<text x="60" y="476" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Set_Cut             </text>
+<text x="386.5" y="476" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load its cut</text>
+<text x="60" y="497" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rbx, rax            </text>
+<text x="386.5" y="497" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; keep the node</text>
+<text x="60" y="519" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  movss     xmm0, [rsp+32]      </text>
+<text x="386.5" y="519" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load X</text>
+<text x="60" y="541" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  movss     xmm1, [rsp+36]      </text>
+<text x="386.5" y="541" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load Y</text>
+<text x="60" y="563" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Side_Of_Cut         </text>
+<text x="386.5" y="563" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; on which side is it?</text>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xorps     xmm1, xmm1          </text>
+<text x="386.5" y="584" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load 0</text>
+<text x="60" y="606" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  comiss    xmm0, xmm1          </text>
+<text x="386.5" y="606" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; compare with 0</text>
+<text x="60" y="628" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  ja        .Find_Leaf_Left     </text>
+<text x="386.5" y="628" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; branch if it is left</text>
+<text x="60" y="650" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  movzx     ebx, word [rbx+24]  </text>
+<text x="386.5" y="650" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; go on at the right side</text>
+<text x="60" y="671" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  jmp       .Find_Leaf_Next     </text>
+<text x="386.5" y="671" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; repeat</text>
+<text x="60" y="693" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.Find_Leaf_Left:</text>
+<text x="60" y="715" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 083</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

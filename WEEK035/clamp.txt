@@ -1,0 +1,3 @@
+-20 becomes 0
+55 becomes 55
+130 becomes 100

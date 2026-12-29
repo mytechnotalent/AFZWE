@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 68: Time, Keys and Movement: The Same Speed on Every Computer</text>
+<rect x="40" y="120" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Moving without delta time. It looks right on your</text>
+<text x="105" y="202" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">computer, and only there.</text>
+<rect x="40" y="240" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="280" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="280" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">GetFrameTime is called, and then another function.</text>
+<text x="105" y="322" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">xmm0 is volatile. Store the time first.</text>
+<rect x="40" y="360" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="400" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="400" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">A float is given to DrawRectangle. It wants whole</text>
+<text x="105" y="442" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">numbers. Use cvttss2si.</text>
+<rect x="40" y="480" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="520" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="520" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">test eax, eax after IsKeyDown. Only al holds the</text>
+<text x="105" y="562" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">answer. The rest may be garbage.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 068</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">07</text>
+</svg>

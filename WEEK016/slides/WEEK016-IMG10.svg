@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="599" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">register</text>
+<text x="238.5" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A small box inside the processor that holds one number.</text>
+<line x1="50" y1="178" x2="1150" y2="178" stroke="#1a1a2e"/>
+<text x="60" y="209" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">operand</text>
+<text x="238.5" y="209" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A part behind an instruction. It says what the</text>
+<text x="238.5" y="242" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">instruction works with.</text>
+<line x1="50" y1="260" x2="1150" y2="260" stroke="#1a1a2e"/>
+<text x="60" y="291" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">comment</text>
+<text x="238.5" y="291" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Text behind a semicolon. It is for people, and NASM</text>
+<text x="238.5" y="325" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">skips it.</text>
+<line x1="50" y1="342" x2="1150" y2="342" stroke="#1a1a2e"/>
+<text x="60" y="373" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">directive</text>
+<text x="238.5" y="373" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A note for NASM, and not an instruction for the</text>
+<text x="238.5" y="407" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">processor.</text>
+<line x1="50" y1="425" x2="1150" y2="425" stroke="#1a1a2e"/>
+<text x="60" y="456" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">label</text>
+<text x="238.5" y="456" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A name for a place in the code.</text>
+<line x1="50" y1="473" x2="1150" y2="473" stroke="#1a1a2e"/>
+<text x="60" y="504" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">exit code</text>
+<text x="238.5" y="504" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The number that a program gives to Windows when it</text>
+<text x="238.5" y="538" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">ends.</text>
+<line x1="50" y1="556" x2="1150" y2="556" stroke="#1a1a2e"/>
+<text x="60" y="587" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">debugger</text>
+<text x="238.5" y="587" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A program that stops another one and shows what is</text>
+<text x="238.5" y="620" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">inside.</text>
+<line x1="50" y1="638" x2="1150" y2="638" stroke="#1a1a2e"/>
+<text x="60" y="669" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">tracing</text>
+<text x="238.5" y="669" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Going through a program line by line and writing down</text>
+<text x="238.5" y="703" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">every box.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 016</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">10</text>
+</svg>

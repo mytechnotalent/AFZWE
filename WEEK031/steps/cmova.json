@@ -1,0 +1,97 @@
+{
+ "columns": [
+  "eax",
+  "CF",
+  "ZF",
+  "ecx",
+  "edx"
+ ],
+ "step": 7,
+ "ask": [
+  "info registers eax ecx edx eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 9",
+   "9",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov ecx, 100",
+   "9",
+   "?",
+   "?",
+   "100",
+   "?"
+  ],
+  [
+   "mov edx, 200",
+   "9",
+   "?",
+   "?",
+   "100",
+   "200"
+  ],
+  [
+   "cmp eax, 20",
+   "9",
+   "1",
+   "0",
+   "100",
+   "200"
+  ],
+  [
+   "cmova ecx, edx",
+   "9",
+   "1",
+   "0",
+   "100",
+   "200"
+  ],
+  [
+   "cmp eax, 4",
+   "9",
+   "0",
+   "0",
+   "100",
+   "200"
+  ],
+  [
+   "cmova ecx, edx",
+   "9",
+   "0",
+   "0",
+   "200",
+   "200"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff79d6a1468 <main+24>:\tcmova  ecx,edx\n"
+  ],
+  [
+   "info registers eax ecx edx eflags",
+   "eax            0x9                 9\necx            0x64                100\nedx            0xc8                200\neflags         0x206               [ PF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax ecx edx eflags",
+   "eax            0x9                 9\necx            0xc8                200\nedx            0xc8                200\neflags         0x206               [ PF IF ]\n"
+  ]
+ ]
+}

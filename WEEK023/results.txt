@@ -1,0 +1,4 @@
+boxes 42
+hunt 30
+found 60
+nowhere 3221225477

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="483" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">calling convention</text>
+<text x="384.5" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The contract about registers and the stack</text>
+<text x="384.5" y="194" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">between functions.</text>
+<line x1="50" y1="211" x2="1150" y2="211" stroke="#1a1a2e"/>
+<text x="60" y="242" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">volatile</text>
+<text x="384.5" y="242" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A register that every function may change.</text>
+<line x1="50" y1="260" x2="1150" y2="260" stroke="#1a1a2e"/>
+<text x="60" y="291" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">non-volatile</text>
+<text x="384.5" y="291" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A register that must have its old number after</text>
+<text x="384.5" y="325" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">a call.</text>
+<line x1="50" y1="342" x2="1150" y2="342" stroke="#1a1a2e"/>
+<text x="60" y="373" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">aligned</text>
+<text x="384.5" y="373" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">At an address that can be divided by a certain</text>
+<text x="384.5" y="407" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">number.</text>
+<line x1="50" y1="425" x2="1150" y2="425" stroke="#1a1a2e"/>
+<text x="60" y="456" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">shadow space</text>
+<text x="384.5" y="456" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">32 bytes that the caller leaves free for the</text>
+<text x="384.5" y="489" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">function.</text>
+<line x1="50" y1="507" x2="1150" y2="507" stroke="#1a1a2e"/>
+<text x="60" y="538" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">C library</text>
+<text x="384.5" y="538" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Hundreds of ready functions, such as printf.</text>
+<line x1="50" y1="556" x2="1150" y2="556" stroke="#1a1a2e"/>
+<text x="60" y="587" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">startup code</text>
+<text x="384.5" y="587" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The code that runs before main and calls it.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 039</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">11</text>
+</svg>

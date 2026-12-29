@@ -1,0 +1,9 @@
+I think of a number from 1 to 100.
+You have 7 tries.
+Guess 1: Too high.
+Guess 2: Guess 2: Too low.
+Guess 3: Too low.
+Guess 4: Too high.
+Guess 5: Too high.
+Guess 6: Too low.
+Guess 7: Right! Tries: 7

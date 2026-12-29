@@ -1,0 +1,61 @@
+{
+ "columns": [
+  "eax",
+  "edx",
+  "edx:x"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers eax edx"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, -17",
+   "-17",
+   "?",
+   "?"
+  ],
+  [
+   "cdq",
+   "-17",
+   "-1",
+   "0xFFFFFFFF"
+  ],
+  [
+   "mov eax, 17",
+   "17",
+   "-1",
+   "0xFFFFFFFF"
+  ],
+  [
+   "cdq",
+   "17",
+   "0",
+   "0x00000000"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7b2d61455 <main+5>:\tcdq\n"
+  ],
+  [
+   "info registers eax edx",
+   "eax            0xffffffef          -17\nedx            0x7cdd10            8183056\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax edx",
+   "eax            0xffffffef          -17\nedx            0xffffffff          -1\n"
+  ]
+ ]
+}

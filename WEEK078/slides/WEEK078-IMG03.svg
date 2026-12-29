@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">From the file to the memory</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 78: The Map: Vertexes, Linedefs, Sidedefs, Sectors and Things</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">We could use the bytes as they are. But then for each line we</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">would search four numbers in other lists, in every picture</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">again. So we do it once while loading.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">If a line points at corner 900 and there are only 79, the map is</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">broken. We don't stop in the middle of loading.</text>
+<rect x="40" y="355" width="1120" height="300" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="390" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Place</text>
+<text x="189.8" y="390" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Meaning</text>
+<text x="871.4" y="390" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">In our struct</text>
+<line x1="50" y1="408" x2="1150" y2="408" stroke="#1a1a2e"/>
+<text x="60" y="439" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">0, 2</text>
+<text x="189.8" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">numbers of both corners</text>
+<text x="871.4" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">x1, y1, x2, y2</text>
+<line x1="50" y1="456" x2="1150" y2="456" stroke="#1a1a2e"/>
+<text x="60" y="487" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">4</text>
+<text x="189.8" y="487" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">flags: bit 0 blocks, bit 2 has two sides</text>
+<text x="871.4" y="487" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">flags</text>
+<line x1="50" y1="505" x2="1150" y2="505" stroke="#1a1a2e"/>
+<text x="60" y="536" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">6</text>
+<text x="189.8" y="536" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">action: door, lift, exit ...</text>
+<text x="871.4" y="536" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">action</text>
+<line x1="50" y1="553" x2="1150" y2="553" stroke="#1a1a2e"/>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">8</text>
+<text x="189.8" y="584" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">tag: number of the rooms that it moves</text>
+<text x="871.4" y="584" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">tag</text>
+<line x1="50" y1="602" x2="1150" y2="602" stroke="#1a1a2e"/>
+<text x="60" y="633" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">10, 12</text>
+<text x="189.8" y="633" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">numbers of both sides, FFFF means none</text>
+<text x="871.4" y="633" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">front, back</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 078</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

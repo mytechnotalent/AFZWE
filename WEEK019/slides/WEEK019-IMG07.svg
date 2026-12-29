@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Over the edge</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 19: Adding and Subtracting: add, sub, inc, dec and neg</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">You know from chapter 6 what happens when a sum is too large.</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The last carry has no place, and the number starts again at 0.</text>
+<rect x="40" y="218" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="250" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The processor gives no message. If the health of a player is 10</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">and a hit costs 35, a careless program makes a player with more</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">than four billion health points.</text>
+<rect x="40" y="355" width="1120" height="376" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="389" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="410" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      rbx                </text>
+<text x="376.3" y="432" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="454" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 32            </text>
+<text x="376.3" y="454" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="476" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Byte:</text>
+<text x="60" y="497" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ebx, 255           </text>
+<text x="376.3" y="497" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the largest byte</text>
+<text x="60" y="519" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  add       bl, 1              </text>
+<text x="376.3" y="519" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; add 1, but only in the byte</text>
+<text x="60" y="541" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Byte]   </text>
+<text x="376.3" y="541" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="563" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  movzx     edx, bl            </text>
+<text x="376.3" y="563" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the byte</text>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf             </text>
+<text x="376.3" y="584" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="606" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Dword:</text>
+<text x="60" y="628" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       ebx, ebx           </text>
+<text x="376.3" y="628" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load 0</text>
+<text x="60" y="650" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       ebx, 1             </text>
+<text x="376.3" y="650" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; go one step below 0</text>
+<text x="60" y="671" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Dword]  </text>
+<text x="376.3" y="671" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="693" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, ebx           </text>
+<text x="376.3" y="693" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the dword</text>
+<text x="60" y="715" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 019</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">07</text>
+</svg>

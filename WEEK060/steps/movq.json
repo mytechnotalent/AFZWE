@@ -1,0 +1,61 @@
+{
+ "columns": [
+  "xmm0:f",
+  "rax:x",
+  "xmm1:f"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers rax"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [Number]",
+   "1",
+   "?",
+   "?"
+  ],
+  [
+   "movq rax, xmm0",
+   "1",
+   "0x000000003F800000",
+   "?"
+  ],
+  [
+   "mov ecx, 0x40000000",
+   "1",
+   "0x000000003F800000",
+   "?"
+  ],
+  [
+   "movq xmm1, rcx",
+   "1",
+   "0x000000003F800000",
+   "2"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7bb031458 <main+8>:\tmovq   rax,xmm0\n"
+  ],
+  [
+   "info registers rax",
+   "rax            0x7ff7bb037170      140701971214704\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers rax",
+   "rax            0x3f800000          1065353216\n"
+  ]
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "columns": [
+  "eax",
+  "ZF",
+  "ecx",
+  "edx"
+ ],
+ "step": 7,
+ "ask": [
+  "info registers eax ecx edx eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 7",
+   "7",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov ecx, 100",
+   "7",
+   "?",
+   "100",
+   "?"
+  ],
+  [
+   "mov edx, 200",
+   "7",
+   "?",
+   "100",
+   "200"
+  ],
+  [
+   "cmp eax, 7",
+   "7",
+   "1",
+   "100",
+   "200"
+  ],
+  [
+   "cmovne ecx, edx",
+   "7",
+   "1",
+   "100",
+   "200"
+  ],
+  [
+   "cmp eax, 5",
+   "7",
+   "0",
+   "100",
+   "200"
+  ],
+  [
+   "cmovne ecx, edx",
+   "7",
+   "0",
+   "200",
+   "200"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7c6371468 <main+24>:\tcmovne ecx,edx\n"
+  ],
+  [
+   "info registers eax ecx edx eflags",
+   "eax            0x7                 7\necx            0x64                100\nedx            0xc8                200\neflags         0x202               [ IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax ecx edx eflags",
+   "eax            0x7                 7\necx            0xc8                200\nedx            0xc8                200\neflags         0x202               [ IF ]\n"
+  ]
+ ]
+}

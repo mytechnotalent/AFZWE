@@ -1,0 +1,2 @@
+with a sign:     1
+without a sign:  0

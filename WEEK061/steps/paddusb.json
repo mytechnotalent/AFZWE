@@ -1,0 +1,50 @@
+{
+ "columns": [
+  "xmm0:u4",
+  "xmm1:u4"
+ ],
+ "step": 3,
+ "ask": [
+  "print $xmm0.v16_int8"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "movdqu xmm0, [Pixel]",
+   "100  230  0  255",
+   "?"
+  ],
+  [
+   "movdqu xmm1, [Light]",
+   "100  230  0  255",
+   "50  50  50  50"
+  ],
+  [
+   "paddusb xmm0, xmm1",
+   "150  255  50  255",
+   "50  50  50  50"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6b0b51460 <main+16>:\tpaddusb xmm0,xmm1\n"
+  ],
+  [
+   "print $xmm0.v16_int8",
+   "$1 = {100, -26, 0, -1, 0 <repeats 12 times>}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v16_int8",
+   "$2 = {-106, -1, 50, -1, 0 <repeats 12 times>}\n"
+  ]
+ ]
+}

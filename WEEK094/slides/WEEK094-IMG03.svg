@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Aiming: your chance</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 94: An Enemy That Thinks: Hunting, Aiming and Pain</text>
+<rect x="40" y="120" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Why does it aim for 0.45 seconds? It could shoot at once, a computer</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">doesn't need time. But then the game would be unfair.</text>
+<rect x="40" y="210" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">After the time it looks once more. If you are behind the pillar by</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">then, there is no shot.</text>
+<rect x="40" y="300" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Imps and demons bite. For the engine that is no difference: their</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">reach is just 68 or 72 units.</text>
+<rect x="40" y="396" width="1120" height="294" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="26.0" fill="#c0c0c0" xml:space="preserve">  xor       ecx, ecx                 </text>
+<text x="637.3" y="437" font-family="'Courier New',monospace" font-size="26.0" fill="#888" xml:space="preserve">; smallest number</text>
+<text x="60" y="470" font-family="'Courier New',monospace" font-size="26.0" fill="#c0c0c0" xml:space="preserve">  cvttss2si edx, [r12+Kind.reach]    </text>
+<text x="637.3" y="470" font-family="'Courier New',monospace" font-size="26.0" fill="#888" xml:space="preserve">; largest number is the reach</text>
+<text x="60" y="503" font-family="'Courier New',monospace" font-size="26.0" fill="#c0c0c0" xml:space="preserve">  call      GetRandomValue           </text>
+<text x="637.3" y="503" font-family="'Courier New',monospace" font-size="26.0" fill="#888" xml:space="preserve">; ask for one</text>
+<text x="60" y="537" font-family="'Courier New',monospace" font-size="26.0" fill="#c0c0c0" xml:space="preserve">  cvtsi2ss  xmm0, eax                </text>
+<text x="637.3" y="537" font-family="'Courier New',monospace" font-size="26.0" fill="#888" xml:space="preserve">; make it a float</text>
+<text x="60" y="570" font-family="'Courier New',monospace" font-size="26.0" fill="#c0c0c0" xml:space="preserve">  mulss     xmm0, [Miss]             </text>
+<text x="637.3" y="570" font-family="'Courier New',monospace" font-size="26.0" fill="#888" xml:space="preserve">; a little better than that</text>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="26.0" fill="#c0c0c0" xml:space="preserve">  addss     xmm0, [r12+Kind.radius]  </text>
+<text x="637.3" y="603" font-family="'Courier New',monospace" font-size="26.0" fill="#888" xml:space="preserve">; so near it always hits</text>
+<text x="60" y="636" font-family="'Courier New',monospace" font-size="26.0" fill="#c0c0c0" xml:space="preserve">  comiss    xmm0, [Way_Length]       </text>
+<text x="637.3" y="636" font-family="'Courier New',monospace" font-size="26.0" fill="#888" xml:space="preserve">; is it farther than the player?</text>
+<text x="60" y="670" font-family="'Courier New',monospace" font-size="26.0" fill="#c0c0c0" xml:space="preserve">  jb        .Attack_Pop_Registers    </text>
+<text x="637.3" y="670" font-family="'Courier New',monospace" font-size="26.0" fill="#888" xml:space="preserve">; branch if not, it missed</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 094</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

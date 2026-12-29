@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 80: Colors, Patches and Textures: Pictures from 1993</text>
+<rect x="40" y="120" width="1120" height="97" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="156" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="156" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Row and column are swapped. The picture falls into</text>
+<text x="105" y="194" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">slanted stripes.</text>
+<rect x="40" y="229" width="1120" height="97" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="265" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="265" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">The byte behind each post is forgotten. After the first</text>
+<text x="105" y="303" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">post, everything is shifted by one.</text>
+<rect x="40" y="338" width="1120" height="135" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="374" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="374" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Red and blue are swapped. In memory red comes first, but</text>
+<text x="105" y="411" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">in the register it is the lowest byte, so in hex it</text>
+<text x="105" y="449" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">stands on the right.</text>
+<rect x="40" y="484" width="1120" height="97" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="520" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="520" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">A picture is loaded before the window is open. Then there</text>
+<text x="105" y="558" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">is no card yet that could take it.</text>
+<rect x="40" y="593" width="1120" height="135" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="629" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="629" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">A patch hangs over the edge. That is allowed, and it</text>
+<text x="105" y="667" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">happens often. What doesn't fit must be left out, not</text>
+<text x="105" y="704" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">painted into the next row.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 080</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

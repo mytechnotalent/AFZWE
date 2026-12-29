@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Why doors need no code here</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 82: Walls: Three Pieces and Doors That Need No Code</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">A closed door is a room whose ceiling lies on the floor. The</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">upper piece is then as high as the whole door, and there you see</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">its picture.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">If a wall shouldn't move along, the map says so with a flag,</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">“upper unpegged” in the editor. That is LINE_TOP_FREE.</text>
+<rect x="40" y="355" width="1120" height="242" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="392" font-family="'Courier New',monospace" font-size="20.9" fill="#c0c0c0" xml:space="preserve">  movss     [Hook], xmm2                           </text>
+<text x="699.6" y="392" font-family="'Courier New',monospace" font-size="20.9" fill="#888" xml:space="preserve">; expect it to hang from there</text>
+<text x="60" y="418" font-family="'Courier New',monospace" font-size="20.9" fill="#c0c0c0" xml:space="preserve">  test      dword [rbx+Line.flags], LINE_TOP_FREE  </text>
+<text x="699.6" y="418" font-family="'Courier New',monospace" font-size="20.9" fill="#888" xml:space="preserve">; is that right?</text>
+<text x="60" y="445" font-family="'Courier New',monospace" font-size="20.9" fill="#c0c0c0" xml:space="preserve">  jnz       .Draw_Upper_Shift                      </text>
+<text x="699.6" y="445" font-family="'Courier New',monospace" font-size="20.9" fill="#888" xml:space="preserve">; branch if it is</text>
+<text x="60" y="472" font-family="'Courier New',monospace" font-size="20.9" fill="#c0c0c0" xml:space="preserve">  mov       ecx, [r12+Side.upper]                  </text>
+<text x="699.6" y="472" font-family="'Courier New',monospace" font-size="20.9" fill="#888" xml:space="preserve">; load the picture</text>
+<text x="60" y="499" font-family="'Courier New',monospace" font-size="20.9" fill="#c0c0c0" xml:space="preserve">  call      High                                   </text>
+<text x="699.6" y="499" font-family="'Courier New',monospace" font-size="20.9" fill="#888" xml:space="preserve">; how high is it?</text>
+<text x="60" y="525" font-family="'Courier New',monospace" font-size="20.9" fill="#c0c0c0" xml:space="preserve">  addss     xmm0, [Bottom]                         </text>
+<text x="699.6" y="525" font-family="'Courier New',monospace" font-size="20.9" fill="#888" xml:space="preserve">; this much above the opening</text>
+<text x="60" y="552" font-family="'Courier New',monospace" font-size="20.9" fill="#c0c0c0" xml:space="preserve">  movss     [Hook], xmm0                           </text>
+<text x="699.6" y="552" font-family="'Courier New',monospace" font-size="20.9" fill="#888" xml:space="preserve">; so a door takes its picture along</text>
+<text x="60" y="579" font-family="'Courier New',monospace" font-size="20.9" fill="#00d4ff" xml:space="preserve">.Draw_Upper_Shift:</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 082</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

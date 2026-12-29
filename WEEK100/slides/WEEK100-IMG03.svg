@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Room 2</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 100: A Second Room: Connecting Rooms, a Door and a Window</text>
+<rect x="40" y="120" width="1120" height="104" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="159" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="159" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">Why so near? UDB helps you too much. A click close to</text>
+<text x="105" y="199" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">an old line jumps onto it.</text>
+<rect x="40" y="236" width="1120" height="144" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="275" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="275" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">Set the sector: ceiling 160, floor 0, light 160, floor</text>
+<text x="105" y="315" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">picture OMETLA04, ceiling OBASEL37. Its walls get</text>
+<text x="105" y="356" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">OCONCI30.</text>
+<rect x="40" y="393" width="1120" height="64" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="432" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">Press ] until the grid says 32 mp.</text>
+<rect x="40" y="469" width="1120" height="104" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="508" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="508" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">Turn the mouse wheel until the picture is so near that</text>
+<text x="105" y="548" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">you see the single squares well, about 80 % or more.</text>
+<rect x="40" y="585" width="1120" height="104" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="624" font-family="'Courier New',monospace" font-size="31" font-weight="bold" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="624" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">Press Ctrl+D and draw the second room, from X = 544 to</text>
+<text x="105" y="664" font-family="'Courier New',monospace" font-size="31" fill="#c0c0c0" xml:space="preserve">X = 1056. It is as deep as the first one.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 100</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

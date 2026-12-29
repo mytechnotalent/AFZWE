@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The Code: watch.asm</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Watches rsp while numbers come and go.</text>
+<rect x="40" y="125" width="1120" height="589" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="163" font-family="'Courier New',monospace" font-size="21.9" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="191" font-family="'Courier New',monospace" font-size="21.9" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="219" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  push      rbx        </text>
+<text x="362.3" y="219" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="247" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  mov       rbx, rsp   </text>
+<text x="362.3" y="247" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; remember where rsp is now</text>
+<text x="60" y="275" font-family="'Courier New',monospace" font-size="21.9" fill="#00d4ff" xml:space="preserve">.main_Push:</text>
+<text x="60" y="303" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  push      11         </text>
+<text x="362.3" y="303" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; first number</text>
+<text x="60" y="331" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  push      22         </text>
+<text x="362.3" y="331" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; second number</text>
+<text x="60" y="359" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  call      Show       </text>
+<text x="362.3" y="359" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; show the top</text>
+<text x="60" y="387" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  push      33         </text>
+<text x="362.3" y="387" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; third number</text>
+<text x="60" y="415" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  push      44         </text>
+<text x="362.3" y="415" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; fourth number</text>
+<text x="60" y="443" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  call      Show       </text>
+<text x="362.3" y="443" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; show the top</text>
+<text x="60" y="471" font-family="'Courier New',monospace" font-size="21.9" fill="#00d4ff" xml:space="preserve">.main_Pop:</text>
+<text x="60" y="499" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  pop       rax        </text>
+<text x="362.3" y="499" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; take 44 off</text>
+<text x="60" y="527" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  pop       rax        </text>
+<text x="362.3" y="527" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; take 33 off</text>
+<text x="60" y="555" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  call      Show       </text>
+<text x="362.3" y="555" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; show the top</text>
+<text x="60" y="583" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  pop       rax        </text>
+<text x="362.3" y="583" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; take 22 off</text>
+<text x="60" y="611" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  pop       rax        </text>
+<text x="362.3" y="611" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; take 11 off</text>
+<text x="60" y="639" font-family="'Courier New',monospace" font-size="21.9" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="667" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax   </text>
+<text x="362.3" y="667" font-family="'Courier New',monospace" font-size="21.9" fill="#888" xml:space="preserve">; load 0, all is well</text>
+<text x="60" y="695" font-family="'Courier New',monospace" font-size="21.9" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 033</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

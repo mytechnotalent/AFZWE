@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The Code: color.asm</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Puts a color together and takes it apart again.</text>
+<rect x="40" y="125" width="1120" height="616" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="159" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="180" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="202" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      rbx                </text>
+<text x="376.3" y="202" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="224" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 32            </text>
+<text x="376.3" y="224" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="246" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Pack:</text>
+<text x="60" y="267" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ebx, RED           </text>
+<text x="376.3" y="267" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load red</text>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  shl       ebx, 8             </text>
+<text x="376.3" y="289" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; make room for green</text>
+<text x="60" y="311" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  or        ebx, GREEN         </text>
+<text x="376.3" y="311" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; put green in</text>
+<text x="60" y="333" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  shl       ebx, 8             </text>
+<text x="376.3" y="333" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; make room for blue</text>
+<text x="60" y="354" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  or        ebx, BLUE          </text>
+<text x="376.3" y="354" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; put blue in</text>
+<text x="60" y="376" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Color]  </text>
+<text x="376.3" y="376" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="398" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, ebx           </text>
+<text x="376.3" y="398" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the color</text>
+<text x="60" y="420" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf             </text>
+<text x="376.3" y="420" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="441" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Unpack:</text>
+<text x="60" y="463" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Green]  </text>
+<text x="376.3" y="463" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="485" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, ebx           </text>
+<text x="376.3" y="485" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; copy the color</text>
+<text x="60" y="507" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  shr       edx, 8             </text>
+<text x="376.3" y="507" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; move green to the right</text>
+<text x="60" y="529" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  and       edx, 0xFF          </text>
+<text x="376.3" y="529" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; keep only green</text>
+<text x="60" y="550" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf             </text>
+<text x="376.3" y="550" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="572" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Dark:</text>
+<text x="60" y="594" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Dark]   </text>
+<text x="376.3" y="594" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="616" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, ebx           </text>
+<text x="376.3" y="616" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; copy the color</text>
+<text x="60" y="637" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  shr       edx, 1             </text>
+<text x="376.3" y="637" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; halve everything</text>
+<text x="60" y="659" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  and       edx, 0x7F7F7F      </text>
+<text x="376.3" y="659" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; remove bits from the neighbor</text>
+<text x="60" y="681" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf             </text>
+<text x="376.3" y="681" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="703" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="724" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 029</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

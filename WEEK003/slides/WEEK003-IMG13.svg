@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="318" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">binary</text>
+<text x="384.5" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The way of writing numbers with two digits.</text>
+<text x="384.5" y="194" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Each place is worth twice as much as the next.</text>
+<line x1="50" y1="211" x2="1150" y2="211" stroke="#1a1a2e"/>
+<text x="60" y="242" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">byte</text>
+<text x="384.5" y="242" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Eight bits. It can hold a number from 0 to</text>
+<text x="384.5" y="276" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">255.</text>
+<line x1="50" y1="294" x2="1150" y2="294" stroke="#1a1a2e"/>
+<text x="60" y="325" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">word, dword, qword</text>
+<text x="384.5" y="325" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Groups of 2, 4 and 8 bytes.</text>
+<line x1="50" y1="342" x2="1150" y2="342" stroke="#1a1a2e"/>
+<text x="60" y="373" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">lowest bit</text>
+<text x="384.5" y="373" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Bit 0, at the right end. It is worth 1.</text>
+<line x1="50" y1="391" x2="1150" y2="391" stroke="#1a1a2e"/>
+<text x="60" y="422" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">highest bit</text>
+<text x="384.5" y="422" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The bit at the left end. It is worth the most.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 003</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">13</text>
+</svg>

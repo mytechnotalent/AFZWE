@@ -1,0 +1,7 @@
+fight 0
+broken 0
+fixed 0
+states 0
+immortal 0
+crowd 0
+slow 0

@@ -1,0 +1,7 @@
+shoot 0
+broken 0
+fixed 0
+shotgun 0
+cross 0
+kick 0
+blast 0

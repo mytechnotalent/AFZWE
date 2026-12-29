@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 1</text>
+<rect x="40" y="126" width="1120" height="337" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="161" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">What you see</text>
+<text x="546.8" y="161" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">What to do</text>
+<line x1="50" y1="179" x2="1150" y2="179" stroke="#1a1a2e"/>
+<text x="60" y="210" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">Your change does not show up</text>
+<text x="546.8" y="210" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Did you save the file? Did you give</text>
+<text x="546.8" y="243" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">all three commands, and not only the</text>
+<text x="546.8" y="277" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">last one?</text>
+<line x1="50" y1="295" x2="1150" y2="295" stroke="#1a1a2e"/>
+<text x="60" y="326" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">unable to open input file</text>
+<text x="546.8" y="326" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">You stand in another folder. Type ls</text>
+<text x="546.8" y="360" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">and look if the file is there.</text>
+<line x1="50" y1="377" x2="1150" y2="377" stroke="#1a1a2e"/>
+<text x="60" y="408" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">The name ends with .asm.txt</text>
+<text x="546.8" y="408" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The editor added an ending. Give the</text>
+<text x="546.8" y="442" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">file its right name.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 001</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">08</text>
+</svg>

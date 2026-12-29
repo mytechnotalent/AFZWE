@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 87: Collision: Walls That Stop You and Stairs That Carry You</text>
+<rect x="40" y="120" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="158" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="158" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">The body is already in the wall. Then no way is allowed,</text>
+<text x="105" y="196" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">and it is stuck forever. So nothing may ever be put into</text>
+<text x="105" y="236" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">a wall, also not by a map or by a new thing.</text>
+<rect x="40" y="272" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="309" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="309" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Dividing by 0. A line with the length 0, or a body that</text>
+<text x="105" y="348" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">stands exactly on a wall. maxss with a small number</text>
+<text x="105" y="387" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">helps.</text>
+<rect x="40" y="423" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="460" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="460" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">The walk is longer than the wall is thick. If a body</text>
+<text x="105" y="500" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">goes 100 units in one picture, it jumps over a thin</text>
+<text x="105" y="538" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">wall. So Next_Picture never lets Step get too large.</text>
+<rect x="40" y="574" width="1120" height="100" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="612" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="612" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Only the middle is tested. Then half of your body sticks</text>
+<text x="105" y="651" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">in the wall.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 087</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="333" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">node</text>
+<text x="271.0" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">An element that holds the address of others.</text>
+<line x1="50" y1="178" x2="1150" y2="178" stroke="#1a1a2e"/>
+<text x="60" y="209" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">linked list</text>
+<text x="271.0" y="209" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A chain of nodes.</text>
+<line x1="50" y1="226" x2="1150" y2="226" stroke="#1a1a2e"/>
+<text x="60" y="257" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">tree</text>
+<text x="271.0" y="257" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Every node points at smaller trees below it.</text>
+<line x1="50" y1="275" x2="1150" y2="275" stroke="#1a1a2e"/>
+<text x="60" y="306" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">root</text>
+<text x="271.0" y="306" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The top node of a tree.</text>
+<line x1="50" y1="323" x2="1150" y2="323" stroke="#1a1a2e"/>
+<text x="60" y="354" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">hash</text>
+<text x="271.0" y="354" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A number that is calculated from data.</text>
+<line x1="50" y1="372" x2="1150" y2="372" stroke="#1a1a2e"/>
+<text x="60" y="403" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">hash table</text>
+<text x="271.0" y="403" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A table in which the place is calculated from the</text>
+<text x="271.0" y="437" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">name.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 056</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">09</text>
+</svg>

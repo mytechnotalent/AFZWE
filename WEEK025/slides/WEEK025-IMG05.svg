@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Register or memory?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 25: Reading and Writing Memory: Sizes, Alignment and Choosing a Place</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">A good habit: load what you need into registers, calculate</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">there, and store the result at the end.</text>
+<rect x="40" y="224" width="1120" height="352" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve"></text>
+<text x="222.3" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Register</text>
+<text x="692.9" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Memory</text>
+<line x1="50" y1="277" x2="1150" y2="277" stroke="#1a1a2e"/>
+<text x="60" y="308" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">how many</text>
+<text x="222.3" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">about 14 free ones</text>
+<text x="692.9" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">as many as you like</text>
+<line x1="50" y1="325" x2="1150" y2="325" stroke="#1a1a2e"/>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">how fast</text>
+<text x="222.3" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">at once</text>
+<text x="692.9" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">some beats, or hundreds if</text>
+<text x="692.9" y="390" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">it isn't in the cache</text>
+<line x1="50" y1="408" x2="1150" y2="408" stroke="#1a1a2e"/>
+<text x="60" y="439" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">how long</text>
+<text x="222.3" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">until somebody needs the</text>
+<text x="222.3" y="472" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">box</text>
+<text x="692.9" y="439" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">until the program ends</text>
+<line x1="50" y1="490" x2="1150" y2="490" stroke="#1a1a2e"/>
+<text x="60" y="521" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">good for</text>
+<text x="222.3" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">what you calculate at the</text>
+<text x="222.3" y="555" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">moment</text>
+<text x="692.9" y="521" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">what must be remembered</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 025</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

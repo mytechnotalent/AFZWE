@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">A question as a value</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 88: Doors and Lifts: The Ray, a Straight Line That Asks Questions</text>
+<rect x="40" y="120" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">For a hand, other lines count than for a bullet. A hand stops at a</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">switch. A bullet flies over it. Should we write Follow_Ray twice? No!</text>
+<rect x="40" y="210" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">call r14 calls whatever it was given. Whoever wants to use a ray</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">brings a function with it. You know function pointers from chapter 36.</text>
+<rect x="40" y="300" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Stops_Ray is the usual question: a line stops the ray if it is a wall,</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">or if the ray hits the step below or the piece above.</text>
+<rect x="40" y="396" width="1120" height="349" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="430" font-family="'Courier New',monospace" font-size="17.9" fill="#00d4ff" xml:space="preserve">.Follow_Ray_Next:</text>
+<text x="60" y="453" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  mov       rcx, rbx          </text>
+<text x="382.3" y="453" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; load the line</text>
+<text x="60" y="476" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  call      Cross_Line        </text>
+<text x="382.3" y="476" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; does the ray cross it?</text>
+<text x="60" y="499" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  comiss    xmm0, [Ray_End]   </text>
+<text x="382.3" y="499" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; is it the nearest one so far?</text>
+<text x="60" y="522" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  jae       .Follow_Ray_Skip  </text>
+<text x="382.3" y="522" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; branch if not</text>
+<text x="60" y="545" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  movss     [Here], xmm0      </text>
+<text x="382.3" y="545" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; keep the place</text>
+<text x="60" y="568" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  mov       rcx, rbx          </text>
+<text x="382.3" y="568" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; load the line</text>
+<text x="60" y="591" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  call      r14               </text>
+<text x="382.3" y="591" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; does this line count?</text>
+<text x="60" y="614" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  test      eax, eax          </text>
+<text x="382.3" y="614" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; is the answer no?</text>
+<text x="60" y="637" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  jz        .Follow_Ray_Skip  </text>
+<text x="382.3" y="637" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; branch if it is</text>
+<text x="60" y="659" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  mov       eax, [Here]       </text>
+<text x="382.3" y="659" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; load the place</text>
+<text x="60" y="682" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  mov       [Ray_End], eax    </text>
+<text x="382.3" y="682" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; the ray ends there</text>
+<text x="60" y="705" font-family="'Courier New',monospace" font-size="17.9" fill="#c0c0c0" xml:space="preserve">  mov       r13, rbx          </text>
+<text x="382.3" y="705" font-family="'Courier New',monospace" font-size="17.9" fill="#888" xml:space="preserve">; keep the line</text>
+<text x="60" y="728" font-family="'Courier New',monospace" font-size="17.9" fill="#00d4ff" xml:space="preserve">.Follow_Ray_Skip:</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 088</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

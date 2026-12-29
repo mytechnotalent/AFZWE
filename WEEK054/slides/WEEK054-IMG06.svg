@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Without the library</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 54: Files: Reading, Writing and Your Own Hex Viewer</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">What is behind fopen? Three calls to the system. CreateFileA</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">opens a file. Don't wonder about its name, it opens old files,</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">too.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The library adds a buffer to this. fwrite puts the bytes only</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">into memory at first and sends them to the system when enough</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">have been collected, or when you close the file.</text>
+<rect x="40" y="389" width="1120" height="354" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="423" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Open:</text>
+<text x="60" y="444" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Name_File]               </text>
+<text x="498.7" y="444" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 1: address of the name</text>
+<text x="60" y="466" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, WRITING                   </text>
+<text x="498.7" y="466" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 2: we want to write</text>
+<text x="60" y="488" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       r8d, r8d                       </text>
+<text x="498.7" y="488" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 3: nobody else may use it</text>
+<text x="60" y="510" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       r9d, r9d                       </text>
+<text x="498.7" y="510" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 4: nothing special</text>
+<text x="60" y="531" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       qword [rsp+32], CREATE_ALWAYS  </text>
+<text x="498.7" y="531" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 5: begin empty</text>
+<text x="60" y="553" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       qword [rsp+40], NORMAL         </text>
+<text x="498.7" y="553" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 6: a normal file</text>
+<text x="60" y="575" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       qword [rsp+48], 0              </text>
+<text x="498.7" y="575" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 7: nothing special</text>
+<text x="60" y="597" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      CreateFileA                    </text>
+<text x="498.7" y="597" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; open it</text>
+<text x="60" y="618" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rbx, rax                       </text>
+<text x="498.7" y="618" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; keep the number of the file</text>
+<text x="60" y="640" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Write:</text>
+<text x="60" y="662" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rcx, rbx                       </text>
+<text x="498.7" y="662" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 1: the file</text>
+<text x="60" y="684" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rdx, [Line]                    </text>
+<text x="498.7" y="684" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 2: address of the bytes</text>
+<text x="60" y="705" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r8d, Line_End-Line             </text>
+<text x="498.7" y="705" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; place 3: how many</text>
+<text x="60" y="727" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 054</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

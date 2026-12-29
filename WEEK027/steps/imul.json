@@ -1,0 +1,73 @@
+{
+ "columns": [
+  "eax",
+  "ecx",
+  "edx",
+  "CF",
+  "OF"
+ ],
+ "step": 3,
+ "ask": [
+  "info registers eax ecx eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 7",
+   "7",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov ecx, -3",
+   "7",
+   "-3",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "imul eax, ecx",
+   "-21",
+   "-3",
+   "?",
+   "0",
+   "0"
+  ],
+  [
+   "imul edx, ecx, 10",
+   "-21",
+   "-3",
+   "-30",
+   "0",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff79c23145a <main+10>:\timul   eax,ecx\n"
+  ],
+  [
+   "info registers eax ecx eflags",
+   "eax            0x7                 7\necx            0xfffffffd          -3\neflags         0x206               [ PF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax ecx eflags",
+   "eax            0xffffffeb          -21\necx            0xfffffffd          -3\neflags         0x286               [ PF SF IF ]\n"
+  ]
+ ]
+}

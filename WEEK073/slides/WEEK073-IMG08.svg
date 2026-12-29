@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="382" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">angle</text>
+<text x="238.5" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">How far something is turned.</text>
+<line x1="50" y1="178" x2="1150" y2="178" stroke="#1a1a2e"/>
+<text x="60" y="209" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">degree</text>
+<text x="238.5" y="209" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">One of 360 equal parts of a full turn.</text>
+<line x1="50" y1="226" x2="1150" y2="226" stroke="#1a1a2e"/>
+<text x="60" y="257" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">radian</text>
+<text x="238.5" y="257" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">An angle, measured by the way along the edge of a</text>
+<text x="238.5" y="291" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">circle with radius 1.</text>
+<line x1="50" y1="309" x2="1150" y2="309" stroke="#1a1a2e"/>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">cosine</text>
+<text x="238.5" y="340" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">How far to the east one step takes you.</text>
+<line x1="50" y1="357" x2="1150" y2="357" stroke="#1a1a2e"/>
+<text x="60" y="388" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">sine</text>
+<text x="238.5" y="388" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">How far to the north one step takes you.</text>
+<line x1="50" y1="406" x2="1150" y2="406" stroke="#1a1a2e"/>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">series</text>
+<text x="238.5" y="437" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A sum whose parts get smaller and smaller.</text>
+<line x1="50" y1="454" x2="1150" y2="454" stroke="#1a1a2e"/>
+<text x="60" y="485" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">tail call</text>
+<text x="238.5" y="485" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A jmp to another function in place of call and ret.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 073</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">08</text>
+</svg>

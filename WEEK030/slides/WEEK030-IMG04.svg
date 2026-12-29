@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Two families</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 30: Comparing and Jumping: cmp and the Conditional Jumps</text>
+<rect x="40" y="120" width="1120" height="60" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="142" font-family="'Courier New',monospace" font-size="18" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="142" font-family="'Courier New',monospace" font-size="18" fill="#c0c0c0" xml:space="preserve">There are two sets of jumps, one for numbers with a sign and one for numbers without. You</text>
+<text x="105" y="166" font-family="'Courier New',monospace" font-size="18" fill="#c0c0c0" xml:space="preserve">know why: FFFFFFFF can mean −1 or 4,294,967,295, and only you know which one you mean.</text>
+<rect x="40" y="188" width="1120" height="84" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="210" font-family="'Courier New',monospace" font-size="18" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="210" font-family="'Courier New',monospace" font-size="18" fill="#c0c0c0" xml:space="preserve">The letters help you to remember them. l is less and g is greater: these words are for</text>
+<text x="105" y="233" font-family="'Courier New',monospace" font-size="18" fill="#c0c0c0" xml:space="preserve">numbers with a sign. b is below and a is above: they are for numbers without a sign, such as</text>
+<text x="105" y="257" font-family="'Courier New',monospace" font-size="18" fill="#c0c0c0" xml:space="preserve">addresses. e is equal and n is not.</text>
+<rect x="40" y="278" width="1120" height="60" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="301" font-family="'Courier New',monospace" font-size="18" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="301" font-family="'Courier New',monospace" font-size="18" fill="#c0c0c0" xml:space="preserve">There are also jumps that look at a single flag: jz and jnz for ZF, js and jns for SF, jc and</text>
+<text x="105" y="324" font-family="'Courier New',monospace" font-size="18" fill="#c0c0c0" xml:space="preserve">jnc for CF, jo and jno for OF. jz and je are the same instruction with the same bytes.</text>
+<rect x="40" y="352" width="1120" height="395" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="381" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">After cmp a, b</text>
+<text x="298.0" y="381" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">With a sign</text>
+<text x="469.9" y="381" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">Which flags?</text>
+<text x="707.9" y="381" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">Without a sign</text>
+<text x="919.4" y="381" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">Which flags?</text>
+<line x1="50" y1="396" x2="1150" y2="396" stroke="#1a1a2e"/>
+<text x="60" y="421" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">a is equal to b</text>
+<text x="298.0" y="421" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">je</text>
+<text x="469.9" y="421" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">ZF = 1</text>
+<text x="707.9" y="421" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">je</text>
+<text x="919.4" y="421" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">ZF = 1</text>
+<line x1="50" y1="435" x2="1150" y2="435" stroke="#1a1a2e"/>
+<text x="60" y="461" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">a is not equal</text>
+<text x="60" y="488" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">to b</text>
+<text x="298.0" y="461" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jne</text>
+<text x="469.9" y="461" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">ZF = 0</text>
+<text x="707.9" y="461" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jne</text>
+<text x="919.4" y="461" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">ZF = 0</text>
+<line x1="50" y1="502" x2="1150" y2="502" stroke="#1a1a2e"/>
+<text x="60" y="528" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">a is less than b</text>
+<text x="298.0" y="528" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jl</text>
+<text x="469.9" y="528" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">SF is not OF</text>
+<text x="707.9" y="528" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jb</text>
+<text x="919.4" y="528" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">CF = 1</text>
+<line x1="50" y1="542" x2="1150" y2="542" stroke="#1a1a2e"/>
+<text x="60" y="567" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">a is less or</text>
+<text x="60" y="595" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">equal</text>
+<text x="298.0" y="567" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jle</text>
+<text x="469.9" y="567" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">ZF = 1, or SF is</text>
+<text x="469.9" y="595" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">not OF</text>
+<text x="707.9" y="567" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jbe</text>
+<text x="919.4" y="567" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">CF = 1 or ZF = 1</text>
+<line x1="50" y1="609" x2="1150" y2="609" stroke="#1a1a2e"/>
+<text x="60" y="634" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">a is greater</text>
+<text x="60" y="662" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">than b</text>
+<text x="298.0" y="634" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jg</text>
+<text x="469.9" y="634" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">ZF = 0, and SF</text>
+<text x="469.9" y="662" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">is OF</text>
+<text x="707.9" y="634" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">ja</text>
+<text x="919.4" y="634" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">CF = 0 and ZF =</text>
+<text x="919.4" y="662" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">0</text>
+<line x1="50" y1="676" x2="1150" y2="676" stroke="#1a1a2e"/>
+<text x="60" y="701" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">a is greater or</text>
+<text x="60" y="729" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">equal</text>
+<text x="298.0" y="701" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jge</text>
+<text x="469.9" y="701" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">SF is OF</text>
+<text x="707.9" y="701" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jae</text>
+<text x="919.4" y="701" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">CF = 0</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 030</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

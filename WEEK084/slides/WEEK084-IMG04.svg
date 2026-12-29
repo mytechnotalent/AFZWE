@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 84: Floors and Ceilings: The Shape of a Leaf and Drawing It</text>
+<rect x="40" y="120" width="1120" height="100" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="158" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="158" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">The map has no nodes. You saved it without a node</text>
+<text x="105" y="196" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">builder. Then Make_Floors gives back 0.</text>
+<rect x="40" y="232" width="1120" height="100" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="270" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="270" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Left and right are swapped. Then each piece keeps what</text>
+<text x="105" y="309" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">it should throw away, and nearly nothing is left.</text>
+<rect x="40" y="345" width="1120" height="140" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="382" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="382" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">The cut is global. Cut_Node calls itself, and the inner</text>
+<text x="105" y="422" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">calls load other cuts. So after coming back, the cut</text>
+<text x="105" y="460" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">must be loaded again.</text>
+<rect x="40" y="496" width="1120" height="100" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="534" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="534" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">Make_Floors before Load_Map. There is no map yet that</text>
+<text x="105" y="573" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">could be cut.</text>
+<rect x="40" y="609" width="1120" height="100" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="646" font-family="'Courier New',monospace" font-size="30" font-weight="bold" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="646" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">The number of a leaf with its mark. Bit 15 must be taken</text>
+<text x="105" y="686" font-family="'Courier New',monospace" font-size="30" fill="#c0c0c0" xml:space="preserve">away before you use it as a number.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 084</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

@@ -1,0 +1,97 @@
+{
+ "columns": [
+  "eax",
+  "SF",
+  "OF",
+  "ecx",
+  "edx"
+ ],
+ "step": 7,
+ "ask": [
+  "info registers eax ecx edx eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 3",
+   "3",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov ecx, 100",
+   "3",
+   "?",
+   "?",
+   "100",
+   "?"
+  ],
+  [
+   "mov edx, 200",
+   "3",
+   "?",
+   "?",
+   "100",
+   "200"
+  ],
+  [
+   "cmp eax, 1",
+   "3",
+   "0",
+   "0",
+   "100",
+   "200"
+  ],
+  [
+   "cmovl ecx, edx",
+   "3",
+   "0",
+   "0",
+   "100",
+   "200"
+  ],
+  [
+   "cmp eax, 8",
+   "3",
+   "1",
+   "0",
+   "100",
+   "200"
+  ],
+  [
+   "cmovl ecx, edx",
+   "3",
+   "1",
+   "0",
+   "200",
+   "200"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff612671468 <main+24>:\tcmovl  ecx,edx\n"
+  ],
+  [
+   "info registers eax ecx edx eflags",
+   "eax            0x3                 3\necx            0x64                100\nedx            0xc8                200\neflags         0x293               [ CF AF SF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax ecx edx eflags",
+   "eax            0x3                 3\necx            0xc8                200\nedx            0xc8                200\neflags         0x293               [ CF AF SF IF ]\n"
+  ]
+ ]
+}

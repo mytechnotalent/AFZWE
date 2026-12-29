@@ -1,0 +1,10 @@
+insertion 0
+quick 0
+race 0
+search 0
+order 0
+broken 0
+fixed 0
+merge 0
+counting 0
+far 0

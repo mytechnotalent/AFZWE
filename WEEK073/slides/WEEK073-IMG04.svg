@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 73: Angles, Sine and Cosine: Calculating Them Yourself and Going Back</text>
+<rect x="40" y="120" width="1120" height="161" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="154" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="154" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Degrees and radians are mixed up. The result is a number</text>
+<text x="105" y="189" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">between −1 and 1, so it looks fine, but it is nonsense. Our</text>
+<text x="105" y="224" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">functions want degrees. The ones from the C library want</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">radians.</text>
+<rect x="40" y="291" width="1120" height="90" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="325" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="325" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Sine and cosine are swapped. Then the player walks to the</text>
+<text x="105" y="360" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">north when they look to the east. Remember: cosine is east, X.</text>
+<rect x="40" y="393" width="1120" height="90" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="426" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="426" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The screen is upside down. Y grows downward there. Subtract</text>
+<text x="105" y="462" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">the sine.</text>
+<rect x="40" y="494" width="1120" height="90" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="528" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="528" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A register is lost. Sine changes xmm0 to xmm3 and eax. Keep</text>
+<text x="105" y="563" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">the angle in memory if you need it twice.</text>
+<rect x="40" y="595" width="1120" height="126" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="629" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="629" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The test for (0, 0) is missing. Then the function divides 0 by</text>
+<text x="105" y="664" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0. The result is not a number, and it infects everything that</text>
+<text x="105" y="699" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">you calculate with it.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 073</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

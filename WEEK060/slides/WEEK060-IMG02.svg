@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New registers</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 60: Floating-Point Numbers: xmm Registers, Rounding and Converting</text>
+<rect x="40" y="120" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="146" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="146" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">Floats don't live in rax. They have 16 registers of their own, xmm0 to xmm15.</text>
+<text x="105" y="174" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">Each one has 128 bits. For one float only the lowest 32 bits are used.</text>
+<rect x="40" y="199" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="225" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="225" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">The two letters at the end mean scalar single: one number, 32 bits. With sd you</text>
+<text x="105" y="252" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">get scalar double, one number with 64 bits. And there is no mov xmm0, 1.5.</text>
+<rect x="40" y="278" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="304" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="304" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">On Windows the first four parameters can also be floats. Then they come in xmm0</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">to xmm3, and the place counts: a float in place 2 comes in xmm1.</text>
+<rect x="40" y="362" width="1120" height="381" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="392" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00d4ff" xml:space="preserve">Instruction</text>
+<text x="336.5" y="392" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00d4ff" xml:space="preserve">What it does</text>
+<text x="737.3" y="392" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00d4ff" xml:space="preserve">For whole numbers</text>
+<line x1="50" y1="407" x2="1150" y2="407" stroke="#1a1a2e"/>
+<text x="60" y="434" font-family="'Courier New',monospace" font-size="23" fill="#00ff41" xml:space="preserve">movss xmm0, [A]</text>
+<text x="336.5" y="434" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">loads or stores a float</text>
+<text x="737.3" y="434" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">mov</text>
+<line x1="50" y1="449" x2="1150" y2="449" stroke="#1a1a2e"/>
+<text x="60" y="475" font-family="'Courier New',monospace" font-size="23" fill="#00ff41" xml:space="preserve">addss xmm0, xmm1</text>
+<text x="336.5" y="475" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">adds</text>
+<text x="737.3" y="475" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">add</text>
+<line x1="50" y1="490" x2="1150" y2="490" stroke="#1a1a2e"/>
+<text x="60" y="517" font-family="'Courier New',monospace" font-size="23" fill="#00ff41" xml:space="preserve">subss xmm0, xmm1</text>
+<text x="336.5" y="517" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">subtracts</text>
+<text x="737.3" y="517" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">sub</text>
+<line x1="50" y1="532" x2="1150" y2="532" stroke="#1a1a2e"/>
+<text x="60" y="558" font-family="'Courier New',monospace" font-size="23" fill="#00ff41" xml:space="preserve">mulss xmm0, xmm1</text>
+<text x="336.5" y="558" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">multiplies</text>
+<text x="737.3" y="558" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">imul</text>
+<line x1="50" y1="573" x2="1150" y2="573" stroke="#1a1a2e"/>
+<text x="60" y="599" font-family="'Courier New',monospace" font-size="23" fill="#00ff41" xml:space="preserve">divss xmm0, xmm1</text>
+<text x="336.5" y="599" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">divides</text>
+<text x="737.3" y="599" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">idiv</text>
+<line x1="50" y1="614" x2="1150" y2="614" stroke="#1a1a2e"/>
+<text x="60" y="641" font-family="'Courier New',monospace" font-size="23" fill="#00ff41" xml:space="preserve">sqrtss xmm0, xmm1</text>
+<text x="336.5" y="641" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">calculates the square root</text>
+<text x="737.3" y="641" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">none</text>
+<line x1="50" y1="656" x2="1150" y2="656" stroke="#1a1a2e"/>
+<text x="60" y="682" font-family="'Courier New',monospace" font-size="23" fill="#00ff41" xml:space="preserve">ucomiss xmm0, xmm1</text>
+<text x="336.5" y="682" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">compares and sets the flags</text>
+<text x="737.3" y="682" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">cmp</text>
+<line x1="50" y1="697" x2="1150" y2="697" stroke="#1a1a2e"/>
+<text x="60" y="724" font-family="'Courier New',monospace" font-size="23" fill="#00ff41" xml:space="preserve">xorps xmm0, xmm0</text>
+<text x="336.5" y="724" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">makes it 0</text>
+<text x="737.3" y="724" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">xor</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 060</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

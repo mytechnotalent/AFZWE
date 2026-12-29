@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The Code: binary.asm</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Shows a number the way it stands in the machine.</text>
+<rect x="40" y="125" width="1120" height="619" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="159" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="181" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="202" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  push      rbx                 </text>
+<text x="388.4" y="202" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="224" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  push      r12                 </text>
+<text x="388.4" y="224" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; push r12 to the stack</text>
+<text x="60" y="246" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40             </text>
+<text x="388.4" y="246" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="268" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       ebx, NUMBER         </text>
+<text x="388.4" y="268" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load the number</text>
+<text x="60" y="290" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       r12d, BITS_OF_BYTE  </text>
+<text x="388.4" y="290" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load the number of bits</text>
+<text x="60" y="312" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Start]   </text>
+<text x="388.4" y="312" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load address of the words</text>
+<text x="60" y="334" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       edx, ebx            </text>
+<text x="388.4" y="334" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load the number</text>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  call      printf              </text>
+<text x="388.4" y="356" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; show both</text>
+<text x="60" y="378" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">.main_Next:</text>
+<text x="60" y="399" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       edx, ebx            </text>
+<text x="388.4" y="399" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; copy the number</text>
+<text x="60" y="421" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  shr       edx, 7              </text>
+<text x="388.4" y="421" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; move the highest bit down</text>
+<text x="60" y="443" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  and       edx, 1              </text>
+<text x="388.4" y="443" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; keep only this bit</text>
+<text x="60" y="465" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Bit]     </text>
+<text x="388.4" y="465" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load address of the text</text>
+<text x="60" y="487" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  call      printf              </text>
+<text x="388.4" y="487" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; show the bit</text>
+<text x="60" y="509" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  shl       ebx, 1              </text>
+<text x="388.4" y="509" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; move all bits to the left</text>
+<text x="60" y="531" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  dec       r12d                </text>
+<text x="388.4" y="531" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; count down</text>
+<text x="60" y="553" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  jnz       .main_Next          </text>
+<text x="388.4" y="553" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; repeat for all bits</text>
+<text x="60" y="575" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_End]     </text>
+<text x="388.4" y="575" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load address of the new line</text>
+<text x="60" y="596" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  call      printf              </text>
+<text x="388.4" y="596" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="618" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="640" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax            </text>
+<text x="388.4" y="640" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load 0, all is well</text>
+<text x="60" y="662" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  add       rsp, 40             </text>
+<text x="388.4" y="662" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; release the stack</text>
+<text x="60" y="684" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  pop       r12                 </text>
+<text x="388.4" y="684" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; pop r12 from the stack</text>
+<text x="60" y="706" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  pop       rbx                 </text>
+<text x="388.4" y="706" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; pop rbx from the stack</text>
+<text x="60" y="728" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  ret                           </text>
+<text x="388.4" y="728" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 003</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">10</text>
+</svg>

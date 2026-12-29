@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Your own microscope</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 54: Files: Reading, Writing and Your Own Hex Viewer</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">To look at such files you need a tool that shows the bytes. It</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">is called a hexdump. Programmers use one all the time, and you</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">can write it now.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">On the left stands the place in the file, in the middle the</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">bytes in hex, on the right the same bytes as letters. A byte</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">that is no letter becomes a point.</text>
+<rect x="40" y="389" width="1120" height="356" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="425" font-family="'Courier New',monospace" font-size="19.7" fill="#00d4ff" xml:space="preserve">.main_Next:</text>
+<text x="60" y="450" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Row]   </text>
+<text x="355.5" y="450" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; place 1: address in memory</text>
+<text x="60" y="475" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  mov       edx, 1       </text>
+<text x="355.5" y="475" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; place 2: bytes of one thing</text>
+<text x="60" y="500" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  mov       r8d, ROW     </text>
+<text x="355.5" y="500" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; place 3: how many things</text>
+<text x="60" y="526" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  mov       r9, rbx      </text>
+<text x="355.5" y="526" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; place 4: the file</text>
+<text x="60" y="551" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  call      fread        </text>
+<text x="355.5" y="551" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; read one row</text>
+<text x="60" y="576" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  cmp       eax, ROW     </text>
+<text x="355.5" y="576" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; was it a whole row?</text>
+<text x="60" y="601" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  jne       .main_Close  </text>
+<text x="355.5" y="601" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; no, that is the end</text>
+<text x="60" y="626" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Row]   </text>
+<text x="355.5" y="626" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; load address of the row</text>
+<text x="60" y="652" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  mov       edx, r12d    </text>
+<text x="355.5" y="652" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; load the place</text>
+<text x="60" y="677" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  call      Show_Row     </text>
+<text x="355.5" y="677" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="702" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  add       r12d, ROW    </text>
+<text x="355.5" y="702" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; go to the next row</text>
+<text x="60" y="727" font-family="'Courier New',monospace" font-size="19.7" fill="#c0c0c0" xml:space="preserve">  jmp       .main_Next   </text>
+<text x="355.5" y="727" font-family="'Courier New',monospace" font-size="19.7" fill="#888" xml:space="preserve">; repeat</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 054</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

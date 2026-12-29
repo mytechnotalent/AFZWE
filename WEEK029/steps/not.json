@@ -1,0 +1,61 @@
+{
+ "columns": [
+  "eax:x",
+  "eax",
+  "ZF"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers eax"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 0",
+   "0x00000000",
+   "0",
+   "?"
+  ],
+  [
+   "not eax",
+   "0xFFFFFFFF",
+   "-1",
+   "?"
+  ],
+  [
+   "mov eax, 5",
+   "0x00000005",
+   "5",
+   "?"
+  ],
+  [
+   "not eax",
+   "0xFFFFFFFA",
+   "-6",
+   "?"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff69f931455 <main+5>:\tnot    eax\n"
+  ],
+  [
+   "info registers eax",
+   "eax            0x0                 0\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax",
+   "eax            0xffffffff          -1\n"
+  ]
+ ]
+}

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">How large is it?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 25: Reading and Writing Memory: Sizes, Alignment and Choosing a Place</text>
+<rect x="40" y="120" width="1120" height="98" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="146" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="146" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">In mov eax, [Health] it is clear that four bytes are meant, because eax has</text>
+<text x="105" y="174" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">four. But in sub [Health], 35 nothing tells NASM the size. A number can be a</text>
+<text x="105" y="201" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">byte or a dword.</text>
+<rect x="40" y="226" width="1120" height="43" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="252" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="252" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">NASM does not remember that you wrote dd behind Health. A label is only a place.</text>
+<rect x="40" y="278" width="1120" height="98" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="304" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="304" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">The address is always the same. The size of the register decides how much is</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">read. The shorter reads give the lowest bytes. You know the reason:</text>
+<text x="105" y="358" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">little-endian.</text>
+<rect x="40" y="390" width="1120" height="354" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="424" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="445" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="467" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40             </text>
+<text x="386.5" y="467" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="489" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Show:</text>
+<text x="60" y="511" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Byte]    </text>
+<text x="386.5" y="511" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="532" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  movzx     edx, byte [Number]  </text>
+<text x="386.5" y="532" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; read one byte</text>
+<text x="60" y="554" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf              </text>
+<text x="386.5" y="554" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="576" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Word]    </text>
+<text x="386.5" y="576" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="598" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  movzx     edx, word [Number]  </text>
+<text x="386.5" y="598" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; read two bytes</text>
+<text x="60" y="619" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf              </text>
+<text x="386.5" y="619" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="641" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Dword]   </text>
+<text x="386.5" y="641" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="663" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, [Number]       </text>
+<text x="386.5" y="663" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; read four bytes</text>
+<text x="60" y="685" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf              </text>
+<text x="386.5" y="685" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="706" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Qword]   </text>
+<text x="386.5" y="706" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="728" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 025</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

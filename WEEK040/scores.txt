@@ -1,0 +1,3 @@
+Ada       12500
+Grace       980
+Alan         42

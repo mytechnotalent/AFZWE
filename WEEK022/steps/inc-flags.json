@@ -1,0 +1,73 @@
+{
+ "columns": [
+  "al:u",
+  "CF",
+  "ZF"
+ ],
+ "step": 4,
+ "ask": [
+  "info registers al eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov al, 255",
+   "255",
+   "?",
+   "?"
+  ],
+  [
+   "add al, 1",
+   "0",
+   "1",
+   "1"
+  ],
+  [
+   "mov al, 255",
+   "255",
+   "1",
+   "1"
+  ],
+  [
+   "inc al",
+   "0",
+   "1",
+   "1"
+  ],
+  [
+   "mov al, 5",
+   "5",
+   "1",
+   "1"
+  ],
+  [
+   "add al, 1",
+   "6",
+   "0",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6f6b01456 <main+6>:\tinc    al\n"
+  ],
+  [
+   "info registers al eflags",
+   "al             0xff                -1\neflags         0x257               [ CF PF AF ZF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers al eflags",
+   "al             0x0                 0\neflags         0x257               [ CF PF AF ZF IF ]\n"
+  ]
+ ]
+}

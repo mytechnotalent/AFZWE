@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Reading a dump</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 4: Hex: Binary for People and Reading a Memory Dump</text>
+<rect x="40" y="120" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="145" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="145" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">On the left stands the address of the first byte of the row, also in hex. In the</text>
+<text x="105" y="171" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">middle are sixteen bytes. On the right are the same bytes again, shown as letters.</text>
+<rect x="40" y="195" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="220" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Every letter has a number. T is 0x54, h is 0x68 and a space is 0x20. You will learn</text>
+<text x="105" y="246" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">more about that in chapter 35. For now, notice that memory holds only bytes.</text>
+<rect x="40" y="270" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="295" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="295" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">00 FF 00 is bright green. FF FF FF has all three at their largest, and that is</text>
+<text x="105" y="321" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">white. The green of the letters FV on the cover of this book is 3D FF 8B.</text>
+<rect x="40" y="351" width="1120" height="58" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="390" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">00000000  54 68 65 20 74 6F 6F 6C  73 20 77 6F 72 6B 2E 0A   The tools work..</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 004</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

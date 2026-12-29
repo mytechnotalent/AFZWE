@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Writing with pictures</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 95: Health, Damage and the End of a Level</text>
+<rect x="40" y="120" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Where do the big red numbers come from? Not from a font. The WAD holds a</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">picture for each digit, STTNUM0 to STTNUM9, and one for each letter.</text>
+<rect x="40" y="202" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="230" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="230" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A number must be cut into digits first. You know how from chapter 28: divide</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">by 10, and the rest is the last digit. This gives the digits from right to</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">left.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">For the names of the pictures there is a nice trick. The name is a number</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">with 8 bytes, and the digit is its seventh letter.</text>
+<rect x="40" y="402" width="1120" height="333" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="436" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.Draw_Number_Next:</text>
+<text x="60" y="457" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       eax, ebx           </text>
+<text x="376.3" y="457" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; copy the number</text>
+<text x="60" y="479" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       edx, edx           </text>
+<text x="376.3" y="479" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; div needs edx</text>
+<text x="60" y="501" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r10d, 10           </text>
+<text x="376.3" y="501" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load ten</text>
+<text x="60" y="523" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  div       r10d               </text>
+<text x="376.3" y="523" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; the rest is the last digit</text>
+<text x="60" y="544" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ebx, eax           </text>
+<text x="376.3" y="544" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; keep what is before it</text>
+<text x="60" y="566" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       r12d, DIGIT_WIDTH  </text>
+<text x="376.3" y="566" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; one digit to the left</text>
+<text x="60" y="588" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       r10, [Digits]      </text>
+<text x="376.3" y="588" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the table</text>
+<text x="60" y="610" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       eax, [r10+rdx*4]   </text>
+<text x="376.3" y="610" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the picture</text>
+<text x="60" y="631" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r8d, r13d          </text>
+<text x="376.3" y="631" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load Y</text>
+<text x="60" y="653" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, r12d          </text>
+<text x="376.3" y="653" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load X</text>
+<text x="60" y="675" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ecx, eax           </text>
+<text x="376.3" y="675" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the picture</text>
+<text x="60" y="697" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Draw_Paper         </text>
+<text x="376.3" y="697" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; draw it</text>
+<text x="60" y="718" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 095</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

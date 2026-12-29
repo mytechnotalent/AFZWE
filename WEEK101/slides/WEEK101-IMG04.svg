@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 101: A Second Room: Stairs and Finding What You Forget</text>
+<rect x="40" y="120" width="1120" height="94" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="155" font-family="'Courier New',monospace" font-size="28" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="155" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">The new room sticks to the old one. You were too far away.</text>
+<text x="105" y="191" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">Undo, and turn the mouse wheel.</text>
+<rect x="40" y="225" width="1120" height="167" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="260" font-family="'Courier New',monospace" font-size="28" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="260" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">The door doesn't open. The action is missing on the side</text>
+<text x="105" y="296" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">where you stand, or the line lies the wrong way around: its</text>
+<text x="105" y="333" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">front must point to the room. Press F in the mode for lines</text>
+<text x="105" y="369" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">to turn it.</text>
+<rect x="40" y="403" width="1120" height="203" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="438" font-family="'Courier New',monospace" font-size="28" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="438" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">The pictures beside the door rise with it. Textures hang</text>
+<text x="105" y="474" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">from the ceiling, and here the ceiling moves. Doom has the</text>
+<text x="105" y="511" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">flag Lower Unpegged for this: it nails the texture to the</text>
+<text x="105" y="547" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">floor. Make Door sets it. Our small engine doesn't look at</text>
+<text x="105" y="583" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">this flag. You know where to add it: in wall.asm.</text>
+<rect x="40" y="617" width="1120" height="94" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="652" font-family="'Courier New',monospace" font-size="28" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="652" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">A step can't be climbed. It is higher than 24, or there is</text>
+<text x="105" y="688" font-family="'Courier New',monospace" font-size="28" fill="#c0c0c0" xml:space="preserve">less than 56 of room above it.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 101</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

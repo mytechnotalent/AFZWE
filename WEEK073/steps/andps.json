@@ -1,0 +1,45 @@
+{
+ "columns": [
+  "xmm0:f",
+  "xmm0:x1"
+ ],
+ "step": 2,
+ "ask": [
+  "print $xmm0.v4_float"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [Angle]",
+   "-2.5",
+   "0xC0200000"
+  ],
+  [
+   "andps xmm0, [NoSign]",
+   "2.5",
+   "0x40200000"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6ae451458 <main+8>:\tandps  xmm0,XMMWORD PTR [rip+0x1ba1]        # 0x7ff6ae453000 <__data_start__>\n"
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$1 = {-2.5, 0, 0, 0}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$2 = {2.5, 0, 0, 0}\n"
+  ]
+ ]
+}

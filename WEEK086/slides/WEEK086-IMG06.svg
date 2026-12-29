@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The eye follows</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 86: Looking and Walking: Your Feet, Your Head, Your Mouse</text>
+<rect x="40" y="120" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="146" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="146" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">Set_Eye puts the eye 41 units above the feet. But not at once! Later you will</text>
+<text x="105" y="174" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">climb stairs. If the eye jumped by 16 units with each step, you would feel sick.</text>
+<rect x="40" y="199" width="1120" height="98" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="225" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="225" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">minss is enough for that: take the wanted height or the highest place allowed</text>
+<text x="105" y="252" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">now, whichever is lower. And downward? There is no limit. If you fall, the eye</text>
+<text x="105" y="280" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">falls with you.</text>
+<rect x="40" y="305" width="1120" height="70" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="331" font-family="'Courier New',monospace" font-size="21" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="331" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">At the start of the program, the eye lies on the floor and rises for a quarter</text>
+<text x="105" y="358" font-family="'Courier New',monospace" font-size="21" fill="#c0c0c0" xml:space="preserve">of a second. It looks as if you stood up.</text>
+<rect x="40" y="390" width="1120" height="270" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  movss     xmm0, [Player+Body.z]  </text>
+<text x="627.1" y="432" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the height of the feet</text>
+<text x="60" y="466" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  addss     xmm0, [Eye_Height]     </text>
+<text x="627.1" y="466" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; here the eye wants to be</text>
+<text x="60" y="501" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  movss     xmm1, [Climb_Speed]    </text>
+<text x="627.1" y="501" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; units in one second</text>
+<text x="60" y="535" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mulss     xmm1, [Step]           </text>
+<text x="627.1" y="535" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; units in this picture</text>
+<text x="60" y="570" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  addss     xmm1, [Eye+8]          </text>
+<text x="627.1" y="570" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the highest place for now</text>
+<text x="60" y="604" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  minss     xmm0, xmm1             </text>
+<text x="627.1" y="604" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; not faster than that</text>
+<text x="60" y="639" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  movss     [Eye+8], xmm0          </text>
+<text x="627.1" y="639" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; store the height</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 086</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

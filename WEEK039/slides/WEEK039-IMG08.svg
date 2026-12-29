@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The Code: align.asm</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Looks at the last digit of rsp.</text>
+<rect x="40" y="125" width="1120" height="616" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="167" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="201" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="236" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, esp     </text>
+<text x="465.1" y="236" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; copy the lower half of rsp</text>
+<text x="60" y="270" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40      </text>
+<text x="465.1" y="270" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="305" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Calculate:</text>
+<text x="60" y="339" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  and       eax, 15      </text>
+<text x="465.1" y="339" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; keep the lowest four bits</text>
+<text x="60" y="374" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       ecx, esp     </text>
+<text x="465.1" y="374" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; copy the lower half of rsp</text>
+<text x="60" y="409" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  and       ecx, 15      </text>
+<text x="465.1" y="409" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; keep the lowest four bits</text>
+<text x="60" y="443" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Show:</text>
+<text x="60" y="478" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       r8d, ecx     </text>
+<text x="465.1" y="478" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the second number</text>
+<text x="60" y="512" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       edx, eax     </text>
+<text x="465.1" y="512" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the first number</text>
+<text x="60" y="547" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text]  </text>
+<text x="465.1" y="547" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="581" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  call      printf       </text>
+<text x="465.1" y="581" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; show both</text>
+<text x="60" y="616" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="650" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax     </text>
+<text x="465.1" y="650" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load 0, all is well</text>
+<text x="60" y="685" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       rsp, 40      </text>
+<text x="465.1" y="685" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; release the stack</text>
+<text x="60" y="720" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  ret                    </text>
+<text x="465.1" y="720" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 039</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">08</text>
+</svg>

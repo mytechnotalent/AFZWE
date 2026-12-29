@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Seven steps</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 44: Finding Mistakes Like a Professional: Seven Steps and Three Cases</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Step 4 is the heart. In chapter 18 you learned to walk with</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">stepi. For a loop with a thousand rounds that is no fun. So here</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">are better tools.</text>
+<rect x="40" y="257" width="1120" height="490" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="286" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve"></text>
+<text x="99.7" y="286" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Step</text>
+<text x="403.8" y="286" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">What it means</text>
+<line x1="50" y1="301" x2="1150" y2="301" stroke="#1a1a2e"/>
+<text x="60" y="326" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">1</text>
+<text x="99.7" y="326" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Make it happen again.</text>
+<text x="403.8" y="326" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Find an input for which it goes wrong every time. What</text>
+<text x="403.8" y="353" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">you can't repeat, you can't examine.</text>
+<line x1="50" y1="368" x2="1150" y2="368" stroke="#1a1a2e"/>
+<text x="60" y="393" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">2</text>
+<text x="99.7" y="393" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Make it small.</text>
+<text x="403.8" y="393" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Remove everything that is not needed for the mistake.</text>
+<text x="403.8" y="421" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Three numbers and not three hundred.</text>
+<line x1="50" y1="435" x2="1150" y2="435" stroke="#1a1a2e"/>
+<text x="60" y="460" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">3</text>
+<text x="99.7" y="460" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Say what you expect.</text>
+<text x="403.8" y="460" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Write the right numbers on paper, before you look.</text>
+<line x1="50" y1="474" x2="1150" y2="474" stroke="#1a1a2e"/>
+<text x="60" y="500" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">4</text>
+<text x="99.7" y="500" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Look.</text>
+<text x="403.8" y="500" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Find the first moment at which reality differs from</text>
+<text x="403.8" y="527" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">your paper.</text>
+<line x1="50" y1="542" x2="1150" y2="542" stroke="#1a1a2e"/>
+<text x="60" y="567" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">5</text>
+<text x="99.7" y="567" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Explain it.</text>
+<text x="403.8" y="567" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Say in one sentence what goes wrong and why. Before you</text>
+<text x="403.8" y="594" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">know that, change nothing.</text>
+<line x1="50" y1="609" x2="1150" y2="609" stroke="#1a1a2e"/>
+<text x="60" y="634" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">6</text>
+<text x="99.7" y="634" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Repair one thing.</text>
+<text x="403.8" y="634" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Only one. Then test again. If it didn't help, take it</text>
+<text x="403.8" y="661" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">back.</text>
+<line x1="50" y1="676" x2="1150" y2="676" stroke="#1a1a2e"/>
+<text x="60" y="701" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">7</text>
+<text x="99.7" y="701" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Keep the test.</text>
+<text x="403.8" y="701" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The next mistake is born when you repair or extend</text>
+<text x="403.8" y="729" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">something.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 044</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

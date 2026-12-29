@@ -1,0 +1,61 @@
+{
+ "columns": [
+  "edx",
+  "eax",
+  "CF"
+ ],
+ "step": 4,
+ "ask": [
+  "info registers edx eax eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, -1",
+   "?",
+   "-1",
+   "?"
+  ],
+  [
+   "mov edx, 0",
+   "0",
+   "-1",
+   "?"
+  ],
+  [
+   "add eax, 1",
+   "0",
+   "0",
+   "1"
+  ],
+  [
+   "adc edx, 0",
+   "1",
+   "0",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff64a12145d <main+13>:\tadc    edx,0x0\n"
+  ],
+  [
+   "info registers edx eax eflags",
+   "edx            0x0                 0\neax            0x0                 0\neflags         0x257               [ CF PF AF ZF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers edx eax eflags",
+   "edx            0x1                 1\neax            0x0                 0\neflags         0x202               [ IF ]\n"
+  ]
+ ]
+}

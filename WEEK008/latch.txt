@@ -1,0 +1,4 @@
+data 1  write 1  kept 1
+data 0  write 0  kept 1
+data 0  write 1  kept 0
+data 1  write 0  kept 0

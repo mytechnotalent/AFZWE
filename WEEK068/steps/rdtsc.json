@@ -1,0 +1,81 @@
+{
+ "columns": [
+  "eax",
+  "ecx",
+  "ZF",
+  "bl:u"
+ ],
+ "step": 6,
+ "ask": [
+  "info registers ebx"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov ebx, 0",
+   "?",
+   "?",
+   "?",
+   "0"
+  ],
+  [
+   "rdtsc",
+   "?",
+   "?",
+   "?",
+   "0"
+  ],
+  [
+   "mov ecx, eax",
+   "?",
+   "?",
+   "?",
+   "0"
+  ],
+  [
+   "rdtsc",
+   "?",
+   "?",
+   "?",
+   "0"
+  ],
+  [
+   "sub eax, ecx",
+   "?",
+   "?",
+   "0",
+   "0"
+  ],
+  [
+   "setnz bl",
+   "?",
+   "?",
+   "0",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7fa11145d <main+13>:\tsetne  bl\n"
+  ],
+  [
+   "info registers ebx",
+   "ebx            0x0                 0\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers ebx",
+   "ebx            0x1                 1\n"
+  ]
+ ]
+}

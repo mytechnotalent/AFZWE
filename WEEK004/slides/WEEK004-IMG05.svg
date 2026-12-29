@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">How to write it</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 4: Hex: Binary for People and Reading a Memory Dump</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The x in 0x comes from hex. Large and small letters are the</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">same: 0x2a is 0x2A.</text>
+<rect x="40" y="224" width="1120" height="202" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">You write</text>
+<text x="238.5" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">It means</text>
+<text x="790.2" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Its value</text>
+<line x1="50" y1="277" x2="1150" y2="277" stroke="#1a1a2e"/>
+<text x="60" y="308" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">10</text>
+<text x="238.5" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">our usual system, called decimal</text>
+<text x="790.2" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">ten</text>
+<line x1="50" y1="325" x2="1150" y2="325" stroke="#1a1a2e"/>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">0b10</text>
+<text x="238.5" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">binary</text>
+<text x="790.2" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">two</text>
+<line x1="50" y1="374" x2="1150" y2="374" stroke="#1a1a2e"/>
+<text x="60" y="405" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">0x10</text>
+<text x="238.5" y="405" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">hex</text>
+<text x="790.2" y="405" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">sixteen</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 004</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

@@ -1,0 +1,2 @@
+255 + 1 in a byte   0
+0 - 1 in a dword    4294967295

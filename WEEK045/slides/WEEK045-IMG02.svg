@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The game</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 45: Project: A Text Adventure, Planning a World as a Table</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">This is what the game writes. In between you type letters: n, s,</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">w and e to walk, t to take what lies there, b to look into your</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">bag, and q to quit.</text>
+<rect x="40" y="257" width="1120" height="487" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="297" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">Type n, s, w, e to walk, t to take, b for the bag, q to quit.</text>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="60" y="363" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">== Lobby ==</text>
+<text x="60" y="396" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">A dead screen. Rain at the window.</text>
+<text x="60" y="429" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="60" y="461" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">== Corridor ==</text>
+<text x="60" y="494" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">Cables hang from the ceiling. Somewhere a fan runs.</text>
+<text x="60" y="527" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">The door is locked. A small red light waits for a card.</text>
+<text x="60" y="560" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="60" y="592" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">== Office ==</text>
+<text x="60" y="625" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">Cold coffee. Somebody left in a hurry.</text>
+<text x="60" y="658" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">You see a keycard.</text>
+<text x="60" y="691" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">You take a keycard.</text>
+<text x="60" y="723" font-family="'Courier New',monospace" font-size="25.6" fill="#c0c0c0" xml:space="preserve">You carry a keycard.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 045</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

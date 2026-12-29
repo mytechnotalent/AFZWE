@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Step 3: chips and the exit</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 70: Project: A 2D Game, Chips, Guards and the End</text>
+<rect x="40" y="120" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Take_Things looks at the tile below the center of the player. If there is an</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">o, the letter in the map becomes a point. The chip is gone, because the map</text>
+<text x="105" y="205" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">has changed.</text>
+<rect x="40" y="231" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">When the last chip is taken, the program writes an O into the map where the</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">E was. This letter has another look in the table, white.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The points are shown with six digits. The function Write_Score for this was</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">your work in chapter 35.</text>
+<rect x="40" y="402" width="1120" height="304" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="444" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.Take_Things_Chip:</text>
+<text x="60" y="478" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       byte [rax], '.'             </text>
+<text x="708.1" y="478" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the tile is empty now</text>
+<text x="60" y="513" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       dword [Score], 10           </text>
+<text x="708.1" y="513" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; ten points</text>
+<text x="60" y="547" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dec       dword [Chips]               </text>
+<text x="708.1" y="547" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; one chip less</text>
+<text x="60" y="582" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  jnz       .Take_Things_Pop_Registers  </text>
+<text x="708.1" y="582" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; there are more</text>
+<text x="60" y="616" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       rax, [Exit]                 </text>
+<text x="708.1" y="616" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load address of the exit</text>
+<text x="60" y="651" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       byte [rax], 'O'             </text>
+<text x="708.1" y="651" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; open it</text>
+<text x="60" y="686" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.Take_Things_Pop_Registers:</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 070</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

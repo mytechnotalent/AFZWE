@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The first bytes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 65: Inside a Program File: The PE Format and the Linker</text>
+<rect x="40" y="120" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">(Format-Hex also shows the letters on the right. They are left out</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">here.) Every program for Windows begins with 4D 5A, the letters MZ.</text>
+<rect x="40" y="210" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">At place 0x3C stands a number: 80 00 00 00, so 0x80. There the real</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">header begins, with PE, portable executable. Behind it comes 64 86.</text>
+<rect x="40" y="300" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">The program header reads its own file and looks at exactly these</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">places. GetModuleFileNameA tells it where the file lies.</text>
+<rect x="40" y="396" width="1120" height="348" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="434" font-family="'Courier New',monospace" font-size="22.7" font-weight="bold" fill="#00ff41" xml:space="preserve">PS&gt;</text>
+<text x="100.9" y="434" font-family="'Courier New',monospace" font-size="22.7" fill="#ffffff" xml:space="preserve"> Format-Hex order.exe</text>
+<text x="60" y="463" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve"></text>
+<text x="60" y="492" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000000 4D 5A 90 00 03 00 00 00 04 00 00 00 FF FF 00 00</text>
+<text x="60" y="521" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000010 B8 00 00 00 00 00 00 00 40 00 00 00 00 00 00 00</text>
+<text x="60" y="550" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000020 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00</text>
+<text x="60" y="579" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000030 00 00 00 00 00 00 00 00 00 00 00 00 80 00 00 00</text>
+<text x="60" y="608" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000040 0E 1F BA 0E 00 B4 09 CD 21 B8 01 4C CD 21 54 68</text>
+<text x="60" y="638" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000050 69 73 20 70 72 6F 67 72 61 6D 20 63 61 6E 6E 6F</text>
+<text x="60" y="667" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000060 74 20 62 65 20 72 75 6E 20 69 6E 20 44 4F 53 20</text>
+<text x="60" y="696" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000070 6D 6F 64 65 2E 0D 0D 0A 24 00 00 00 00 00 00 00</text>
+<text x="60" y="725" font-family="'Courier New',monospace" font-size="22.7" fill="#c0c0c0" xml:space="preserve">0000000000000080 50 45 00 00 64 86 13 00 C5 AD 30 6B 00 80 01 00</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 065</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

@@ -1,0 +1,15 @@
+health 0
+twoways 0
+door 0
+shield 0
+nojump 30
+largest 42
+order 4
+gaps 1
+path 17
+broken 0
+fixed 1
+fall 20
+between 1
+leap 1
+screen 99

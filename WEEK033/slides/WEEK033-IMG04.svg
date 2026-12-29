@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Last in, first out</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 33: The Stack: push and pop, Byte by Byte</text>
+<rect x="40" y="120" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="145" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="145" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">What you push last comes off first. That is called LIFO, last in, first out. This</text>
+<text x="105" y="171" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">simple rule is good for three things.</text>
+<rect x="40" y="195" width="1120" height="93" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="220" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">If you keep several registers safe, you must take them off in the opposite order.</text>
+<text x="105" y="246" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">That is why our programs end with a list of pop that is the beginning read</text>
+<text x="105" y="272" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">backwards.</text>
+<rect x="40" y="296" width="1120" height="93" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="321" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="321" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">2. Turn an order around. In chapter 20 you divided 507 by 10 and got the digits 7,</text>
+<text x="105" y="347" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">then 0, then 5. That is the wrong way for the screen. Push each digit as you find</text>
+<text x="105" y="373" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">it.</text>
+<rect x="40" y="403" width="1120" height="270" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="445" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, 8       </text>
+<text x="465.1" y="445" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load a number</text>
+<text x="60" y="479" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  push      rax          </text>
+<text x="465.1" y="479" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; keep it safe</text>
+<text x="60" y="514" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, 6       </text>
+<text x="465.1" y="514" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load another number</text>
+<text x="60" y="548" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  imul      eax, eax, 7  </text>
+<text x="465.1" y="548" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; calculate with it</text>
+<text x="60" y="583" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  pop       rcx          </text>
+<text x="465.1" y="583" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; get the first number back</text>
+<text x="60" y="617" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       eax, ecx     </text>
+<text x="465.1" y="617" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; add it</text>
+<text x="60" y="652" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  ret                    </text>
+<text x="465.1" y="652" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 033</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

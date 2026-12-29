@@ -1,0 +1,50 @@
+{
+ "columns": [
+  "xmm0:i4",
+  "xmm1:i4"
+ ],
+ "step": 3,
+ "ask": [
+  "print $xmm0.v4_int32"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "movdqa xmm0, [Left]",
+   "1  2  3  4",
+   "?"
+  ],
+  [
+   "movdqu xmm1, [Right]",
+   "1  2  3  4",
+   "10  20  30  40"
+  ],
+  [
+   "paddd xmm0, xmm1",
+   "11  22  33  44",
+   "10  20  30  40"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff694d21460 <main+16>:\tpaddd  xmm0,xmm1\n"
+  ],
+  [
+   "print $xmm0.v4_int32",
+   "$1 = {1, 2, 3, 4}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_int32",
+   "$2 = {11, 22, 33, 44}\n"
+  ]
+ ]
+}

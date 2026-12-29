@@ -1,0 +1,81 @@
+{
+ "columns": [
+  "rip",
+  "eax",
+  "SF",
+  "ecx"
+ ],
+ "step": 5,
+ "ask": [
+  "info registers eax eflags rip"
+ ],
+ "rows": [
+  [
+   "",
+   "main",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 1",
+   "main+5",
+   "1",
+   "?",
+   "?"
+  ],
+  [
+   "sub eax, 2",
+   "main+8",
+   "-1",
+   "1",
+   "?"
+  ],
+  [
+   "jns .main_Alive",
+   "main+10",
+   "-1",
+   "1",
+   "?"
+  ],
+  [
+   "add eax, 5",
+   "main+13",
+   "4",
+   "0",
+   "?"
+  ],
+  [
+   "jns .main_Alive",
+   ".main_Alive",
+   "4",
+   "0",
+   "?"
+  ],
+  [
+   "mov ecx, 1",
+   ".main_Alive+5",
+   "4",
+   "0",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7274a145d <main+13>:\tjns    0x7ff7274a1464 <main.main_Alive>\n"
+  ],
+  [
+   "info registers eax eflags rip",
+   "eax            0x4                 4\neflags         0x213               [ CF AF IF ]\nrip            0x7ff7274a145d      0x7ff7274a145d <main+13>\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax eflags rip",
+   "eax            0x4                 4\neflags         0x213               [ CF AF IF ]\nrip            0x7ff7274a1464      0x7ff7274a1464 <main.main_Alive>\n"
+  ]
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "columns": [
+  "eax",
+  "[Door]:dw"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers eax",
+  "x/1dw &Door"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "0"
+  ],
+  [
+   "mov eax, 1",
+   "1",
+   "0"
+  ],
+  [
+   "xchg eax, [Door]",
+   "0",
+   "1"
+  ],
+  [
+   "mov eax, 1",
+   "1",
+   "1"
+  ],
+  [
+   "xchg eax, [Door]",
+   "1",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6230c1455 <main+5>:\txchg   DWORD PTR [rip+0x1ba5],eax        # 0x7ff6230c3000 <__data_start__>\n"
+  ],
+  [
+   "info registers eax",
+   "eax            0x1                 1\n"
+  ],
+  [
+   "x/1dw &Door",
+   "0x7ff6230c3000 <__data_start__>:\t0\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax",
+   "eax            0x0                 0\n"
+  ],
+  [
+   "x/1dw &Door",
+   "0x7ff6230c3000 <__data_start__>:\t1\n"
+  ]
+ ]
+}

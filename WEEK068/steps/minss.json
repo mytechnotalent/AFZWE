@@ -1,0 +1,49 @@
+{
+ "columns": [
+  "xmm0:f"
+ ],
+ "step": 2,
+ "ask": [
+  "print $xmm0.v4_float"
+ ],
+ "rows": [
+  [
+   "",
+   "?"
+  ],
+  [
+   "movss xmm0, [Ball]",
+   "830"
+  ],
+  [
+   "minss xmm0, [Edge]",
+   "800"
+  ],
+  [
+   "movss xmm0, [Inside]",
+   "120"
+  ],
+  [
+   "minss xmm0, [Edge]",
+   "120"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff601431458 <main+8>:\tminss  xmm0,DWORD PTR [rip+0x1ba8]        # 0x7ff601433008 <Edge>\n"
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$1 = {830, 0, 0, 0}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$2 = {800, 0, 0, 0}\n"
+  ]
+ ]
+}

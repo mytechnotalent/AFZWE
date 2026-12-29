@@ -1,0 +1,8 @@
+twins 0
+widen 0
+trace 250
+gaps 13
+broken 4294967256
+fixed 20
+warm 6
+bounce 92

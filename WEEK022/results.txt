@@ -1,0 +1,7 @@
+flags 0
+order 1
+gaps 1
+broken 0
+fixed 1
+answer 1
+defeated 2

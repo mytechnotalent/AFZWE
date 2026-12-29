@@ -1,0 +1,8 @@
+game 0
+level 0
+broken 0
+fixed 0
+heal 0
+time 0
+next 0
+waves 0

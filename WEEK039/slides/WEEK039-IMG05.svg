@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The door to thousands of functions</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 39: The Windows x64 Calling Convention: Alignment, Shadow Space and the C Library</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">You can use everything now that follows the contract. That</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">includes the whole C library: hundreds of functions that come</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">with your tools.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">A page with this kind of table is called the documentation of a</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">library. In the internet you find the documentation of every</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">function above.</text>
+<rect x="40" y="389" width="1120" height="352" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="418" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">Function</text>
+<text x="192.2" y="418" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">It gets</text>
+<text x="655.0" y="418" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">It gives back</text>
+<line x1="50" y1="433" x2="1150" y2="433" stroke="#1a1a2e"/>
+<text x="60" y="458" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">putchar</text>
+<text x="192.2" y="458" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">a letter</text>
+<text x="655.0" y="458" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the same letter</text>
+<line x1="50" y1="472" x2="1150" y2="472" stroke="#1a1a2e"/>
+<text x="60" y="498" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">puts</text>
+<text x="192.2" y="498" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the address of a text</text>
+<text x="655.0" y="498" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">writes it with a new line at the end</text>
+<line x1="50" y1="512" x2="1150" y2="512" stroke="#1a1a2e"/>
+<text x="60" y="537" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">strlen</text>
+<text x="192.2" y="537" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the address of a text</text>
+<text x="655.0" y="537" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">how many letters it has</text>
+<line x1="50" y1="551" x2="1150" y2="551" stroke="#1a1a2e"/>
+<text x="60" y="577" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">toupper</text>
+<text x="192.2" y="577" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">a letter</text>
+<text x="655.0" y="577" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the large letter</text>
+<line x1="50" y1="591" x2="1150" y2="591" stroke="#1a1a2e"/>
+<text x="60" y="616" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">atoi</text>
+<text x="192.2" y="616" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the address of a text with digits</text>
+<text x="655.0" y="616" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the number</text>
+<line x1="50" y1="631" x2="1150" y2="631" stroke="#1a1a2e"/>
+<text x="60" y="656" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">getchar</text>
+<text x="192.2" y="656" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">nothing</text>
+<text x="655.0" y="656" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the next letter from the keyboard</text>
+<line x1="50" y1="670" x2="1150" y2="670" stroke="#1a1a2e"/>
+<text x="60" y="696" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">malloc</text>
+<text x="192.2" y="696" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">a number of bytes</text>
+<text x="655.0" y="696" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the address of new memory on the</text>
+<text x="655.0" y="723" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">heap</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 039</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

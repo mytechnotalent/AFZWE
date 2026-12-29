@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">A function that uses its frame</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 36: Frames: Local Variables and rbp as a Fixed Point</text>
+<rect x="40" y="120" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Show_Average gets three numbers. It keeps the sum and the rest in its frame,</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">because printf would destroy them in most registers.</text>
+<rect x="40" y="202" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="230" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="230" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">[rbp-4] is the sum and [rbp-8] is the rest. In other languages you would</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">write sum and rest, and a program called compiler would choose the</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">distances.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Does two things at once: mov rsp, rbp and pop rbp. The room and the frame</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">are gone.</text>
+<rect x="40" y="402" width="1120" height="333" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="436" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="457" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="479" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40       </text>
+<text x="325.2" y="479" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="501" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ecx, 10       </text>
+<text x="325.2" y="501" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the first number</text>
+<text x="60" y="523" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, 20       </text>
+<text x="325.2" y="523" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the second number</text>
+<text x="60" y="544" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r8d, 60       </text>
+<text x="325.2" y="544" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the third number</text>
+<text x="60" y="566" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Show_Average  </text>
+<text x="325.2" y="566" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; calculate and show</text>
+<text x="60" y="588" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ecx, 1        </text>
+<text x="325.2" y="588" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the first number</text>
+<text x="60" y="610" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, 2        </text>
+<text x="325.2" y="610" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the second number</text>
+<text x="60" y="631" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r8d, 5        </text>
+<text x="325.2" y="631" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the third number</text>
+<text x="60" y="653" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Show_Average  </text>
+<text x="325.2" y="653" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; calculate and show</text>
+<text x="60" y="675" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="697" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax      </text>
+<text x="325.2" y="697" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load 0, all is well</text>
+<text x="60" y="718" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 036</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

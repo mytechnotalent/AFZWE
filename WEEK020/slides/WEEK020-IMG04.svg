@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">How to turn a number around</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 20: Numbers Below Zero: Two's Complement, movsx and movzx</text>
+<rect x="40" y="120" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The processor has an instruction for it: neg eax.</text>
+<rect x="40" y="184" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="216" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="216" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">−1 is FFFFFFFF, and −2 is FFFFFFFE. If you see many F at the</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">front of a number in a dump, it is probably a small number below</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">zero.</text>
+<rect x="40" y="321" width="1120" height="202" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Step</text>
+<text x="417.0" y="356" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Bits</text>
+<text x="579.3" y="356" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Hex</text>
+<line x1="50" y1="374" x2="1150" y2="374" stroke="#1a1a2e"/>
+<text x="60" y="405" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">5</text>
+<text x="417.0" y="405" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">00000101</text>
+<text x="579.3" y="405" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">05</text>
+<line x1="50" y1="422" x2="1150" y2="422" stroke="#1a1a2e"/>
+<text x="60" y="453" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">turn all bits around</text>
+<text x="417.0" y="453" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">11111010</text>
+<text x="579.3" y="453" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">FA</text>
+<line x1="50" y1="471" x2="1150" y2="471" stroke="#1a1a2e"/>
+<text x="60" y="502" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">add 1</text>
+<text x="417.0" y="502" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">11111011</text>
+<text x="579.3" y="502" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">FB</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 020</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

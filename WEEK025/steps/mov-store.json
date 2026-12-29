@@ -1,0 +1,50 @@
+{
+ "columns": [
+  "eax",
+  "[Number]:dw"
+ ],
+ "step": 2,
+ "ask": [
+  "x/1dw &Number"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "100"
+  ],
+  [
+   "mov eax, 65",
+   "65",
+   "100"
+  ],
+  [
+   "mov [Number], eax",
+   "65",
+   "65"
+  ],
+  [
+   "mov dword [Number], 7",
+   "65",
+   "7"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6c5221455 <main+5>:\tmov    DWORD PTR [rip+0x1ba5],eax        # 0x7ff6c5223000 <__data_start__>\n"
+  ],
+  [
+   "x/1dw &Number",
+   "0x7ff6c5223000 <__data_start__>:\t100\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "x/1dw &Number",
+   "0x7ff6c5223000 <__data_start__>:\t65\n"
+  ]
+ ]
+}

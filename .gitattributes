@@ -1,0 +1,13 @@
+*.asm linguist-detectable=true
+*.asm linguist-language=Assembly
+*.py linguist-detectable=false
+*.ps1 linguist-detectable=false
+*.json linguist-detectable=false
+
+# Line endings: every text file keeps LF, exactly as it was tested.
+* text=auto eol=lf
+wads/*.txt -text
+*.wad binary
+*.a binary
+*.pdf binary
+*.png binary

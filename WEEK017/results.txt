@@ -1,0 +1,9 @@
+names 0
+write 0
+order 200
+gaps 18
+trace 7
+broken error
+fixed 100
+pair 300
+green 160

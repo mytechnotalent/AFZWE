@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">When recursion is a bad idea</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 42: Recursion: Functions That Call Themselves</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">21,891 calls for a sum that needs 20 additions! Why? To find</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">number 20, it asks for 19 and 18. But 19 asks for 18 again, and</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">both ask for 17.</text>
+<rect x="40" y="257" width="1120" height="488" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="291" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">Fibonacci:</text>
+<text x="60" y="313" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">.Fibonacci_Push_Registers:</text>
+<text x="60" y="334" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  push      rbx                       </text>
+<text x="449.9" y="334" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  push      r12                       </text>
+<text x="449.9" y="356" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; push r12 to the stack</text>
+<text x="60" y="378" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40                   </text>
+<text x="449.9" y="378" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="400" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  inc       dword [Calls]             </text>
+<text x="449.9" y="400" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; count this call</text>
+<text x="60" y="422" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       ebx, ecx                  </text>
+<text x="449.9" y="422" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; keep n</text>
+<text x="60" y="444" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       eax, ebx                  </text>
+<text x="449.9" y="444" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; the answer for 0 and 1</text>
+<text x="60" y="466" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  cmp       ebx, 1                    </text>
+<text x="449.9" y="466" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; is it one of them?</text>
+<text x="60" y="488" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  jle       .Fibonacci_Pop_Registers  </text>
+<text x="449.9" y="488" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; yes, return at once</text>
+<text x="60" y="510" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  lea       ecx, [rbx-1]              </text>
+<text x="449.9" y="510" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load n - 1</text>
+<text x="60" y="531" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  call      Fibonacci                 </text>
+<text x="449.9" y="531" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; ask for the number before</text>
+<text x="60" y="553" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       r12d, eax                 </text>
+<text x="449.9" y="553" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; keep it</text>
+<text x="60" y="575" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  lea       ecx, [rbx-2]              </text>
+<text x="449.9" y="575" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load n - 2</text>
+<text x="60" y="597" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  call      Fibonacci                 </text>
+<text x="449.9" y="597" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; ask for the one before that</text>
+<text x="60" y="619" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  add       eax, r12d                 </text>
+<text x="449.9" y="619" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; add both</text>
+<text x="60" y="641" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">.Fibonacci_Pop_Registers:</text>
+<text x="60" y="663" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  add       rsp, 40                   </text>
+<text x="449.9" y="663" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; release the stack</text>
+<text x="60" y="685" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  pop       r12                       </text>
+<text x="449.9" y="685" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; pop r12 from the stack</text>
+<text x="60" y="707" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  pop       rbx                       </text>
+<text x="449.9" y="707" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; pop rbx from the stack</text>
+<text x="60" y="728" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  ret                                 </text>
+<text x="449.9" y="728" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; return to caller</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 042</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

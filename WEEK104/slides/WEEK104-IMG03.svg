@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Your own inspector</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 104: Testing the Map in Your Own Engine: The Last Step, and the First</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">F4 in UDB checks a lot, but it doesn't know your engine. It</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">thinks that the action 51 is fine, and for Doom it is.</text>
+<rect x="40" y="218" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="250" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">One that is allowed, but wrong for people. In broken.wad, one</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">step is 32 units high. That isn't forbidden. It could be a wall</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">that you should not climb.</text>
+<rect x="40" y="355" width="1120" height="376" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="389" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="410" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      rbx                            </text>
+<text x="498.7" y="432" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="454" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      r12                            </text>
+<text x="498.7" y="454" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push r12 to the stack</text>
+<text x="60" y="476" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40                        </text>
+<text x="498.7" y="476" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="497" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       r12, [File_Map]                </text>
+<text x="498.7" y="497" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; expect our own map</text>
+<text x="60" y="519" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  cmp       ecx, 2                         </text>
+<text x="498.7" y="519" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; was a file named?</text>
+<text x="60" y="541" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  jb        .main_Open                     </text>
+<text x="498.7" y="541" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; branch if not</text>
+<text x="60" y="563" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r12, [rdx+8]                   </text>
+<text x="498.7" y="563" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load its name</text>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Open:</text>
+<text x="60" y="606" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rcx, r12                       </text>
+<text x="498.7" y="606" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the name of the file</text>
+<text x="60" y="628" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Add_Wad                        </text>
+<text x="498.7" y="628" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load it</text>
+<text x="60" y="650" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Name_Of_Map]             </text>
+<text x="498.7" y="650" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the name of the map</text>
+<text x="60" y="671" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Load_Map                       </text>
+<text x="498.7" y="671" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load all lists</text>
+<text x="60" y="693" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  test      eax, eax                       </text>
+<text x="498.7" y="693" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; did it work?</text>
+<text x="60" y="715" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 104</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

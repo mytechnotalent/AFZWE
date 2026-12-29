@@ -1,0 +1,85 @@
+{
+ "columns": [
+  "eax",
+  "ecx",
+  "SF"
+ ],
+ "step": 8,
+ "ask": [
+  "info registers eax ecx eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 4",
+   "4",
+   "?",
+   "?"
+  ],
+  [
+   "mov ecx, eax",
+   "4",
+   "4",
+   "?"
+  ],
+  [
+   "neg ecx",
+   "4",
+   "-4",
+   "1"
+  ],
+  [
+   "cmovns eax, ecx",
+   "4",
+   "-4",
+   "1"
+  ],
+  [
+   "mov eax, -4",
+   "-4",
+   "-4",
+   "1"
+  ],
+  [
+   "mov ecx, eax",
+   "-4",
+   "-4",
+   "1"
+  ],
+  [
+   "neg ecx",
+   "-4",
+   "4",
+   "0"
+  ],
+  [
+   "cmovns eax, ecx",
+   "4",
+   "4",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff65be51465 <main+21>:\tcmovns eax,ecx\n"
+  ],
+  [
+   "info registers eax ecx eflags",
+   "eax            0xfffffffc          -4\necx            0x4                 4\neflags         0x213               [ CF AF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax ecx eflags",
+   "eax            0x4                 4\necx            0x4                 4\neflags         0x213               [ CF AF IF ]\n"
+  ]
+ ]
+}

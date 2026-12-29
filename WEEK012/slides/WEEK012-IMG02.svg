@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The long way to memory</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 12: Speed: Caches, Pipelines and Why Memory Is Slow</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">A processor with 4 GHz has a new beat every 0.25 nanoseconds. A</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">nanosecond is a billionth of a second. Main memory needs about</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">80 to 100 nanoseconds to answer.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The exact numbers are different in each computer. But the steps</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">between them are always about this large.</text>
+<rect x="40" y="355" width="1120" height="354" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="387" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">Where the number lies</text>
+<text x="449.4" y="387" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">Real time</text>
+<text x="766.8" y="387" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">If a beat took one second</text>
+<line x1="50" y1="402" x2="1150" y2="402" stroke="#1a1a2e"/>
+<text x="60" y="430" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">register</text>
+<text x="449.4" y="430" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">0.25 ns</text>
+<text x="766.8" y="430" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">1 second</text>
+<line x1="50" y1="445" x2="1150" y2="445" stroke="#1a1a2e"/>
+<text x="60" y="473" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">first cache</text>
+<text x="449.4" y="473" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">about 1 ns</text>
+<text x="766.8" y="473" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">5 seconds</text>
+<line x1="50" y1="489" x2="1150" y2="489" stroke="#1a1a2e"/>
+<text x="60" y="516" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">second cache</text>
+<text x="449.4" y="516" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">about 4 ns</text>
+<text x="766.8" y="516" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">a quarter of a minute</text>
+<line x1="50" y1="532" x2="1150" y2="532" stroke="#1a1a2e"/>
+<text x="60" y="559" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">third cache</text>
+<text x="449.4" y="559" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">about 15 ns</text>
+<text x="766.8" y="559" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">1 minute</text>
+<line x1="50" y1="575" x2="1150" y2="575" stroke="#1a1a2e"/>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">main memory</text>
+<text x="449.4" y="603" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">about 90 ns</text>
+<text x="766.8" y="603" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">6 minutes</text>
+<line x1="50" y1="618" x2="1150" y2="618" stroke="#1a1a2e"/>
+<text x="60" y="646" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">SSD</text>
+<text x="449.4" y="646" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">about 50,000 ns</text>
+<text x="766.8" y="646" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">more than 2 days</text>
+<line x1="50" y1="661" x2="1150" y2="661" stroke="#1a1a2e"/>
+<text x="60" y="689" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">server in another country</text>
+<text x="449.4" y="689" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">about 100,000,000 ns</text>
+<text x="766.8" y="689" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">more than 12 years</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 012</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

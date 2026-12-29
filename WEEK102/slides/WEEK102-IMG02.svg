@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The things that your engine knows</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 102: Items and Enemies: Placing Things and a Fair Fight</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">If you don't find a thing in the list, type its number into the</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">field Type.</text>
+<rect x="40" y="224" width="1120" height="512" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="251" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00d4ff" xml:space="preserve">Number</text>
+<text x="204.2" y="251" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00d4ff" xml:space="preserve">Name in UDB</text>
+<text x="432.6" y="251" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00d4ff" xml:space="preserve">What it does in your engine</text>
+<line x1="50" y1="264" x2="1150" y2="264" stroke="#1a1a2e"/>
+<text x="60" y="287" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">1</text>
+<text x="204.2" y="287" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Player 1 start</text>
+<text x="432.6" y="287" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">here you begin</text>
+<line x1="50" y1="300" x2="1150" y2="300" stroke="#1a1a2e"/>
+<text x="60" y="323" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">3004</text>
+<text x="204.2" y="323" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Former Human</text>
+<text x="432.6" y="323" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">20 health, shoots from far</text>
+<line x1="50" y1="336" x2="1150" y2="336" stroke="#1a1a2e"/>
+<text x="60" y="359" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">9</text>
+<text x="204.2" y="359" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Former Sergeant</text>
+<text x="432.6" y="359" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">30 health, shoots harder</text>
+<line x1="50" y1="372" x2="1150" y2="372" stroke="#1a1a2e"/>
+<text x="60" y="395" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">3001</text>
+<text x="204.2" y="395" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Imp</text>
+<text x="432.6" y="395" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">60 health, comes and bites</text>
+<line x1="50" y1="408" x2="1150" y2="408" stroke="#1a1a2e"/>
+<text x="60" y="431" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">3002</text>
+<text x="204.2" y="431" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Demon</text>
+<text x="432.6" y="431" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">150 health, bites hard</text>
+<line x1="50" y1="444" x2="1150" y2="444" stroke="#1a1a2e"/>
+<text x="60" y="467" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">2001</text>
+<text x="204.2" y="467" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Shotgun</text>
+<text x="432.6" y="467" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">the weapon and 8 shells</text>
+<line x1="50" y1="480" x2="1150" y2="480" stroke="#1a1a2e"/>
+<text x="60" y="503" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">2007</text>
+<text x="204.2" y="503" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Ammo clip</text>
+<text x="432.6" y="503" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">10 bullets</text>
+<line x1="50" y1="516" x2="1150" y2="516" stroke="#1a1a2e"/>
+<text x="60" y="539" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">2008</text>
+<text x="204.2" y="539" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Shotgun shells</text>
+<text x="432.6" y="539" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">4 shells</text>
+<line x1="50" y1="552" x2="1150" y2="552" stroke="#1a1a2e"/>
+<text x="60" y="575" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">2011, 2012</text>
+<text x="204.2" y="575" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Stimpack, Medikit</text>
+<text x="432.6" y="575" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">10 and 25 health</text>
+<line x1="50" y1="588" x2="1150" y2="588" stroke="#1a1a2e"/>
+<text x="60" y="611" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">2014</text>
+<text x="204.2" y="611" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Health bonus</text>
+<text x="432.6" y="611" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">1 health</text>
+<line x1="50" y1="624" x2="1150" y2="624" stroke="#1a1a2e"/>
+<text x="60" y="647" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">2018</text>
+<text x="204.2" y="647" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Green armor</text>
+<text x="432.6" y="647" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">100 armor</text>
+<line x1="50" y1="660" x2="1150" y2="660" stroke="#1a1a2e"/>
+<text x="60" y="683" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">2028</text>
+<text x="204.2" y="683" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Lamp</text>
+<text x="432.6" y="683" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">stands in the way</text>
+<line x1="50" y1="696" x2="1150" y2="696" stroke="#1a1a2e"/>
+<text x="60" y="719" font-family="'Courier New',monospace" font-size="20" fill="#00ff41" xml:space="preserve">2035</text>
+<text x="204.2" y="719" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Barrel</text>
+<text x="432.6" y="719" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">stands in the way, doesn't explode yet</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 102</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

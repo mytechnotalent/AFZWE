@@ -1,0 +1,2 @@
+7 gives 4
+x gives 0

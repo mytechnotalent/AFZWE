@@ -1,0 +1,53 @@
+{
+ "columns": [
+  "xmm0:f4",
+  "[Place]:fw",
+  "[Place+4]:fw",
+  "[Place+8]:fw"
+ ],
+ "step": 2,
+ "ask": [
+  "x/3fw &Place"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "movaps xmm0, [Left]",
+   "1  2  3  4",
+   "0",
+   "0",
+   "0"
+  ],
+  [
+   "movlps [Place], xmm0",
+   "1  2  3  4",
+   "1",
+   "2",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff732131457 <main+7>:\tmovlps QWORD PTR [rip+0x1bb2],xmm0        # 0x7ff732133010 <Place>\n"
+  ],
+  [
+   "x/3fw &Place",
+   "0x7ff732133010 <Place>:\t0\t0\t0\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "x/3fw &Place",
+   "0x7ff732133010 <Place>:\t1\t2\t0\n"
+  ]
+ ]
+}

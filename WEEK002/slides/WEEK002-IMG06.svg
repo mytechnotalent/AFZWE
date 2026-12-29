@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 2: Electricity and Switches: How a Transistor Becomes a One and a Zero</text>
+<rect x="40" y="120" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">“0 means no electricity.” No. 0 is a low voltage,</text>
+<text x="105" y="202" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">and it is made on purpose. The wire is firmly</text>
+<text x="105" y="243" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">connected to 0 volts. A wire that is connected to</text>
+<text x="105" y="285" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">nothing has no reliable state at all.</text>
+<rect x="40" y="323" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="363" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="363" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">“Electrons flow through the gate.” No. The insulator</text>
+<text x="105" y="405" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">keeps them out. The gate only pulls.</text>
+<rect x="40" y="443" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="483" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="483" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">“A bit is a number.” A bit is a thing with two</text>
+<text x="105" y="525" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">states. What it means is decided by the people who</text>
+<text x="105" y="566" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">use it.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 002</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

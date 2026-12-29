@@ -1,0 +1,55 @@
+{
+ "columns": [
+  "xmm0:f",
+  "xmm1:f",
+  "[Place]:fw"
+ ],
+ "step": 1,
+ "ask": [
+  "print $xmm0.v4_float"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "0"
+  ],
+  [
+   "movss xmm0, [Speed]",
+   "2.5",
+   "?",
+   "0"
+  ],
+  [
+   "movss xmm1, xmm0",
+   "2.5",
+   "2.5",
+   "0"
+  ],
+  [
+   "movss [Place], xmm1",
+   "2.5",
+   "2.5",
+   "2.5"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7bdb91450 <main>:\tmovss  xmm0,DWORD PTR [rip+0x1ba8]        # 0x7ff7bdb93000 <__data_start__>\n"
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$1 = {0, 0, 0, 0}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$2 = {2.5, 0, 0, 0}\n"
+  ]
+ ]
+}

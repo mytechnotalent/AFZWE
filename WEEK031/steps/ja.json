@@ -1,0 +1,89 @@
+{
+ "columns": [
+  "rip",
+  "eax",
+  "CF",
+  "ZF",
+  "ecx"
+ ],
+ "step": 5,
+ "ask": [
+  "info registers eax eflags rip"
+ ],
+ "rows": [
+  [
+   "",
+   "main",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 5",
+   "main+5",
+   "5",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "cmp eax, 5",
+   "main+8",
+   "5",
+   "0",
+   "1",
+   "?"
+  ],
+  [
+   "ja .main_Skip",
+   "main+10",
+   "5",
+   "0",
+   "1",
+   "?"
+  ],
+  [
+   "cmp eax, 3",
+   "main+13",
+   "5",
+   "0",
+   "0",
+   "?"
+  ],
+  [
+   "ja .main_Skip",
+   ".main_Skip",
+   "5",
+   "0",
+   "0",
+   "?"
+  ],
+  [
+   "mov ecx, 1",
+   ".main_Skip+5",
+   "5",
+   "0",
+   "0",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6d788145d <main+13>:\tja     0x7ff6d7881464 <main.main_Skip>\n"
+  ],
+  [
+   "info registers eax eflags rip",
+   "eax            0x5                 5\neflags         0x202               [ IF ]\nrip            0x7ff6d788145d      0x7ff6d788145d <main+13>\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax eflags rip",
+   "eax            0x5                 5\neflags         0x202               [ IF ]\nrip            0x7ff6d7881464      0x7ff6d7881464 <main.main_Skip>\n"
+  ]
+ ]
+}

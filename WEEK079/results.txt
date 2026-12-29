@@ -1,0 +1,9 @@
+lists 0
+rooms 0
+above 0
+broken 0
+fixed 0
+actions 0
+things 0
+frame 0
+walker 0

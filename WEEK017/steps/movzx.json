@@ -1,0 +1,55 @@
+{
+ "columns": [
+  "eax:x",
+  "eax:d",
+  "cl:u"
+ ],
+ "step": 3,
+ "ask": [
+  "info registers eax cl"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, -1",
+   "0xFFFFFFFF",
+   "-1",
+   "?"
+  ],
+  [
+   "mov cl, 200",
+   "0xFFFFFFFF",
+   "-1",
+   "200"
+  ],
+  [
+   "movzx eax, cl",
+   "0x000000C8",
+   "200",
+   "200"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff66baa1457 <main+7>:\tmovzx  eax,cl\n"
+  ],
+  [
+   "info registers eax cl",
+   "eax            0xffffffff          -1\ncl             0xc8                -56\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax cl",
+   "eax            0xc8                200\ncl             0xc8                -56\n"
+  ]
+ ]
+}

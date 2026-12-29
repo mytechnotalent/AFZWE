@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The picture is data</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 67: A Window with raylib: Colors, Layers and Pictures from Data</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Do you want a dog in place of the robot? Change the list. The</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">code stays as it is. This is the most important idea of game</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">engines.</text>
+<rect x="40" y="257" width="1120" height="408" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="299" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">Boxes:</text>
+<text x="60" y="333" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        270, 60, 100, 20, GREEN   </text>
+<text x="675.7" y="333" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the head</text>
+<text x="60" y="368" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        250, 80, 140, 80, GREEN   </text>
+<text x="675.7" y="368" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the face</text>
+<text x="60" y="402" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        275, 105, 25, 20, NIGHT   </text>
+<text x="675.7" y="402" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; left eye</text>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        340, 105, 25, 20, NIGHT   </text>
+<text x="675.7" y="437" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; right eye</text>
+<text x="60" y="471" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        280, 140, 80, 8, NIGHT    </text>
+<text x="675.7" y="471" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the mouth</text>
+<text x="60" y="506" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        230, 170, 180, 110, GRAY  </text>
+<text x="675.7" y="506" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the body</text>
+<text x="60" y="541" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        295, 200, 50, 50, RED     </text>
+<text x="675.7" y="541" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the light</text>
+<text x="60" y="575" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        250, 290, 40, 60, GRAY    </text>
+<text x="675.7" y="575" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; left leg</text>
+<text x="60" y="610" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        350, 290, 40, 60, GRAY    </text>
+<text x="675.7" y="610" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; right leg</text>
+<text x="60" y="644" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">Boxes_End:</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 067</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

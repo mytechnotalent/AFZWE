@@ -1,0 +1,60 @@
+{
+ "columns": [
+  "al:b",
+  "CF"
+ ],
+ "step": 3,
+ "ask": [
+  "info registers al eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "xor eax, eax",
+   "00000000",
+   "0"
+  ],
+  [
+   "mov al, 0b10010000",
+   "10010000",
+   "0"
+  ],
+  [
+   "rol al, 1",
+   "00100001",
+   "1"
+  ],
+  [
+   "rol al, 1",
+   "01000010",
+   "0"
+  ],
+  [
+   "ror al, 2",
+   "10010000",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7049d1454 <main+4>:\trol    al,1\n"
+  ],
+  [
+   "info registers al eflags",
+   "al             0x90                -112\neflags         0x246               [ PF ZF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers al eflags",
+   "al             0x21                33\neflags         0xa47               [ CF PF ZF IF OF ]\n"
+  ]
+ ]
+}

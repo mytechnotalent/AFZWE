@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">What you already know</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 15: Your First Program: mov, ret and Building It Yourself</text>
+<rect x="40" y="126" width="1120" height="304" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="161" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">Chapter 1</text>
+<text x="238.5" y="161" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">NASM turns your text into bytes. The linker makes a</text>
+<text x="238.5" y="195" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">program from them.</text>
+<line x1="50" y1="212" x2="1150" y2="212" stroke="#1a1a2e"/>
+<text x="60" y="243" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">Chapter 4</text>
+<text x="238.5" y="243" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Hex is a short way to write binary. The number 42 is 2A</text>
+<text x="238.5" y="277" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">in hex.</text>
+<line x1="50" y1="295" x2="1150" y2="295" stroke="#1a1a2e"/>
+<text x="60" y="326" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">Chapter 8</text>
+<text x="238.5" y="326" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Memory is a long street of bytes. Every byte has a</text>
+<text x="238.5" y="360" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">number, its address.</text>
+<line x1="50" y1="377" x2="1150" y2="377" stroke="#1a1a2e"/>
+<text x="60" y="408" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">Chapter 9</text>
+<text x="238.5" y="408" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A processor does one small instruction after the other.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 015</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

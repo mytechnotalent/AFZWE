@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">scanf: the mirror of printf</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 41: Input from the Keyboard: scanf, Lines of Text and Checking the Player</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">scanf waits for the line, skips spaces, reads digits as long as</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">there are any, and stores the number. Then it returns how many</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">holes it could fill.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Never trust input. Not because players are evil, but because</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">they are people. They press the wrong key, they leave the line</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">empty, the cat walks over the keyboard.</text>
+<rect x="40" y="389" width="1120" height="339" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="431" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Ask:</text>
+<text x="60" y="465" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Ask]  </text>
+<text x="529.9" y="465" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="500" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  call      printf           </text>
+<text x="529.9" y="500" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Format]    </text>
+<text x="529.9" y="534" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load address of the format</text>
+<text x="60" y="569" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  lea       rdx, [Number]    </text>
+<text x="529.9" y="569" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load address of the number</text>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  call      scanf            </text>
+<text x="529.9" y="603" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; wait for the number</text>
+<text x="60" y="638" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Check:</text>
+<text x="60" y="673" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  cmp       eax, 1           </text>
+<text x="529.9" y="673" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; was one number understood?</text>
+<text x="60" y="707" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  jne       .main_Wrong      </text>
+<text x="529.9" y="707" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; no, complain</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 041</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

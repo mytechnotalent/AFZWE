@@ -1,0 +1,11 @@
+offsets 0
+enemies 0
+padding 0
+think 0
+order 0
+gaps 0
+broken 0
+fixed 0
+move 0
+nearest 0
+team 0

@@ -1,0 +1,67 @@
+{
+ "columns": [
+  "rax:x",
+  "eax:x",
+  "ax:x",
+  "al:x"
+ ],
+ "step": 4,
+ "ask": [
+  "info registers rax"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov rax, -1",
+   "0xFFFFFFFFFFFFFFFF",
+   "0xFFFFFFFF",
+   "0xFFFF",
+   "0xFF"
+  ],
+  [
+   "mov al, 0",
+   "0xFFFFFFFFFFFFFF00",
+   "0xFFFFFF00",
+   "0xFF00",
+   "0x00"
+  ],
+  [
+   "mov ax, 0",
+   "0xFFFFFFFFFFFF0000",
+   "0xFFFF0000",
+   "0x0000",
+   "0x00"
+  ],
+  [
+   "mov eax, 5",
+   "0x0000000000000005",
+   "0x00000005",
+   "0x0005",
+   "0x05"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7c8da145d <main+13>:\tmov    eax,0x5\n"
+  ],
+  [
+   "info registers rax",
+   "rax            0xffffffffffff0000  -65536\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers rax",
+   "rax            0x5                 5\n"
+  ]
+ ]
+}

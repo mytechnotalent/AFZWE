@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The mouse</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 86: Looking and Walking: Your Feet, Your Head, Your Mouse</text>
+<rect x="40" y="120" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">GetMouseDelta doesn't tell where the mouse is, but how far it has</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">moved since the last picture. A struct with two floats comes back.</text>
+<rect x="40" y="210" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">To the right, the mouse counts up. But angles grow to the left. So the</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">way of the mouse is taken away.</text>
+<rect x="40" y="300" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">There is one trap, and it was a real mistake in FighterVex. When the</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">window opens, it catches the mouse and puts it into the middle.</text>
+<rect x="40" y="396" width="1120" height="183" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="20.2" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax                         </text>
+<text x="605.5" y="432" font-family="'Courier New',monospace" font-size="20.2" fill="#888" xml:space="preserve">; load no way</text>
+<text x="60" y="458" font-family="'Courier New',monospace" font-size="20.2" fill="#c0c0c0" xml:space="preserve">  cmp       dword [Pictures], CALM_PICTURES  </text>
+<text x="605.5" y="458" font-family="'Courier New',monospace" font-size="20.2" fill="#888" xml:space="preserve">; is this one of the first pictures?</text>
+<text x="60" y="484" font-family="'Courier New',monospace" font-size="20.2" fill="#c0c0c0" xml:space="preserve">  jae       .Turn_Player_Keys                </text>
+<text x="605.5" y="484" font-family="'Courier New',monospace" font-size="20.2" fill="#888" xml:space="preserve">; no, the mouse counts</text>
+<text x="60" y="510" font-family="'Courier New',monospace" font-size="20.2" fill="#c0c0c0" xml:space="preserve">  mov       [Mouse], rax                     </text>
+<text x="605.5" y="510" font-family="'Courier New',monospace" font-size="20.2" fill="#888" xml:space="preserve">; the mouse jumps when the window catches it</text>
+<text x="60" y="536" font-family="'Courier New',monospace" font-size="20.2" fill="#c0c0c0" xml:space="preserve">  inc       dword [Pictures]                 </text>
+<text x="605.5" y="536" font-family="'Courier New',monospace" font-size="20.2" fill="#888" xml:space="preserve">; count the picture</text>
+<text x="60" y="561" font-family="'Courier New',monospace" font-size="20.2" fill="#00d4ff" xml:space="preserve">.Turn_Player_Keys:</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 086</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

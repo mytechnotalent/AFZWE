@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Gates need time</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 6: Gates: Building Everything from NAND and Choosing with a Multiplexer</text>
+<rect x="40" y="120" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">A gate is not finished at once. Its transistors must</text>
+<text x="105" y="202" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">first charge the wire behind it. This is called the</text>
+<text x="105" y="243" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">delay of the gate.</text>
+<rect x="40" y="282" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="322" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="322" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">During this time the output can be wrong. It may</text>
+<text x="105" y="363" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">even jump back and forth. So nobody is allowed to</text>
+<text x="105" y="405" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">look too early. Who says when it is time to look?</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 006</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

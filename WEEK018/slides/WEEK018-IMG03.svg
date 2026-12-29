@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Register numbers</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 18: Encoding: How an Instruction Becomes Bytes</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The order is a, c, d, b, and not the alphabet. Nobody has to</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">like it, but it has been this way since 1978.</text>
+<rect x="40" y="224" width="1120" height="154" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">number</text>
+<text x="189.8" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0</text>
+<text x="271.0" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1</text>
+<text x="352.1" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">2</text>
+<text x="433.2" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">3</text>
+<text x="514.4" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">4</text>
+<text x="595.5" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">5</text>
+<text x="676.6" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">6</text>
+<text x="757.8" y="259" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">7</text>
+<line x1="50" y1="277" x2="1150" y2="277" stroke="#1a1a2e"/>
+<text x="60" y="308" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">bits</text>
+<text x="189.8" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">000</text>
+<text x="271.0" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">001</text>
+<text x="352.1" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">010</text>
+<text x="433.2" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">011</text>
+<text x="514.4" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">100</text>
+<text x="595.5" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">101</text>
+<text x="676.6" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">110</text>
+<text x="757.8" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">111</text>
+<line x1="50" y1="325" x2="1150" y2="325" stroke="#1a1a2e"/>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">name</text>
+<text x="189.8" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">eax</text>
+<text x="271.0" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">ecx</text>
+<text x="352.1" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">edx</text>
+<text x="433.2" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">ebx</text>
+<text x="514.4" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">esp</text>
+<text x="595.5" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">ebp</text>
+<text x="676.6" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">esi</text>
+<text x="757.8" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">edi</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 018</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

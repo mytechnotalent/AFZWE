@@ -1,0 +1,4 @@
+41 is U+0041
+C3 A9 is U+00E9
+E2 82 AC is U+20AC
+F0 9F 98 80 is U+1F600

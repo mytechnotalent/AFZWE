@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">What is allowed</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 50: Pages: Virtual Memory and VirtualAlloc</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">In the table each page has some more bits: may it be read? May</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">it be written? May the processor run it as code? This is where</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">the Access violation comes from.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The last line crashes. Reading was fine, writing was not. The</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">same happens if you write into .text, or into a text that a C</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">program stores as a constant.</text>
+<rect x="40" y="389" width="1120" height="235" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="431" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       dword [rbx], 7  </text>
+<text x="513.7" y="431" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; this is allowed</text>
+<text x="60" y="465" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       rcx, rbx        </text>
+<text x="513.7" y="465" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the address</text>
+<text x="60" y="500" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       edx, READ_ONLY  </text>
+<text x="513.7" y="500" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; only reading from now on</text>
+<text x="60" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  call      Set_Rights      </text>
+<text x="513.7" y="534" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; change the page</text>
+<text x="60" y="569" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, [rbx]      </text>
+<text x="513.7" y="569" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; reading is allowed</text>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       dword [rbx], 8  </text>
+<text x="513.7" y="603" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; this is not allowed</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 050</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

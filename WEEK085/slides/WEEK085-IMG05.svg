@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 85: Light and Shaders: A Program Inside the Graphics Card</text>
+<rect x="40" y="120" width="1120" height="97" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="156" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="156" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">The picture is black. The result was never stored in</text>
+<text x="105" y="194" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">finalColor, or its light is 0.</text>
+<rect x="40" y="229" width="1120" height="97" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="265" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="265" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Numbers without a point. 1 / 3 is 0 in GLSL, as with div.</text>
+<text x="105" y="303" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Write 1.0 / 3.0.</text>
+<rect x="40" y="338" width="1120" height="135" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="374" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="374" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">The names are wrong. fragTexCoord, fragColor and texture0</text>
+<text x="105" y="411" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">are names that raylib expects. Another name gets no</text>
+<text x="105" y="449" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">value.</text>
+<rect x="40" y="484" width="1120" height="135" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="520" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="520" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Start_Light in front of Start_View. Changing the view</text>
+<text x="105" y="558" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">sends out everything that was drawn before. Keep the</text>
+<text x="105" y="596" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">order: view, light, draw, light off, view off.</text>
+<rect x="40" y="630" width="1120" height="97" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="667" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="667" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">The zero at the end of the text is missing. The compiler</text>
+<text x="105" y="704" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">reads on into the next data.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 085</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

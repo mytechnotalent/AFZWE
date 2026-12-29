@@ -1,0 +1,7 @@
+doors 0
+broken 0
+fixed 0
+finder 0
+open 0
+remote 0
+warning 0

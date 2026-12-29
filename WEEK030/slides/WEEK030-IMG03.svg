@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Jump only if</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 30: Comparing and Jumping: cmp and the Conditional Jumps</text>
+<rect x="40" y="120" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The interesting jumps look at the flags first. They are called conditional</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">jumps. You know from chapter 17 that every cmp subtracts and keeps only the</text>
+<text x="105" y="205" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">flags.</text>
+<rect x="40" y="231" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Read both lines together, like one sentence: compare eax with 30, jump if it</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">is less. The first operand of cmp is always the one that you talk about.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Subtracts the second operand from the first one, sets the flags and throws</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the result away. No register changes.</text>
+<rect x="40" y="402" width="1120" height="97" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="444" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  cmp       eax, 30        </text>
+<text x="497.5" y="444" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; compare the health with 30</text>
+<text x="60" y="478" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  jl        .main_Careful  </text>
+<text x="497.5" y="478" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; branch if it is less</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 030</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

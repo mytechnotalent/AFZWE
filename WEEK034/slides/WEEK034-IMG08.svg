@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="236" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">stack pointer</text>
+<text x="319.6" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The register rsp. It holds the address of the top</text>
+<text x="319.6" y="194" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">of the stack.</text>
+<line x1="50" y1="211" x2="1150" y2="211" stroke="#1a1a2e"/>
+<text x="60" y="242" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">LIFO</text>
+<text x="319.6" y="242" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Last in, first out.</text>
+<line x1="50" y1="260" x2="1150" y2="260" stroke="#1a1a2e"/>
+<text x="60" y="291" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">guard page</text>
+<text x="319.6" y="291" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Memory below the stack that nobody may touch.</text>
+<line x1="50" y1="309" x2="1150" y2="309" stroke="#1a1a2e"/>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">stack overflow</text>
+<text x="319.6" y="340" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The stack is full, and the program is ended.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 034</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">08</text>
+</svg>

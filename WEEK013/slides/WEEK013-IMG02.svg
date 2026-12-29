@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Two kinds of code</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 13: Windows, Memory and Your Program: Kernel, Processes and Virtual Memory</text>
+<rect x="40" y="120" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The core of Windows is called the kernel. It is a program, made of the same</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">instructions as yours. But the processor runs it with more rights.</text>
+<rect x="40" y="202" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="230" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="230" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">There is a small field of two bits in the processor that says how much the</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">running code may do. It is called the ring. The kernel runs in ring 0.</text>
+<rect x="40" y="285" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="312" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="312" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Who watches over that? Not another program, because that would be far too</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">slow. The gates of the processor do it, at every single instruction.</text>
+<rect x="40" y="374" width="1120" height="251" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="409" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">What</text>
+<text x="692.9" y="409" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Ring 0</text>
+<text x="822.7" y="409" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Ring 3</text>
+<line x1="50" y1="427" x2="1150" y2="427" stroke="#1a1a2e"/>
+<text x="60" y="458" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">calculate, jump, use its own memory</text>
+<text x="692.9" y="458" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">yes</text>
+<text x="822.7" y="458" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">yes</text>
+<line x1="50" y1="475" x2="1150" y2="475" stroke="#1a1a2e"/>
+<text x="60" y="506" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">talk to the disk, keyboard and screen</text>
+<text x="692.9" y="506" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">yes</text>
+<text x="822.7" y="506" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no</text>
+<line x1="50" y1="524" x2="1150" y2="524" stroke="#1a1a2e"/>
+<text x="60" y="555" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">change who may use which memory</text>
+<text x="692.9" y="555" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">yes</text>
+<text x="822.7" y="555" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no</text>
+<line x1="50" y1="572" x2="1150" y2="572" stroke="#1a1a2e"/>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">stop the processor</text>
+<text x="692.9" y="603" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">yes</text>
+<text x="822.7" y="603" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">no</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 013</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

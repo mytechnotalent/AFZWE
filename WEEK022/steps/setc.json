@@ -1,0 +1,74 @@
+{
+ "columns": [
+  "al:u",
+  "CF",
+  "cl:u",
+  "dl:u"
+ ],
+ "step": 3,
+ "ask": [
+  "info registers al cl eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov al, 200",
+   "200",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "add al, 100",
+   "44",
+   "1",
+   "?",
+   "?"
+  ],
+  [
+   "setc cl",
+   "44",
+   "1",
+   "1",
+   "?"
+  ],
+  [
+   "add al, 1",
+   "45",
+   "0",
+   "1",
+   "?"
+  ],
+  [
+   "setc dl",
+   "45",
+   "0",
+   "1",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7dad01454 <main+4>:\tsetb   cl\n"
+  ],
+  [
+   "info registers al cl eflags",
+   "al             0x2c                44\ncl             0x1                 1\neflags         0x203               [ CF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers al cl eflags",
+   "al             0x2c                44\ncl             0x1                 1\neflags         0x203               [ CF IF ]\n"
+  ]
+ ]
+}

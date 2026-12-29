@@ -1,0 +1,81 @@
+{
+ "columns": [
+  "rip",
+  "eax",
+  "CF",
+  "ecx"
+ ],
+ "step": 5,
+ "ask": [
+  "info registers eax eflags rip"
+ ],
+ "rows": [
+  [
+   "",
+   "main",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 5",
+   "main+5",
+   "5",
+   "?",
+   "?"
+  ],
+  [
+   "cmp eax, 3",
+   "main+8",
+   "5",
+   "0",
+   "?"
+  ],
+  [
+   "jb .main_Skip",
+   "main+10",
+   "5",
+   "0",
+   "?"
+  ],
+  [
+   "cmp eax, -1",
+   "main+13",
+   "5",
+   "1",
+   "?"
+  ],
+  [
+   "jb .main_Skip",
+   ".main_Skip",
+   "5",
+   "1",
+   "?"
+  ],
+  [
+   "mov ecx, 1",
+   ".main_Skip+5",
+   "5",
+   "1",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6970e145d <main+13>:\tjb     0x7ff6970e1464 <main.main_Skip>\n"
+  ],
+  [
+   "info registers eax eflags rip",
+   "eax            0x5                 5\neflags         0x217               [ CF PF AF IF ]\nrip            0x7ff6970e145d      0x7ff6970e145d <main+13>\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax eflags rip",
+   "eax            0x5                 5\neflags         0x217               [ CF PF AF IF ]\nrip            0x7ff6970e1464      0x7ff6970e1464 <main.main_Skip>\n"
+  ]
+ ]
+}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">One step, one picture</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 95: Health, Damage and the End of a Level</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Step_Level moves doors, the player, things and enemies.</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Draw_Level_Now draws all of it. Never mix both.</text>
+<rect x="40" y="224" width="1120" height="520" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="19.2" fill="#00d4ff" xml:space="preserve">.Step_Living_Push_Registers:</text>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40              </text>
+<text x="440.2" y="284" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="309" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      Turn_Player          </text>
+<text x="440.2" y="309" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; where does the player look?</text>
+<text x="60" y="333" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      Walk_Player          </text>
+<text x="440.2" y="333" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; where does the player want to go?</text>
+<text x="60" y="358" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Player]        </text>
+<text x="440.2" y="358" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; load the player</text>
+<text x="60" y="382" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  movss     xmm0, [Move_X]       </text>
+<text x="440.2" y="382" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; load the way, X</text>
+<text x="60" y="407" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  movss     xmm1, [Move_Y]       </text>
+<text x="440.2" y="407" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; load the way, Y</text>
+<text x="60" y="431" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      Move_Body            </text>
+<text x="440.2" y="431" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; go there</text>
+<text x="60" y="456" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Player]        </text>
+<text x="440.2" y="456" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; load the player</text>
+<text x="60" y="481" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      Fall_Body            </text>
+<text x="440.2" y="481" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; stand on the floor</text>
+<text x="60" y="505" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  mov       ecx, 'E'             </text>
+<text x="440.2" y="505" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; load the key</text>
+<text x="60" y="530" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      IsKeyPressed         </text>
+<text x="440.2" y="530" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; was it just pressed?</text>
+<text x="60" y="554" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  test      al, al               </text>
+<text x="440.2" y="554" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; is the answer no?</text>
+<text x="60" y="579" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  jz        .Step_Living_Weapon  </text>
+<text x="440.2" y="579" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; branch if it is</text>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      Use_Hand             </text>
+<text x="440.2" y="603" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; use what is in front</text>
+<text x="60" y="628" font-family="'Courier New',monospace" font-size="19.2" fill="#00d4ff" xml:space="preserve">.Step_Living_Weapon:</text>
+<text x="60" y="653" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      Step_Weapon          </text>
+<text x="440.2" y="653" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; choose and shoot</text>
+<text x="60" y="677" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      Take_Items           </text>
+<text x="440.2" y="677" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; take what lies here</text>
+<text x="60" y="702" font-family="'Courier New',monospace" font-size="19.2" fill="#c0c0c0" xml:space="preserve">  call      Set_Eye              </text>
+<text x="440.2" y="702" font-family="'Courier New',monospace" font-size="19.2" fill="#888" xml:space="preserve">; the eye follows</text>
+<text x="60" y="726" font-family="'Courier New',monospace" font-size="19.2" fill="#00d4ff" xml:space="preserve">.Step_Living_Pop_Registers:</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 095</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

@@ -1,0 +1,15 @@
+treasure 1150
+counted 150
+tests 0
+price 238
+price_fixed 750
+half 2147483654
+half_fixed 6
+highest 100
+highest_fixed 97
+beeps forever
+beeps_fixed 3
+pointer 3221225477
+pointer_fixed 5
+twins 1
+twins_fixed 30

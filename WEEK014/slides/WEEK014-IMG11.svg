@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="617" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="154" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">kernel</text>
+<text x="298.0" y="154" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The core of the operating system. It runs in ring 0.</text>
+<line x1="50" y1="169" x2="1150" y2="169" stroke="#1a1a2e"/>
+<text x="60" y="194" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">system call</text>
+<text x="298.0" y="194" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The way to ask the kernel for something.</text>
+<line x1="50" y1="208" x2="1150" y2="208" stroke="#1a1a2e"/>
+<text x="60" y="234" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">process</text>
+<text x="298.0" y="234" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A program that runs, with its own memory.</text>
+<line x1="50" y1="248" x2="1150" y2="248" stroke="#1a1a2e"/>
+<text x="60" y="273" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">context switch</text>
+<text x="298.0" y="273" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The kernel saves the registers of one process and loads those</text>
+<text x="298.0" y="301" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">of another.</text>
+<line x1="50" y1="315" x2="1150" y2="315" stroke="#1a1a2e"/>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">virtual address</text>
+<text x="298.0" y="340" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">An address as your program sees it.</text>
+<line x1="50" y1="354" x2="1150" y2="354" stroke="#1a1a2e"/>
+<text x="60" y="380" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">physical address</text>
+<text x="298.0" y="380" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The real place in the memory chips.</text>
+<line x1="50" y1="394" x2="1150" y2="394" stroke="#1a1a2e"/>
+<text x="60" y="419" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">page</text>
+<text x="298.0" y="419" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">4,096 bytes that are translated together.</text>
+<line x1="50" y1="434" x2="1150" y2="434" stroke="#1a1a2e"/>
+<text x="60" y="459" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">TLB</text>
+<text x="298.0" y="459" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A small cache for translations.</text>
+<line x1="50" y1="473" x2="1150" y2="473" stroke="#1a1a2e"/>
+<text x="60" y="499" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">page fault</text>
+<text x="298.0" y="499" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">An address could not be translated, and the kernel must decide.</text>
+<line x1="50" y1="513" x2="1150" y2="513" stroke="#1a1a2e"/>
+<text x="60" y="538" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">section</text>
+<text x="298.0" y="538" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A part of the program file, such as .text, .data or .bss.</text>
+<line x1="50" y1="553" x2="1150" y2="553" stroke="#1a1a2e"/>
+<text x="60" y="578" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">stack</text>
+<text x="298.0" y="578" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Memory in which the last thing goes first. rsp points at its</text>
+<text x="298.0" y="605" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">top.</text>
+<line x1="50" y1="620" x2="1150" y2="620" stroke="#1a1a2e"/>
+<text x="60" y="645" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">heap</text>
+<text x="298.0" y="645" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Memory from which you can get pieces of any size at any time.</text>
+<line x1="50" y1="659" x2="1150" y2="659" stroke="#1a1a2e"/>
+<text x="60" y="685" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">fragmentation</text>
+<text x="298.0" y="685" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Free memory is cut into pieces that are too small.</text>
+<line x1="50" y1="699" x2="1150" y2="699" stroke="#1a1a2e"/>
+<text x="60" y="724" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">thread</text>
+<text x="298.0" y="724" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A worker in a process with its own registers and its own stack.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 014</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">11</text>
+</svg>

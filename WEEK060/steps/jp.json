@@ -1,0 +1,74 @@
+{
+ "columns": [
+  "rip",
+  "xmm0:f",
+  "PF",
+  "ecx"
+ ],
+ "step": 4,
+ "ask": [
+  "info registers eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "main",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [Zero]",
+   "main+8",
+   "0",
+   "?",
+   "?"
+  ],
+  [
+   "divss xmm0, xmm0",
+   "main+12",
+   "nan",
+   "?",
+   "?"
+  ],
+  [
+   "ucomiss xmm0, xmm0",
+   "main+15",
+   "nan",
+   "1",
+   "?"
+  ],
+  [
+   "jp .main_Nothing",
+   ".main_Nothing",
+   "nan",
+   "1",
+   "?"
+  ],
+  [
+   "mov ecx, 1",
+   ".main_Nothing+5",
+   "nan",
+   "1",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7be8a145f <main+15>:\tjp     0x7ff7be8a1466 <main.main_Nothing>\n"
+  ],
+  [
+   "info registers eflags",
+   "eflags         0x247               [ CF PF ZF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eflags",
+   "eflags         0x247               [ CF PF ZF IF ]\n"
+  ]
+ ]
+}

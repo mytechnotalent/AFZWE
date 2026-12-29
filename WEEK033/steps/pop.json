@@ -1,0 +1,76 @@
+{
+ "columns": [
+  "rax",
+  "rcx",
+  "rsp",
+  "[rsp]:dg"
+ ],
+ "step": 4,
+ "ask": [
+  "info registers rcx",
+  "print/x $rsp"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "S",
+   "?"
+  ],
+  [
+   "mov rax, 7",
+   "7",
+   "?",
+   "S",
+   "?"
+  ],
+  [
+   "push rax",
+   "7",
+   "?",
+   "S−8",
+   "7"
+  ],
+  [
+   "mov rax, 0",
+   "0",
+   "?",
+   "S−8",
+   "7"
+  ],
+  [
+   "pop rcx",
+   "0",
+   "7",
+   "S",
+   "?"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6b3ac145b <main+11>:\tpop    rcx\n"
+  ],
+  [
+   "info registers rcx",
+   "rcx            0x1                 1\n"
+  ],
+  [
+   "print/x $rsp",
+   "$1 = 0x5ffe80\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers rcx",
+   "rcx            0x7                 7\n"
+  ],
+  [
+   "print/x $rsp",
+   "$2 = 0x5ffe88\n"
+  ]
+ ]
+}

@@ -1,0 +1,19 @@
+# Files that the tools make
+*.obj
+*.exe
+*.lst
+*.pdb
+*.ilk
+engine/parts/
+best.dat
+
+# Python
+__pycache__/
+
+# Windows and macOS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/

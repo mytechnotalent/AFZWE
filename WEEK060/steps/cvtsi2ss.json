@@ -1,0 +1,55 @@
+{
+ "columns": [
+  "eax",
+  "xmm0:f",
+  "xmm0:x1"
+ ],
+ "step": 2,
+ "ask": [
+  "print $xmm0.v4_float"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 7",
+   "7",
+   "?",
+   "?"
+  ],
+  [
+   "cvtsi2ss xmm0, eax",
+   "7",
+   "7",
+   "0x40E00000"
+  ],
+  [
+   "addss xmm0, [Half]",
+   "7",
+   "7.5",
+   "0x40F00000"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff636e91455 <main+5>:\tcvtsi2ss xmm0,eax\n"
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$1 = {0, 0, 0, 0}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$2 = {7, 0, 0, 0}\n"
+  ]
+ ]
+}

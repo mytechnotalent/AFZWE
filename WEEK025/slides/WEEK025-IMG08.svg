@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Watch It in GDB</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">One line at a time, with all registers, flags and memory</text>
+<rect x="40" y="125" width="1120" height="398" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="166" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">PS&gt;</text>
+<text x="107.3" y="166" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> cd C:\AFZWE\WEEK025</text>
+<text x="60" y="200" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">PS&gt;</text>
+<text x="107.3" y="200" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> nasm -f win64 health.asm</text>
+<text x="60" y="233" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">PS&gt;</text>
+<text x="107.3" y="233" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> gcc health.obj -o health.exe</text>
+<text x="60" y="267" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">PS&gt;</text>
+<text x="107.3" y="267" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> gdb -q .\health.exe</text>
+<text x="60" y="301" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="138.9" y="301" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> set disassembly-flavor intel</text>
+<text x="60" y="334" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="138.9" y="334" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> break *main</text>
+<text x="60" y="368" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="138.9" y="368" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> run</text>
+<text x="60" y="402" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="138.9" y="402" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> x/i $rip</text>
+<text x="60" y="435" font-family="'Courier New',monospace" font-size="26.3" fill="#c0c0c0" xml:space="preserve">=&gt; 0x7ff7260d1450 &lt;main&gt;:    sub    rsp,0x28</text>
+<text x="60" y="469" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="138.9" y="469" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> stepi</text>
+<text x="60" y="503" font-family="'Courier New',monospace" font-size="26.3" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="138.9" y="503" font-family="'Courier New',monospace" font-size="26.3" fill="#ffffff" xml:space="preserve"> info registers</text>
+<rect x="40" y="543" width="1120" height="93" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="568" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">1</text>
+<text x="105" y="568" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">The first step: rsp held 6291080 (in hex 0x5ffe88). The processor calculates 6291080</text>
+<text x="105" y="594" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">− 40 = 6291040 and puts the result into rsp. It makes room on the stack: 40 bytes.</text>
+<text x="105" y="620" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">The stack grows toward smaller addresses, so we subtract.</text>
+<rect x="40" y="644" width="1120" height="41" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="669" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">2</text>
+<text x="105" y="669" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">ZF = 0, because the result is not 0.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 025</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">08</text>
+</svg>

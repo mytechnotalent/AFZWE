@@ -1,0 +1,3 @@
+place 0  instruction 1  box 5
+place 2  instruction 2  box 8
+place 4  instruction 2  box 42

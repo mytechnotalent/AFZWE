@@ -1,0 +1,97 @@
+{
+ "columns": [
+  "rip",
+  "eax",
+  "ZF",
+  "SF",
+  "OF",
+  "ecx"
+ ],
+ "step": 5,
+ "ask": [
+  "info registers eax eflags rip"
+ ],
+ "rows": [
+  [
+   "",
+   "main",
+   "?",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 5",
+   "main+5",
+   "5",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "cmp eax, 4",
+   "main+8",
+   "5",
+   "0",
+   "0",
+   "0",
+   "?"
+  ],
+  [
+   "jle .main_Skip",
+   "main+10",
+   "5",
+   "0",
+   "0",
+   "0",
+   "?"
+  ],
+  [
+   "cmp eax, 5",
+   "main+13",
+   "5",
+   "1",
+   "0",
+   "0",
+   "?"
+  ],
+  [
+   "jle .main_Skip",
+   ".main_Skip",
+   "5",
+   "1",
+   "0",
+   "0",
+   "?"
+  ],
+  [
+   "mov ecx, 1",
+   ".main_Skip+5",
+   "5",
+   "1",
+   "0",
+   "0",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff76c72145d <main+13>:\tjle    0x7ff76c721464 <main.main_Skip>\n"
+  ],
+  [
+   "info registers eax eflags rip",
+   "eax            0x5                 5\neflags         0x246               [ PF ZF IF ]\nrip            0x7ff76c72145d      0x7ff76c72145d <main+13>\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax eflags rip",
+   "eax            0x5                 5\neflags         0x246               [ PF ZF IF ]\nrip            0x7ff76c721464      0x7ff76c721464 <main.main_Skip>\n"
+  ]
+ ]
+}

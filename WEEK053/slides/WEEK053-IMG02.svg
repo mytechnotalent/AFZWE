@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Taking back</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 53: Build Your Own Heap: Taking Back, Holes and What Games Do</text>
+<rect x="40" y="120" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Take_Back gets the address of the room, goes 16 bytes back, and finds</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">the header. It writes “free” into it. But that is not enough.</text>
+<rect x="40" y="210" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve"># is used, - is free, and the numbers are sizes with the header.</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Follow the output line by line. In line 5 the first room has been</text>
+<text x="105" y="302" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">given back.</text>
+<rect x="40" y="331" width="1120" height="49" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="361" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">20 + 16 for the header are 36. The next multiple of 16 is 48.</text>
+<rect x="40" y="396" width="1120" height="321" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="433" font-family="'Courier New',monospace" font-size="20.8" fill="#00d4ff" xml:space="preserve">.Take_Back_Look:</text>
+<text x="60" y="459" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  mov       r10, rax                   </text>
+<text x="546.8" y="459" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; copy the address</text>
+<text x="60" y="486" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  add       r10, [rax+Piece.size]      </text>
+<text x="546.8" y="486" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; here begins the next piece</text>
+<text x="60" y="513" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  cmp       r10, r11                   </text>
+<text x="546.8" y="513" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; is there none?</text>
+<text x="60" y="539" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  jae       .Take_Back_Done            </text>
+<text x="546.8" y="539" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; then stop</text>
+<text x="60" y="566" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  cmp       qword [rax+Piece.free], 0  </text>
+<text x="546.8" y="566" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; is the first one used?</text>
+<text x="60" y="592" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  je        .Take_Back_Next            </text>
+<text x="546.8" y="592" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; yes, go on</text>
+<text x="60" y="619" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  cmp       qword [r10+Piece.free], 0  </text>
+<text x="546.8" y="619" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; is the second one used?</text>
+<text x="60" y="646" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  je        .Take_Back_Next            </text>
+<text x="546.8" y="646" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; yes, go on</text>
+<text x="60" y="672" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">  mov       r10, [r10+Piece.size]      </text>
+<text x="546.8" y="672" font-family="'Courier New',monospace" font-size="20.8" fill="#888" xml:space="preserve">; load the size of the second one</text>
+<text x="60" y="699" font-family="'Courier New',monospace" font-size="20.8" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 053</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

@@ -1,0 +1,7 @@
+rooms 0
+broken 0
+fixed 0
+flood 0
+dance 0
+where 0
+pieces 0

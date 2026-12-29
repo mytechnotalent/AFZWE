@@ -1,0 +1,16 @@
+count 0
+sum 0
+hail 0
+room 0
+down 0
+table 0
+stairs 0
+order 15
+gaps 42
+trace 48
+broken 45
+fixed 55
+endless forever
+evens 110
+digits 5
+fall 14

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Who changes the flags?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 22: Flags: Who Changes Them and How to Read Them</text>
+<rect x="40" y="120" width="1120" height="116" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="151" font-family="'Courier New',monospace" font-size="25" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="151" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">A flag keeps its value until another instruction changes it. So you</text>
+<text x="105" y="184" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">can put a mov between a cmp and the jump that looks at the flags.</text>
+<text x="105" y="216" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">But an add in between destroys the answer.</text>
+<rect x="40" y="246" width="1120" height="51" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="278" font-family="'Courier New',monospace" font-size="25" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="278" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">You know this instruction. Now look at the four flags on the right.</text>
+<rect x="40" y="308" width="1120" height="51" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="339" font-family="'Courier New',monospace" font-size="25" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="339" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">Flags it changes: CF, ZF, SF and OF.</text>
+<rect x="40" y="375" width="1120" height="354" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="409" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">Instruction</text>
+<text x="606.9" y="409" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">What it does with the flags</text>
+<line x1="50" y1="426" x2="1150" y2="426" stroke="#1a1a2e"/>
+<text x="60" y="456" font-family="'Courier New',monospace" font-size="26" fill="#00ff41" xml:space="preserve">add, sub, cmp, neg</text>
+<text x="606.9" y="456" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">sets all four</text>
+<line x1="50" y1="473" x2="1150" y2="473" stroke="#1a1a2e"/>
+<text x="60" y="502" font-family="'Courier New',monospace" font-size="26" fill="#00ff41" xml:space="preserve">and, or, xor, test</text>
+<text x="606.9" y="502" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">sets ZF and SF. CF and OF become 0</text>
+<line x1="50" y1="519" x2="1150" y2="519" stroke="#1a1a2e"/>
+<text x="60" y="549" font-family="'Courier New',monospace" font-size="26" fill="#00ff41" xml:space="preserve">inc, dec</text>
+<text x="606.9" y="549" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">sets ZF, SF and OF, but leaves CF</text>
+<text x="606.9" y="582" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">alone</text>
+<line x1="50" y1="599" x2="1150" y2="599" stroke="#1a1a2e"/>
+<text x="60" y="629" font-family="'Courier New',monospace" font-size="26" fill="#00ff41" xml:space="preserve">mov, movzx, movsx, lea, push, pop</text>
+<text x="606.9" y="629" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">changes no flag</text>
+<line x1="50" y1="645" x2="1150" y2="645" stroke="#1a1a2e"/>
+<text x="60" y="675" font-family="'Courier New',monospace" font-size="26" fill="#00ff41" xml:space="preserve">mul, div</text>
+<text x="606.9" y="675" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">some flags are left with values</text>
+<text x="606.9" y="708" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">that mean nothing</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 022</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

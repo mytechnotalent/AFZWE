@@ -1,0 +1,10 @@
+color 0
+keys 0
+pack 0
+order 90
+gaps 12
+trace 3
+broken 8
+fixed 192
+switches 33
+passable 1

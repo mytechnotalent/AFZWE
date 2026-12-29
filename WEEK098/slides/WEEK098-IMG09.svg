@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="270" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">level editor</text>
+<text x="287.2" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A program for drawing maps.</text>
+<line x1="50" y1="178" x2="1150" y2="178" stroke="#1a1a2e"/>
+<text x="60" y="209" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">resource</text>
+<text x="287.2" y="209" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A file with pictures and sounds that a map uses.</text>
+<line x1="50" y1="226" x2="1150" y2="226" stroke="#1a1a2e"/>
+<text x="60" y="257" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">license</text>
+<text x="287.2" y="257" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The text that says what you may do with the work of</text>
+<text x="287.2" y="291" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">others.</text>
+<line x1="50" y1="309" x2="1150" y2="309" stroke="#1a1a2e"/>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">mode</text>
+<text x="287.2" y="340" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A state of a program in which the same key or click</text>
+<text x="287.2" y="373" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">means something else.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 098</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">09</text>
+</svg>

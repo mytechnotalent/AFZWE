@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 46: Project: A Text Adventure, the Engine and the Loop of Every Game</text>
+<rect x="40" y="120" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">A way in only one direction. From the lobby to the</text>
+<text x="105" y="202" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">corridor, but not back. Check every way in the table</text>
+<text x="105" y="243" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">two times.</text>
+<rect x="40" y="282" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="322" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="322" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">A room with a wrong size. If one line of the table</text>
+<text x="105" y="363" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">is missing, all rooms behind it lie at the wrong</text>
+<text x="105" y="405" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">address.</text>
+<rect x="40" y="443" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="483" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="483" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">A number for a room that doesn't exist. The program</text>
+<text x="105" y="525" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">reads whatever lies behind the table.</text>
+<rect x="40" y="563" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="603" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Rules of the world in the code. Ask yourself for</text>
+<text x="105" y="645" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">every cmp: is this a rule of the engine, or a fact</text>
+<text x="105" y="686" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">of this building?</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 046</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

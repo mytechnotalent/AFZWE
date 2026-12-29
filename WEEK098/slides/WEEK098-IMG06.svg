@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">How to find a texture</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 98: Ultimate Doom Builder, OTEX and Freedoom: Setting Up Your Map Workshop</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">You can type a name, or click on a picture in the window of a</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">line or a sector. Then all pictures appear, with a field to</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">filter them by name.</text>
+<rect x="40" y="257" width="1120" height="483" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="289" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">Name</text>
+<text x="204.2" y="289" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">Where</text>
+<text x="334.1" y="289" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">What you see</text>
+<line x1="50" y1="304" x2="1150" y2="304" stroke="#1a1a2e"/>
+<text x="60" y="332" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OBASEL33</text>
+<text x="204.2" y="332" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">wall</text>
+<text x="334.1" y="332" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">metal plates of a base</text>
+<line x1="50" y1="347" x2="1150" y2="347" stroke="#1a1a2e"/>
+<text x="60" y="375" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OCONCI30</text>
+<text x="204.2" y="375" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">wall</text>
+<text x="334.1" y="375" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">concrete</text>
+<line x1="50" y1="391" x2="1150" y2="391" stroke="#1a1a2e"/>
+<text x="60" y="418" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OTECHA02</text>
+<text x="204.2" y="418" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">wall</text>
+<text x="334.1" y="418" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">technical parts</text>
+<line x1="50" y1="434" x2="1150" y2="434" stroke="#1a1a2e"/>
+<text x="60" y="461" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OIRONJ22</text>
+<text x="204.2" y="461" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">wall</text>
+<text x="334.1" y="461" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">rusty iron</text>
+<line x1="50" y1="477" x2="1150" y2="477" stroke="#1a1a2e"/>
+<text x="60" y="505" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">ODOORE01</text>
+<text x="204.2" y="505" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">wall</text>
+<text x="334.1" y="505" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">a door</text>
+<line x1="50" y1="520" x2="1150" y2="520" stroke="#1a1a2e"/>
+<text x="60" y="548" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OSWTCHE6</text>
+<text x="204.2" y="548" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">wall</text>
+<text x="334.1" y="548" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">a switch</text>
+<line x1="50" y1="563" x2="1150" y2="563" stroke="#1a1a2e"/>
+<text x="60" y="591" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OSPRTA40</text>
+<text x="204.2" y="591" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">wall</text>
+<text x="334.1" y="591" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">the front of a step</text>
+<line x1="50" y1="607" x2="1150" y2="607" stroke="#1a1a2e"/>
+<text x="60" y="634" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OHEXAA01</text>
+<text x="204.2" y="634" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">floor</text>
+<text x="334.1" y="634" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">plates with six corners</text>
+<line x1="50" y1="650" x2="1150" y2="650" stroke="#1a1a2e"/>
+<text x="60" y="677" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OMETLA04</text>
+<text x="204.2" y="677" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">floor</text>
+<text x="334.1" y="677" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">metal with a pattern</text>
+<line x1="50" y1="693" x2="1150" y2="693" stroke="#1a1a2e"/>
+<text x="60" y="721" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">OLGHTG12</text>
+<text x="204.2" y="721" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">ceiling</text>
+<text x="334.1" y="721" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">lamps</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 098</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Watch It in GDB</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">One line at a time, with all registers, flags and memory</text>
+<rect x="40" y="125" width="1120" height="374" rx="8" fill="#0f0f16" stroke="#00d4ff" stroke-width="2"/>
+<text x="60" y="167" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">PS&gt;</text>
+<text x="108.6" y="167" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> cd C:\AFZWE\WEEK076</text>
+<text x="60" y="201" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">PS&gt;</text>
+<text x="108.6" y="201" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> ..\engine\build.ps1 points</text>
+<text x="60" y="236" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">PS&gt;</text>
+<text x="108.6" y="236" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> gdb -q .\points.exe</text>
+<text x="60" y="270" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="141.0" y="270" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> set disassembly-flavor intel</text>
+<text x="60" y="305" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="141.0" y="305" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> break *main</text>
+<text x="60" y="339" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="141.0" y="339" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> run</text>
+<text x="60" y="374" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="141.0" y="374" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> x/i $rip</text>
+<text x="60" y="409" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">=&gt; 0x7ff6c5de1450 &lt;main&gt;:    push   rbx</text>
+<text x="60" y="443" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="141.0" y="443" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> stepi</text>
+<text x="60" y="478" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00ff41" xml:space="preserve">(gdb)</text>
+<text x="141.0" y="478" font-family="'Courier New',monospace" font-size="27" fill="#ffffff" xml:space="preserve"> info registers</text>
+<rect x="40" y="519" width="1120" height="93" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="544" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">1</text>
+<text x="105" y="544" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">The first step: It does two things. First rsp becomes 8 smaller: 0x5ffe88 becomes</text>
+<text x="105" y="570" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">0x5ffe80. Then the number 0x7ff6c6173490 is written to that place in memory. It is</text>
+<text x="105" y="596" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">the new top of the stack.</text>
+<rect x="40" y="620" width="1120" height="41" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="645" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">2</text>
+<text x="105" y="645" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">No flag changes. This instruction never touches the flags.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 076</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">07</text>
+</svg>

@@ -1,0 +1,8 @@
+factorial 0
+depth 0
+hanoi 0
+fibonacci 0
+order 10
+broken 3221225725
+power 81
+flood 0

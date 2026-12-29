@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The program</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 23: Debugging with GDB: Breakpoints, Registers, Memory and Crashes</text>
+<rect x="40" y="126" width="1120" height="304" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="168" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, 40        </text>
+<text x="497.5" y="168" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; put 40 into eax</text>
+<text x="60" y="202" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       ecx, 2         </text>
+<text x="497.5" y="202" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; put 2 into ecx</text>
+<text x="60" y="237" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       eax, ecx       </text>
+<text x="497.5" y="237" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; add both</text>
+<text x="60" y="271" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  push      rax            </text>
+<text x="497.5" y="271" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; put the result on the stack</text>
+<text x="60" y="306" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       [Number], eax  </text>
+<text x="497.5" y="306" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; add it to the number in memory</text>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax       </text>
+<text x="497.5" y="340" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; clear eax</text>
+<text x="60" y="375" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  pop       rax            </text>
+<text x="497.5" y="375" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; get the result back</text>
+<text x="60" y="410" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  ret                      </text>
+<text x="497.5" y="410" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 023</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

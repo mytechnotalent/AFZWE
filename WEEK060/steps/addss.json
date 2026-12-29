@@ -1,0 +1,50 @@
+{
+ "columns": [
+  "xmm0:f",
+  "xmm1:f"
+ ],
+ "step": 3,
+ "ask": [
+  "print $xmm0.v4_float"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [First]",
+   "1.5",
+   "?"
+  ],
+  [
+   "movss xmm1, [Second]",
+   "1.5",
+   "2.25"
+  ],
+  [
+   "addss xmm0, xmm1",
+   "3.75",
+   "2.25"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff776531460 <main+16>:\taddss  xmm0,xmm1\n"
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$1 = {1.5, 0, 0, 0}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$2 = {3.75, 0, 0, 0}\n"
+  ]
+ ]
+}

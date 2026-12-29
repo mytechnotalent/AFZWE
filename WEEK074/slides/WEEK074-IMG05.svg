@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Does the guard see me?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 74: Vectors: Length, Dot Product and Cross Product</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The guard looks in one direction: arrow one. The way from the</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">guard to you: arrow two. If the dot product is above 0, you are</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">in front of the guard.</text>
+<rect x="40" y="251" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">You compare the dot product with something larger than 0.</text>
+<rect x="40" y="321" width="1120" height="422" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="359" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  cvtsi2ss  xmm2, ebx        </text>
+<text x="442.9" y="359" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; load X of the point</text>
+<text x="60" y="387" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  subss     xmm2, [Guard_X]  </text>
+<text x="442.9" y="387" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; way from the guard, across</text>
+<text x="60" y="415" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  movss     [Way_X], xmm2    </text>
+<text x="442.9" y="415" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; keep it</text>
+<text x="60" y="443" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  cvtsi2ss  xmm3, r12d       </text>
+<text x="442.9" y="443" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; load Y of the point</text>
+<text x="60" y="471" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  subss     xmm3, [Guard_Y]  </text>
+<text x="442.9" y="471" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; way from the guard, down</text>
+<text x="60" y="499" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  movss     [Way_Y], xmm3    </text>
+<text x="442.9" y="499" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; keep it</text>
+<text x="60" y="528" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  mov       r14d, GRAY       </text>
+<text x="442.9" y="528" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; expect that it is not seen</text>
+<text x="60" y="556" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  movss     xmm0, [Look_X]   </text>
+<text x="442.9" y="556" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; load where it looks, across</text>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  movss     xmm1, [Look_Y]   </text>
+<text x="442.9" y="584" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; load where it looks, down</text>
+<text x="60" y="612" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  call      Dot              </text>
+<text x="442.9" y="612" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; do both arrows agree?</text>
+<text x="60" y="640" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  xorps     xmm1, xmm1       </text>
+<text x="442.9" y="640" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; load 0</text>
+<text x="60" y="668" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  comiss    xmm0, xmm1       </text>
+<text x="442.9" y="668" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; is the result above 0?</text>
+<text x="60" y="697" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  jbe       .main_Draw       </text>
+<text x="442.9" y="697" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; branch if not</text>
+<text x="60" y="725" font-family="'Courier New',monospace" font-size="22.0" fill="#c0c0c0" xml:space="preserve">  mov       r14d, GREEN      </text>
+<text x="442.9" y="725" font-family="'Courier New',monospace" font-size="22.0" fill="#888" xml:space="preserve">; it is in front</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 074</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

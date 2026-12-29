@@ -1,0 +1,8 @@
+one 0
+tiles 0
+broken 0
+fixed 0
+walls 0
+door 0
+flicker 0
+poster 0

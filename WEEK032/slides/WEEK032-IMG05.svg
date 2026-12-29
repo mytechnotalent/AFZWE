@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Counting down</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 32: Loops: Counting Up, Counting Down and Loops Inside Loops</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">This program is one of your exercises, and there its lines are</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">mixed. If the order doesn't matter to you, counting down saves</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">an instruction.</text>
+<rect x="40" y="257" width="1120" height="270" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="299" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, 0      </text>
+<text x="448.9" y="299" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; nothing is added yet</text>
+<text x="60" y="333" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       ecx, 5      </text>
+<text x="448.9" y="333" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; begin with 5</text>
+<text x="60" y="368" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Next:</text>
+<text x="60" y="402" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       eax, ecx    </text>
+<text x="448.9" y="402" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; add the counter</text>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dec       ecx         </text>
+<text x="448.9" y="437" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; count down</text>
+<text x="60" y="471" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  jnz       .main_Next  </text>
+<text x="448.9" y="471" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; repeat until it is 0</text>
+<text x="60" y="506" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  ret                   </text>
+<text x="448.9" y="506" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 032</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

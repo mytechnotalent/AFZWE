@@ -1,0 +1,4 @@
+ 70 imp
+ 40 wall
+ 25 key
+ 15 barrel

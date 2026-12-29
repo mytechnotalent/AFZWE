@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 95: Health, Damage and the End of a Level</text>
+<rect x="40" y="120" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The level begins again, but the door is still open.</text>
+<text x="105" y="202" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Something from the old game was not reset. Make a</text>
+<text x="105" y="243" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">list of all things that change, and check it against</text>
+<text x="105" y="285" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Start_Level.</text>
+<rect x="40" y="323" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="363" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="363" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Health below 0. 5 health minus 9 damage is −4, and</text>
+<text x="105" y="405" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">as a picture there is no minus.</text>
+<rect x="40" y="443" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="483" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="483" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">An item is taken 60 times per second. Its flags</text>
+<text x="105" y="525" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">weren't deleted.</text>
+<rect x="40" y="563" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="603" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="603" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Things from the last map. An address in a register</text>
+<text x="105" y="645" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">or in memory may still point to something that was</text>
+<text x="105" y="686" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">given back.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 095</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">07</text>
+</svg>

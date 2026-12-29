@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="416" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">opcode</text>
+<text x="287.2" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The bytes that say what to do.</text>
+<line x1="50" y1="178" x2="1150" y2="178" stroke="#1a1a2e"/>
+<text x="60" y="209" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">ModRM</text>
+<text x="287.2" y="209" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The byte that names registers or a place in memory.</text>
+<line x1="50" y1="226" x2="1150" y2="226" stroke="#1a1a2e"/>
+<text x="60" y="257" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">REX</text>
+<text x="287.2" y="257" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A byte in front for 64 bits and for r8 to r15.</text>
+<line x1="50" y1="275" x2="1150" y2="275" stroke="#1a1a2e"/>
+<text x="60" y="306" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">immediate</text>
+<text x="287.2" y="306" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A number that stands in the instruction itself.</text>
+<line x1="50" y1="323" x2="1150" y2="323" stroke="#1a1a2e"/>
+<text x="60" y="354" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">displacement</text>
+<text x="287.2" y="354" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A number in the instruction that belongs to an</text>
+<text x="287.2" y="388" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">address.</text>
+<line x1="50" y1="406" x2="1150" y2="406" stroke="#1a1a2e"/>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">rip-relative</text>
+<text x="287.2" y="437" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">An address that is stored as a distance from the</text>
+<text x="287.2" y="471" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">next instruction.</text>
+<line x1="50" y1="488" x2="1150" y2="488" stroke="#1a1a2e"/>
+<text x="60" y="519" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">mnemonic</text>
+<text x="287.2" y="519" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The word for an instruction, such as mov.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 018</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">15</text>
+</svg>

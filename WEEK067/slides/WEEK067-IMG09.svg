@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Your Turn</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Try each exercise first. The answers are at the end of the FREE book.</text>
+<rect x="40" y="125" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="161" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#ffaa00" xml:space="preserve">1</text>
+<text x="105" y="161" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Mix on paper</text>
+<rect x="40" y="196" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="232" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00ff41" xml:space="preserve">2</text>
+<text x="105" y="232" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Where does it lie?</text>
+<rect x="40" y="267" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="303" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00d4ff" xml:space="preserve">3</text>
+<text x="105" y="303" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">What comes first?</text>
+<rect x="40" y="338" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="374" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#ffaa00" xml:space="preserve">4</text>
+<text x="105" y="374" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Fill the gaps</text>
+<rect x="40" y="409" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="445" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00ff41" xml:space="preserve">5</text>
+<text x="105" y="445" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Be the repair shop</text>
+<rect x="40" y="480" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="516" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00d4ff" xml:space="preserve">6</text>
+<text x="105" y="516" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">A flag</text>
+<rect x="40" y="551" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="588" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#ffaa00" xml:space="preserve">7</text>
+<text x="105" y="588" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">Stairs</text>
+<rect x="40" y="622" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="659" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00ff41" xml:space="preserve">8</text>
+<text x="105" y="659" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">A target</text>
+<rect x="40" y="693" width="1120" height="59" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="730" font-family="'Courier New',monospace" font-size="29" font-weight="bold" fill="#00d4ff" xml:space="preserve">9</text>
+<text x="105" y="730" font-family="'Courier New',monospace" font-size="29" fill="#c0c0c0" xml:space="preserve">For the game</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 067</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">09</text>
+</svg>

@@ -1,0 +1,6 @@
+inside 0
+byhand 42
+decode 15
+broken 14
+fixed 10
+handmade 42

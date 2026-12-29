@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="382" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">format</text>
+<text x="271.0" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The text for printf, with holes for the numbers.</text>
+<line x1="50" y1="178" x2="1150" y2="178" stroke="#1a1a2e"/>
+<text x="60" y="209" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">new line</text>
+<text x="271.0" y="209" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The byte 10. It begins a new line.</text>
+<line x1="50" y1="226" x2="1150" y2="226" stroke="#1a1a2e"/>
+<text x="60" y="257" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">handle</text>
+<text x="271.0" y="257" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A number that stands for an open device or file.</text>
+<line x1="50" y1="275" x2="1150" y2="275" stroke="#1a1a2e"/>
+<text x="60" y="306" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">terminal</text>
+<text x="271.0" y="306" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The program that owns the window with your text.</text>
+<line x1="50" y1="323" x2="1150" y2="323" stroke="#1a1a2e"/>
+<text x="60" y="354" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">font</text>
+<text x="271.0" y="354" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A file with drawings of all letters.</text>
+<line x1="50" y1="372" x2="1150" y2="372" stroke="#1a1a2e"/>
+<text x="60" y="403" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">buffer</text>
+<text x="271.0" y="403" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Memory in which data waits until it is used.</text>
+<line x1="50" y1="421" x2="1150" y2="421" stroke="#1a1a2e"/>
+<text x="60" y="452" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">escape code</text>
+<text x="271.0" y="452" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">An order to the terminal that begins with the byte</text>
+<text x="271.0" y="485" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">27.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 040</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">11</text>
+</svg>

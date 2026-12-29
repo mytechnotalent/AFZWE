@@ -1,0 +1,7 @@
+walk 0
+broken 0
+fixed 0
+run 0
+duck 0
+compass 0
+bob 0

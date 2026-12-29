@@ -1,0 +1,4 @@
+DSPISTOL  22050 per second   11026 samples
+DSSHOTGN  11025 per second   11191 samples
+DSDOROPN  22050 per second   36371 samples
+DSITEMUP  11025 per second    2205 samples

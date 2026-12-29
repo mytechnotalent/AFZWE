@@ -1,0 +1,21 @@
+Type n, s, w, e to walk, t to take, b for the bag, q to quit.
+
+== Lobby ==
+A dead screen. Rain at the window.
+
+== Corridor ==
+Cables hang from the ceiling. Somewhere a fan runs.
+The door is locked. A small red light waits for a card.
+
+== Office ==
+Cold coffee. Somebody left in a hurry.
+You see a keycard.
+You take a keycard.
+You carry a keycard.
+
+== Corridor ==
+Cables hang from the ceiling. Somewhere a fan runs.
+
+== Server room ==
+A thousand green lights. You made it.
+You are in. This is where your next story begins.

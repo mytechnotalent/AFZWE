@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Without a library</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 40: Text on the Screen: printf, the Windows API and Color</text>
+<rect x="40" y="120" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="145" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="145" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">What does printf do with the finished text? It can't touch the screen. In chapter 11</text>
+<text x="105" y="171" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">you learned that your program runs in ring 3 and may not talk to any device.</text>
+<rect x="40" y="195" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="220" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">On Windows the way leads through a file of the system, kernel32.dll. GetStdHandle</text>
+<text x="105" y="246" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">gives you a handle, a number that stands for an open device or file.</text>
+<rect x="40" y="270" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="295" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="295" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">WriteFile has five parameters. The fourth one is an address: there it stores how</text>
+<text x="105" y="321" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">many bytes were really written.</text>
+<rect x="40" y="351" width="1120" height="393" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="385" font-family="'Courier New',monospace" font-size="17.8" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="408" font-family="'Courier New',monospace" font-size="17.8" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="431" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 56             </text>
+<text x="401.8" y="431" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; 32 bytes, place 5, a number, 8</text>
+<text x="60" y="454" font-family="'Courier New',monospace" font-size="17.8" fill="#00d4ff" xml:space="preserve">.main_Write:</text>
+<text x="60" y="476" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  mov       ecx, SCREEN         </text>
+<text x="401.8" y="476" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; load the name of the screen</text>
+<text x="60" y="499" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  call      GetStdHandle        </text>
+<text x="401.8" y="499" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; get its number</text>
+<text x="60" y="522" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  mov       rcx, rax            </text>
+<text x="401.8" y="522" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; place 1: where to</text>
+<text x="60" y="545" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  lea       rdx, [Text]         </text>
+<text x="401.8" y="545" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; place 2: address of the text</text>
+<text x="60" y="568" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  mov       r8d, Text_End-Text  </text>
+<text x="401.8" y="568" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; place 3: how many bytes</text>
+<text x="60" y="590" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  lea       r9, [rsp+40]        </text>
+<text x="401.8" y="590" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; place 4: how many were written</text>
+<text x="60" y="613" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  mov       qword [rsp+32], 0   </text>
+<text x="401.8" y="613" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; place 5: nothing special</text>
+<text x="60" y="636" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  call      WriteFile           </text>
+<text x="401.8" y="636" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; write them</text>
+<text x="60" y="659" font-family="'Courier New',monospace" font-size="17.8" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="681" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax            </text>
+<text x="401.8" y="681" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; load 0, all is well</text>
+<text x="60" y="704" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  add       rsp, 56             </text>
+<text x="401.8" y="704" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; release the stack</text>
+<text x="60" y="727" font-family="'Courier New',monospace" font-size="17.8" fill="#c0c0c0" xml:space="preserve">  ret                           </text>
+<text x="401.8" y="727" font-family="'Courier New',monospace" font-size="17.8" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 040</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

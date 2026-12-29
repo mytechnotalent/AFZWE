@@ -1,0 +1,9 @@
+four 0
+bright 0
+race 0
+order 0
+broken 3221225477
+fixed 0
+dot 0
+highest4 0
+sparks 0

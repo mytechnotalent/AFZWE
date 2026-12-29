@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Never trust a file</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 77: The WAD File: Header, Lumps and Directory</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">A file comes from outside. Maybe a download stopped in the</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">middle. Maybe somebody made it to do harm.</text>
+<rect x="40" y="218" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="250" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Load_File reads the file into one block of memory, with fopen,</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">fseek, ftell, malloc and fread, as you did in chapter 40. A lump</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">isn't copied anywhere.</text>
+<rect x="40" y="355" width="1120" height="327" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="387" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">Question</text>
+<text x="608.1" y="387" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">If not, Add_Wad gives back 0</text>
+<line x1="50" y1="402" x2="1150" y2="402" stroke="#1a1a2e"/>
+<text x="60" y="430" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">Are there at least 12 bytes?</text>
+<text x="608.1" y="430" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Otherwise there isn't even a header.</text>
+<line x1="50" y1="445" x2="1150" y2="445" stroke="#1a1a2e"/>
+<text x="60" y="473" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">Does it begin with IWAD or PWAD?</text>
+<text x="608.1" y="473" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Otherwise it is something else.</text>
+<line x1="50" y1="489" x2="1150" y2="489" stroke="#1a1a2e"/>
+<text x="60" y="516" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">Do all lumps fit into our table?</text>
+<text x="608.1" y="516" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Otherwise we would write behind its</text>
+<text x="608.1" y="546" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">end.</text>
+<line x1="50" y1="562" x2="1150" y2="562" stroke="#1a1a2e"/>
+<text x="60" y="589" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">Does the directory end inside the</text>
+<text x="60" y="619" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">file?</text>
+<text x="608.1" y="589" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Otherwise we would read behind the</text>
+<text x="608.1" y="619" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">end.</text>
+<line x1="50" y1="635" x2="1150" y2="635" stroke="#1a1a2e"/>
+<text x="60" y="663" font-family="'Courier New',monospace" font-size="24" fill="#00ff41" xml:space="preserve">Does each lump end inside the file?</text>
+<text x="608.1" y="663" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">The same for every single one.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 077</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

@@ -1,0 +1,11 @@
+count  1, places  2
+count  2, places  2
+count  3, places  4
+count  4, places  4
+count  5, places  8
+count  6, places  8
+count  7, places  8
+count  8, places  8
+count  9, places 16
+count 10, places 16
+last number 1000

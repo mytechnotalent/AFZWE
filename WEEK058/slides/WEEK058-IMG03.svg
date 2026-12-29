@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The race</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 58: Sorting: Quicksort, the Race and Binary Search</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">For 100 numbers the difference is small. For 10,000 numbers</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">insertion sort needs 25 million comparisons, and quicksort needs</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">152,142. That is more than 160 times less.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Why is quicksort so good? Every round looks at all n numbers</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">once. But each round halves the groups, more or less. So there</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">are only about logn rounds.</text>
+<rect x="40" y="389" width="1120" height="354" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="423" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="444" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="466" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      rbx                  </text>
+<text x="396.7" y="466" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="488" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      r12                  </text>
+<text x="396.7" y="488" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push r12 to the stack</text>
+<text x="60" y="510" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      r13                  </text>
+<text x="396.7" y="510" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push r13 to the stack</text>
+<text x="60" y="531" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 32              </text>
+<text x="396.7" y="531" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="553" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       r12d, r12d           </text>
+<text x="396.7" y="553" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; begin with size 0</text>
+<text x="60" y="575" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Next:</text>
+<text x="60" y="597" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rax, [Counts]        </text>
+<text x="396.7" y="597" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the sizes</text>
+<text x="60" y="618" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ebx, [rax+r12*4]     </text>
+<text x="396.7" y="618" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load one size</text>
+<text x="60" y="640" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ecx, ebx             </text>
+<text x="396.7" y="640" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load it as the parameter</text>
+<text x="60" y="662" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      Fill                 </text>
+<text x="396.7" y="662" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; make the numbers</text>
+<text x="60" y="684" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       dword [Compared], 0  </text>
+<text x="396.7" y="684" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; begin to count</text>
+<text x="60" y="705" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Numbers]       </text>
+<text x="396.7" y="705" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the list</text>
+<text x="60" y="727" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 058</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

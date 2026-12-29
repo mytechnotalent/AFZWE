@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Waiting: eyes and ears</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 93: An Enemy That Thinks: Seven States, Eyes and Ears</text>
+<rect x="40" y="120" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">An enemy that waits asks two questions in every picture.</text>
+<rect x="40" y="184" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="216" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="216" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Do I see you? It sees only what is in front of it, half a</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">circle. For this it calculates the angle to you, minus the angle</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">in which it looks.</text>
+<rect x="40" y="321" width="1120" height="339" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="363" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  call      Look_At_Player          </text>
+<text x="643.3" y="363" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; where is the player?</text>
+<text x="60" y="397" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  movss     xmm0, [Way_Angle]       </text>
+<text x="643.3" y="397" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the direction</text>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  subss     xmm0, [rbx+Body.angle]  </text>
+<text x="643.3" y="432" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; compare with where it looks</text>
+<text x="60" y="466" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  call      Cosine                  </text>
+<text x="643.3" y="466" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; above 0 is in front</text>
+<text x="60" y="501" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  xorps     xmm1, xmm1              </text>
+<text x="643.3" y="501" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load 0</text>
+<text x="60" y="535" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  comiss    xmm0, xmm1              </text>
+<text x="643.3" y="535" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; is it in front?</text>
+<text x="60" y="570" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  jbe       .Sees_Front_No          </text>
+<text x="643.3" y="570" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; branch if it is behind</text>
+<text x="60" y="605" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       rcx, rbx                </text>
+<text x="643.3" y="605" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the enemy</text>
+<text x="60" y="639" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  call      Can_See                 </text>
+<text x="643.3" y="639" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; is a wall between them?</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 093</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

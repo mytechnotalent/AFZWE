@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Off by one</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 32: Loops: Counting Up, Counting Down and Loops Inside Loops</text>
+<rect x="40" y="120" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">How many posts does a fence need that is 10 meters long, with a post at</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">every meter? Not 10 but 11. In loops this happens all the time: one round</text>
+<text x="105" y="205" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">too many, or one too few.</text>
+<rect x="40" y="231" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Programmers like the third row. Begin with 0 and stop before the count. Then</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the number of rounds is exactly the number behind cmp.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Always test the first round and the last round with a pencil. The rounds in</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the middle are nearly always right.</text>
+<rect x="40" y="402" width="1120" height="251" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Start</text>
+<text x="173.6" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Jump back if</text>
+<text x="400.8" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Rounds</text>
+<text x="676.6" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">How many</text>
+<line x1="50" y1="455" x2="1150" y2="455" stroke="#1a1a2e"/>
+<text x="60" y="486" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">1</text>
+<text x="173.6" y="486" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">jle 10</text>
+<text x="400.8" y="486" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1, 2, 3, ... 10</text>
+<text x="676.6" y="486" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">10</text>
+<line x1="50" y1="503" x2="1150" y2="503" stroke="#1a1a2e"/>
+<text x="60" y="534" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">1</text>
+<text x="173.6" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">jl 10</text>
+<text x="400.8" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1, 2, 3, ... 9</text>
+<text x="676.6" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">9</text>
+<line x1="50" y1="552" x2="1150" y2="552" stroke="#1a1a2e"/>
+<text x="60" y="583" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">0</text>
+<text x="173.6" y="583" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">jl 10</text>
+<text x="400.8" y="583" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0, 1, 2, ... 9</text>
+<text x="676.6" y="583" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">10</text>
+<line x1="50" y1="600" x2="1150" y2="600" stroke="#1a1a2e"/>
+<text x="60" y="631" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">0</text>
+<text x="173.6" y="631" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">jle 10</text>
+<text x="400.8" y="631" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0, 1, 2, ... 10</text>
+<text x="676.6" y="631" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">11</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 032</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

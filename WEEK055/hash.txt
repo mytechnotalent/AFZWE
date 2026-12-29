@@ -1,0 +1,4 @@
+key   0B88878E  place 6
+lamp  7C99F38F  place 7
+door  7C95CC59  place 1
+card  7C9504BF  place 7

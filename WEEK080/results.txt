@@ -1,0 +1,10 @@
+colors 0
+canvas 0
+sprite 0
+floor 0
+missing 0
+broken 0
+fixed 0
+gray 0
+pattern 0
+ghost 0

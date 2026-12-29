@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">First a plan</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 69: Project: A 2D Game, the Map and the Walls</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">After each step you have a program that runs. If something</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">breaks, the mistake is in the last few lines.</text>
+<rect x="40" y="224" width="1120" height="300" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Step</text>
+<text x="157.4" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">What works after it</text>
+<text x="774.0" y="259" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">File</text>
+<line x1="50" y1="277" x2="1150" y2="277" stroke="#1a1a2e"/>
+<text x="60" y="308" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">1</text>
+<text x="157.4" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The map is drawn.</text>
+<text x="774.0" y="308" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">map.asm</text>
+<line x1="50" y1="325" x2="1150" y2="325" stroke="#1a1a2e"/>
+<text x="60" y="356" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">2</text>
+<text x="157.4" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The player walks and stops at walls.</text>
+<text x="774.0" y="356" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">walk.asm</text>
+<line x1="50" y1="374" x2="1150" y2="374" stroke="#1a1a2e"/>
+<text x="60" y="405" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">3</text>
+<text x="157.4" y="405" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Chips, points, exit</text>
+<text x="774.0" y="405" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">game.asm</text>
+<line x1="50" y1="422" x2="1150" y2="422" stroke="#1a1a2e"/>
+<text x="60" y="453" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">4</text>
+<text x="157.4" y="453" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Guards and lives</text>
+<text x="774.0" y="453" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">game.asm</text>
+<line x1="50" y1="471" x2="1150" y2="471" stroke="#1a1a2e"/>
+<text x="60" y="502" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">5</text>
+<text x="157.4" y="502" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Beginning and end</text>
+<text x="774.0" y="502" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">game.asm</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 069</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

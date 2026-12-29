@@ -1,0 +1,92 @@
+{
+ "columns": [
+  "rip",
+  "rsp",
+  "[rsp]:ag",
+  "eax"
+ ],
+ "step": 2,
+ "ask": [
+  "print $rip",
+  "print/x $rsp",
+  "x/1ag $rsp"
+ ],
+ "rows": [
+  [
+   "",
+   "main",
+   "S",
+   "?",
+   "?"
+  ],
+  [
+   "mov ecx, 5",
+   "main+5",
+   "S",
+   "?",
+   "?"
+  ],
+  [
+   "call Double",
+   "Double",
+   "S−8",
+   "main+10",
+   "?"
+  ],
+  [
+   "lea eax, [rcx+rcx]",
+   "Double+3",
+   "S−8",
+   "main+10",
+   "10"
+  ],
+  [
+   "ret",
+   "main+10",
+   "S",
+   "?",
+   "10"
+  ],
+  [
+   "add eax, 1",
+   "main+13",
+   "S",
+   "?",
+   "11"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff624cc1455 <main+5>:\tcall   0x7ff624cc145e <Double.Double_Steps>\n"
+  ],
+  [
+   "print $rip",
+   "$1 = (void (*)()) 0x7ff624cc1455 <main+5>\n"
+  ],
+  [
+   "print/x $rsp",
+   "$2 = 0x5ffe88\n"
+  ],
+  [
+   "x/1ag $rsp",
+   "0x5ffe88:\t0x7ff624cc10c9 <__tmainCRTStartup+185>\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $rip",
+   "$3 = (void (*)()) 0x7ff624cc145e <Double.Double_Steps>\n"
+  ],
+  [
+   "print/x $rsp",
+   "$4 = 0x5ffe80\n"
+  ],
+  [
+   "x/1ag $rsp",
+   "0x5ffe80:\t0x7ff624cc145a <main+10>\n"
+  ]
+ ]
+}

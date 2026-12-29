@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The simplest heap of the world</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 52: Build Your Own Heap: A Tiny Allocator and a Label on Every Room</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The first two instructions round the wish up to a multiple of</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">16. lea eax, [ ... +15] adds the largest possible rest, and and</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">eax, ~15 clears the lowest four bits.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">This allocator is extremely fast. It has only one weakness: it</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">can't take a single room back. It could only forget everything</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">at once, by setting Used to 0. Keep that in mind.</text>
+<rect x="40" y="389" width="1120" height="355" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="426" font-family="'Courier New',monospace" font-size="21.3" fill="#00d4ff" xml:space="preserve">Give:</text>
+<text x="60" y="453" font-family="'Courier New',monospace" font-size="21.3" fill="#00d4ff" xml:space="preserve">.Give_Round:</text>
+<text x="60" y="481" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  lea       eax, [rcx+15]  </text>
+<text x="405.1" y="481" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; expect a rest</text>
+<text x="60" y="508" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  and       eax, ~15       </text>
+<text x="405.1" y="508" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; round up to a multiple of 16</text>
+<text x="60" y="535" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  mov       r10d, [Used]   </text>
+<text x="405.1" y="535" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; load how much is used</text>
+<text x="60" y="562" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  add       eax, r10d      </text>
+<text x="405.1" y="562" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; add the new room</text>
+<text x="60" y="590" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  cmp       eax, SIZE      </text>
+<text x="405.1" y="590" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; does it fit?</text>
+<text x="60" y="617" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  ja        .Give_Full     </text>
+<text x="405.1" y="617" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; no, the block is full</text>
+<text x="60" y="644" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  mov       [Used], eax    </text>
+<text x="405.1" y="644" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; keep the new end</text>
+<text x="60" y="671" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  lea       rax, [Block]   </text>
+<text x="405.1" y="671" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; load address of the block</text>
+<text x="60" y="699" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  add       rax, r10       </text>
+<text x="405.1" y="699" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; the room begins at the old end</text>
+<text x="60" y="726" font-family="'Courier New',monospace" font-size="21.3" fill="#c0c0c0" xml:space="preserve">  ret                      </text>
+<text x="405.1" y="726" font-family="'Courier New',monospace" font-size="21.3" fill="#888" xml:space="preserve">; return to caller</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 052</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

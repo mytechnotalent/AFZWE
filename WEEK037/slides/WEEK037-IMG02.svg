@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The chain</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 37: Frames: The Chain, Pointers to Local Variables and Buffer Overflow</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">rbp is saved in the first line of the prologue. So at the</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">address in rbp lies the rbp of the caller. And at that address</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">lies the rbp of its caller.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The first frame has 48 bytes of its own room, plus 8 for the</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">return address and 8 for the saved rbp. Together that is 64, the</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">distance in the output.</text>
+<rect x="40" y="389" width="1120" height="356" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="423" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="445" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="466" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  push      rbp        </text>
+<text x="296.0" y="466" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; push rbp to the stack</text>
+<text x="60" y="488" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       rbp, rsp   </text>
+<text x="296.0" y="488" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; the frame begins here</text>
+<text x="60" y="510" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  push      r12        </text>
+<text x="296.0" y="510" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; push r12 to the stack</text>
+<text x="60" y="532" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40    </text>
+<text x="296.0" y="532" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; make room, 48 bytes with r12</text>
+<text x="60" y="554" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  mov       r12, rbp   </text>
+<text x="296.0" y="554" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; keep the first frame</text>
+<text x="60" y="576" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">.main_Call:</text>
+<text x="60" y="598" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  call      Middle     </text>
+<text x="296.0" y="598" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; go one step deeper</text>
+<text x="60" y="620" font-family="'Courier New',monospace" font-size="17.1" fill="#00d4ff" xml:space="preserve">.main_Pop_Registers:</text>
+<text x="60" y="642" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax   </text>
+<text x="296.0" y="642" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; load 0, all is well</text>
+<text x="60" y="663" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  add       rsp, 40    </text>
+<text x="296.0" y="663" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; release the stack</text>
+<text x="60" y="685" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  pop       r12        </text>
+<text x="296.0" y="685" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; pop r12 from the stack</text>
+<text x="60" y="707" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  pop       rbp        </text>
+<text x="296.0" y="707" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; pop rbp from the stack</text>
+<text x="60" y="729" font-family="'Courier New',monospace" font-size="17.1" fill="#c0c0c0" xml:space="preserve">  ret                  </text>
+<text x="296.0" y="729" font-family="'Courier New',monospace" font-size="17.1" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 037</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

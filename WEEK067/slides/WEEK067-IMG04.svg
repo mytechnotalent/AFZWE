@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Loops that draw</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 67: A Window with raylib: Colors, Layers and Pictures from Data</text>
+<rect x="40" y="120" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">A chessboard has 64 fields. Nobody writes 64 calls.</text>
+<rect x="40" y="190" width="1120" height="546" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="232" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Column:</text>
+<text x="60" y="266" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, GRAY        </text>
+<text x="529.9" y="266" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; expect a dark field</text>
+<text x="60" y="301" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  lea       r10d, [rbx+r12]  </text>
+<text x="529.9" y="301" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; row plus column</text>
+<text x="60" y="335" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  test      r10d, 1          </text>
+<text x="529.9" y="335" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; is it odd?</text>
+<text x="60" y="370" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  jnz       .main_Draw       </text>
+<text x="529.9" y="370" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; yes, it is dark</text>
+<text x="60" y="404" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, WHITE       </text>
+<text x="529.9" y="404" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; no, it is bright</text>
+<text x="60" y="439" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Draw:</text>
+<text x="60" y="474" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       [rsp+32], eax    </text>
+<text x="529.9" y="474" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the color</text>
+<text x="60" y="508" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  imul      ecx, r12d, SIZE  </text>
+<text x="529.9" y="508" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; column in pixels</text>
+<text x="60" y="543" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       ecx, 144         </text>
+<text x="529.9" y="543" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the board begins here</text>
+<text x="60" y="577" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  imul      edx, ebx, SIZE   </text>
+<text x="529.9" y="577" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; row in pixels</text>
+<text x="60" y="612" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       edx, 24          </text>
+<text x="529.9" y="612" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the board begins here</text>
+<text x="60" y="646" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       r8d, SIZE        </text>
+<text x="529.9" y="646" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the width</text>
+<text x="60" y="681" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       r9d, SIZE        </text>
+<text x="529.9" y="681" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load the height</text>
+<text x="60" y="715" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  call      DrawRectangle    </text>
+<text x="529.9" y="715" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; draw one field</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 067</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

@@ -1,0 +1,4 @@
+place 0  instruction 1  box 100
+place 2  instruction 3  box 65
+place 4  instruction 2  box 85
+place 6  instruction 3  box 50

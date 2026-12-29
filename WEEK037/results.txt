@@ -1,0 +1,10 @@
+average 0
+trample 0
+chain 0
+order 8
+gaps 48
+trace 9
+broken 3221225477
+fixed 5
+swap 3
+route 12

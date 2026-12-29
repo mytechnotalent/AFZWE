@@ -1,0 +1,6 @@
+way   10    0  angle    0.0
+way   10   10  angle   45.0
+way    0    5  angle   90.0
+way   -7    0  angle  180.0
+way   -3   -3  angle  225.0
+way    4   -8  angle  296.4

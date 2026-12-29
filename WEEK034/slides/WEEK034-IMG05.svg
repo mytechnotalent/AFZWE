@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The Code: gaps.asm</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Exercise: this program has gaps in the book.</text>
+<rect x="40" y="125" width="1120" height="339" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="167" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="201" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.main_Start:</text>
+<text x="60" y="236" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, 8       </text>
+<text x="465.1" y="236" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load a number</text>
+<text x="60" y="270" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  push      rax          </text>
+<text x="465.1" y="270" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; keep it safe</text>
+<text x="60" y="305" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  mov       eax, 6       </text>
+<text x="465.1" y="305" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; load another number</text>
+<text x="60" y="339" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  imul      eax, eax, 7  </text>
+<text x="465.1" y="339" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; calculate with it</text>
+<text x="60" y="374" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  pop       rcx          </text>
+<text x="465.1" y="374" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; get the first number back</text>
+<text x="60" y="409" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  add       eax, ecx     </text>
+<text x="465.1" y="409" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; add it</text>
+<text x="60" y="443" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  ret                    </text>
+<text x="465.1" y="443" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; return to Windows</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 034</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

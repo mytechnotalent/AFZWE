@@ -1,0 +1,50 @@
+{
+ "columns": [
+  "xmm0:f4",
+  "xmm1:f4"
+ ],
+ "step": 3,
+ "ask": [
+  "print $xmm0.v4_float"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "movaps xmm0, [Left]",
+   "9  2  7  4",
+   "?"
+  ],
+  [
+   "movaps xmm1, [Right]",
+   "9  2  7  4",
+   "5  6  1  8"
+  ],
+  [
+   "maxps xmm0, xmm1",
+   "9  6  7  8",
+   "5  6  1  8"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff72777145e <main+14>:\tmaxps  xmm0,xmm1\n"
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$1 = {9, 2, 7, 4}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$2 = {9, 6, 7, 8}\n"
+  ]
+ ]
+}

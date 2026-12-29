@@ -1,0 +1,55 @@
+{
+ "columns": [
+  "xmm0:f4",
+  "xmm1:f4",
+  "xmm2:f4"
+ ],
+ "step": 1,
+ "ask": [
+  "print $xmm0.v4_float"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "movaps xmm0, [Left]",
+   "1  2  3  4",
+   "?",
+   "?"
+  ],
+  [
+   "movups xmm1, [Left+4]",
+   "1  2  3  4",
+   "2  3  4  10",
+   "?"
+  ],
+  [
+   "movaps xmm2, xmm0",
+   "1  2  3  4",
+   "2  3  4  10",
+   "1  2  3  4"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff61e8b1450 <main>:\tmovaps xmm0,XMMWORD PTR [rip+0x1ba9]        # 0x7ff61e8b3000 <__data_start__>\n"
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$1 = {0, 0, 0, 0}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$2 = {1, 2, 3, 4}\n"
+  ]
+ ]
+}

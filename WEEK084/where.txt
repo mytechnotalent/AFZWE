@@ -1,0 +1,6 @@
+   96   192   floor   0
+  880   256   floor   0
+  880   560   floor  32
+  880   800   floor  64
+ 1264   256   floor  96
+ 1500   200   floor  96

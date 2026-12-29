@@ -1,0 +1,15 @@
+I think of a number from 1 to 100.
+You have 7 tries.
+Guess 1: Right! Tries: 1
+Another game? (y or n)
+I think of a number from 1 to 100.
+You have 7 tries.
+Guess 1: Too low.
+Guess 2: Too low.
+Guess 3: Too low.
+Guess 4: Too low.
+Guess 5: Too low.
+Guess 6: Too low.
+Guess 7: Too low.
+It was 27. Next time!
+Another game? (y or n)

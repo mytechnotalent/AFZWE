@@ -1,0 +1,50 @@
+{
+ "columns": [
+  "xmm0:d1",
+  "eax"
+ ],
+ "step": 2,
+ "ask": [
+  "print $xmm0.v2_double"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "movsd xmm0, [Number]",
+   "1.5",
+   "?"
+  ],
+  [
+   "mulsd xmm0, [Number]",
+   "2.25",
+   "?"
+  ],
+  [
+   "cvttsd2si eax, xmm0",
+   "2.25",
+   "2"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7a5f51458 <main+8>:\tmulsd  xmm0,QWORD PTR [rip+0x1ba0]        # 0x7ff7a5f53000 <__data_start__>\n"
+  ],
+  [
+   "print $xmm0.v2_double",
+   "$1 = {1.5, 0}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v2_double",
+   "$2 = {2.25, 0}\n"
+  ]
+ ]
+}

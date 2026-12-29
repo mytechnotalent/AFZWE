@@ -1,0 +1,8 @@
+dice 0
+compare 0
+rounds 0
+guess 0
+reverse 0
+chance 0
+warm 0
+again 0

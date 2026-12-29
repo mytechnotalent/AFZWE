@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The rest of the world</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 48: Text: ASCII, UTF-8, UTF-16 and Numbers as Letters</text>
+<rect x="40" y="120" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="145" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="145" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">128 places are enough for English. But not for é, not for the euro sign, not for</text>
+<text x="105" y="171" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Chinese, and not for a smiling face. So a much larger agreement was made: Unicode.</text>
+<rect x="40" y="195" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="220" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">The solution was invented in 1992 by Ken Thompson and Rob Pike, on a paper place mat</text>
+<text x="105" y="246" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">in a diner. It is called UTF-8.</text>
+<rect x="40" y="270" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="295" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="295" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Let's do the euro sign by hand. 20AC is 0010 0000 1010 1100 in binary. It needs 16</text>
+<text x="105" y="321" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">bits, so three bytes. Cut the bits into pieces of 4, 6 and 6: 0010, 000010, 101100.</text>
+<rect x="40" y="351" width="1120" height="285" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="386" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Numbers</text>
+<text x="319.6" y="386" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Bits for the number</text>
+<text x="660.4" y="386" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Pattern of the bytes</text>
+<line x1="50" y1="404" x2="1150" y2="404" stroke="#1a1a2e"/>
+<text x="60" y="435" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">up to U+007F</text>
+<text x="319.6" y="435" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">7</text>
+<text x="660.4" y="435" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">0xxxxxxx</text>
+<line x1="50" y1="452" x2="1150" y2="452" stroke="#1a1a2e"/>
+<text x="60" y="483" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">up to U+07FF</text>
+<text x="319.6" y="483" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">11</text>
+<text x="660.4" y="483" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">110xxxxx 10xxxxxx</text>
+<line x1="50" y1="501" x2="1150" y2="501" stroke="#1a1a2e"/>
+<text x="60" y="532" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">up to U+FFFF</text>
+<text x="319.6" y="532" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">16</text>
+<text x="660.4" y="532" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">1110xxxx 10xxxxxx 10xxxxxx</text>
+<line x1="50" y1="549" x2="1150" y2="549" stroke="#1a1a2e"/>
+<text x="60" y="580" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">up to U+10FFFF</text>
+<text x="319.6" y="580" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">21</text>
+<text x="660.4" y="580" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">11110xxx 10xxxxxx 10xxxxxx</text>
+<text x="660.4" y="614" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">10xxxxxx</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 048</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

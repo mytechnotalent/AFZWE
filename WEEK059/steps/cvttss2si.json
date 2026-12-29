@@ -1,0 +1,73 @@
+{
+ "columns": [
+  "xmm0:f",
+  "eax",
+  "ecx"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers eax"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [Number]",
+   "2.75",
+   "?",
+   "?"
+  ],
+  [
+   "cvttss2si eax, xmm0",
+   "2.75",
+   "2",
+   "?"
+  ],
+  [
+   "cvtss2si ecx, xmm0",
+   "2.75",
+   "2",
+   "3"
+  ],
+  [
+   "movss xmm0, [Below]",
+   "-2.75",
+   "2",
+   "3"
+  ],
+  [
+   "cvttss2si eax, xmm0",
+   "-2.75",
+   "-2",
+   "3"
+  ],
+  [
+   "cvtss2si ecx, xmm0",
+   "-2.75",
+   "-2",
+   "-3"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6bb0b1458 <main+8>:\tcvttss2si eax,xmm0\n"
+  ],
+  [
+   "info registers eax",
+   "eax            0xbb0b7170          -1156877968\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax",
+   "eax            0x2                 2\n"
+  ]
+ ]
+}

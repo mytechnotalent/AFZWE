@@ -1,0 +1,12 @@
+ball 0
+steer 0
+press 0
+shoot 0
+jump 0
+order 0
+broken 0
+fixed 0
+diagonal 0
+chase 0
+blink 0
+door 0

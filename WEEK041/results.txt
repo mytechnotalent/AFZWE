@@ -1,0 +1,8 @@
+double 0
+name 0
+digits 0
+order 42
+broken 3221225477
+adding 0
+yesno 0
+walk 0

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">A program that writes a program</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 50: Pages: Virtual Memory and VirtualAlloc</text>
+<rect x="40" y="120" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">In chapter 14 you learned that code is only bytes. B8 2A 00 00 00 is mov</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">eax, 42, and C3 is ret. Now you can prove it.</text>
+<rect x="40" y="202" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="230" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="230" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">There is no function in your source code that returns 42. It was born while</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">the program ran.</text>
+<rect x="40" y="285" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="312" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="312" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Between the copy and the call, the program changes the rights of the page:</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">first writing, then running, and never both at the same time. That is a rule</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">for good programs.</text>
+<rect x="40" y="402" width="1120" height="132" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="444" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">Machine_Code:</text>
+<text x="60" y="478" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  db        0xB8, 42, 0, 0, 0  </text>
+<text x="562.3" y="478" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; mov eax, 42</text>
+<text x="60" y="513" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  db        0xC3               </text>
+<text x="562.3" y="513" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; ret</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 050</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Things that move</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 89: Doors and Lifts: The Hand and Things That Move</text>
+<rect x="40" y="120" width="1120" height="67" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="145" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="145" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">part is the clever field. It is the address of the height that moves: Sector.ceiling</text>
+<text x="105" y="171" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">for a door, Sector.floor for a lift.</text>
+<rect x="40" y="195" width="1120" height="93" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="220" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">How high does the door open? Up to the lowest ceiling of its neighbors, minus 4</text>
+<text x="105" y="246" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">units, so that a small edge can be seen. Lowest_Around looks at all lines of the</text>
+<text x="105" y="272" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">room for it.</text>
+<rect x="40" y="296" width="1120" height="93" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="321" font-family="'Courier New',monospace" font-size="20" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="321" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">After every little movement, Step_Mover asks: does the player still fit? That is</text>
+<text x="105" y="347" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">Can_Stand from the last chapter. If not, the old height comes back, and the state</text>
+<text x="105" y="373" font-family="'Courier New',monospace" font-size="20" fill="#c0c0c0" xml:space="preserve">becomes RISE.</text>
+<rect x="40" y="403" width="1120" height="333" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">struc Mover    </text>
+<text x="213.0" y="437" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; a moving door or lift, 40 bytes</text>
+<text x="60" y="458" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.sector:</text>
+<text x="60" y="480" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  resq      1  </text>
+<text x="213.0" y="480" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; address of the room, or 0</text>
+<text x="60" y="502" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.part:</text>
+<text x="60" y="524" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  resq      1  </text>
+<text x="213.0" y="524" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; address of the height that moves</text>
+<text x="60" y="545" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.state:</text>
+<text x="60" y="567" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  resd      1  </text>
+<text x="213.0" y="567" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; what it does now</text>
+<text x="60" y="589" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.speed:</text>
+<text x="60" y="611" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  resd      1  </text>
+<text x="213.0" y="611" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; units in one second</text>
+<text x="60" y="632" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.low:</text>
+<text x="60" y="654" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  resd      1  </text>
+<text x="213.0" y="654" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; lowest height</text>
+<text x="60" y="676" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.high:</text>
+<text x="60" y="698" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  resd      1  </text>
+<text x="213.0" y="698" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; greatest height</text>
+<text x="60" y="719" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 089</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

@@ -1,0 +1,85 @@
+{
+ "columns": [
+  "eax",
+  "ZF"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers eax"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 3",
+   "3",
+   "?"
+  ],
+  [
+   "pause",
+   "3",
+   "?"
+  ],
+  [
+   "dec eax",
+   "2",
+   "0"
+  ],
+  [
+   "jnz .main_Wait",
+   "2",
+   "0"
+  ],
+  [
+   "pause",
+   "2",
+   "0"
+  ],
+  [
+   "dec eax",
+   "1",
+   "0"
+  ],
+  [
+   "jnz .main_Wait",
+   "1",
+   "0"
+  ],
+  [
+   "pause",
+   "1",
+   "0"
+  ],
+  [
+   "dec eax",
+   "0",
+   "1"
+  ],
+  [
+   "jnz .main_Wait",
+   "0",
+   "1"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff6c32b1455 <main.main_Wait>:\tpause\n"
+  ],
+  [
+   "info registers eax",
+   "eax            0x3                 3\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax",
+   "eax            0x3                 3\n"
+  ]
+ ]
+}

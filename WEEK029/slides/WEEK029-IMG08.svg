@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="333" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">mask</text>
+<text x="384.5" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A number that chooses bits of another one.</text>
+<line x1="50" y1="178" x2="1150" y2="178" stroke="#1a1a2e"/>
+<text x="60" y="209" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">to set, to clear</text>
+<text x="384.5" y="209" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">To make a bit 1, to make it 0.</text>
+<line x1="50" y1="226" x2="1150" y2="226" stroke="#1a1a2e"/>
+<text x="60" y="257" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">test</text>
+<text x="384.5" y="257" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Calculates AND and keeps only the flags.</text>
+<line x1="50" y1="275" x2="1150" y2="275" stroke="#1a1a2e"/>
+<text x="60" y="306" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">shift</text>
+<text x="384.5" y="306" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Moves all bits to the side.</text>
+<line x1="50" y1="323" x2="1150" y2="323" stroke="#1a1a2e"/>
+<text x="60" y="354" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">sar</text>
+<text x="384.5" y="354" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Shifts to the right and keeps the sign.</text>
+<line x1="50" y1="372" x2="1150" y2="372" stroke="#1a1a2e"/>
+<text x="60" y="403" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">to pack, to unpack</text>
+<text x="384.5" y="403" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">To put several small things into one number,</text>
+<text x="384.5" y="437" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">and to take them out.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 029</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">08</text>
+</svg>

@@ -1,0 +1,50 @@
+{
+ "columns": [
+  "rip",
+  "eax"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers eax rip"
+ ],
+ "rows": [
+  [
+   "",
+   "main",
+   "?"
+  ],
+  [
+   "mov eax, 1",
+   "main+5",
+   "1"
+  ],
+  [
+   "jmp .main_Far",
+   ".main_Far",
+   "1"
+  ],
+  [
+   "add eax, 1",
+   ".main_Far+3",
+   "2"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7d9a21455 <main+5>:\tjmp    0x7ff7d9a2145c <main.main_Far>\n"
+  ],
+  [
+   "info registers eax rip",
+   "eax            0x1                 1\nrip            0x7ff7d9a21455      0x7ff7d9a21455 <main+5>\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax rip",
+   "eax            0x1                 1\nrip            0x7ff7d9a2145c      0x7ff7d9a2145c <main.main_Far>\n"
+  ]
+ ]
+}

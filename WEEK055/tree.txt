@@ -1,0 +1,2 @@
+20 30 40 50 70 80 90 
+found 1 after 3 questions

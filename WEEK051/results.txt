@@ -1,0 +1,9 @@
+room 0
+grow 0
+places 0
+order 0
+broken 3221225477
+fixed 0
+copy_text 0
+table 0
+bullets 0

@@ -1,0 +1,17 @@
+Type n, s, w, e to walk, t to take, b for the bag, q to quit.
+
+== Lobby ==
+A dead screen. Rain at the window.
+
+== Corridor ==
+Cables hang from the ceiling. Somewhere a fan runs.
+
+== Storage ==
+Shelves full of old computers.
+You see a flashlight.
+
+== Roof ==
+Wind, and the lights of the city.
+You see a radio.
+You take a radio.
+You carry a radio.

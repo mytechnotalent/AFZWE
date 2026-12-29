@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">malloc and free</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 51: The Heap: malloc, free and Four Classic Mistakes</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The room has no name. No label in your source code leads to it.</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The address in rbx is the only way. If you lose it, the room</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">still exists, but nobody can reach it any more.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The address always is a multiple of 16. So every kind of data</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">can lie there. What is in the room at the start? Nobody knows.</text>
+<rect x="40" y="355" width="1120" height="376" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="389" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="410" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      rbx                  </text>
+<text x="396.7" y="410" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="432" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 32              </text>
+<text x="396.7" y="432" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="454" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ecx, 12              </text>
+<text x="396.7" y="454" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the size in bytes</text>
+<text x="60" y="476" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      malloc               </text>
+<text x="396.7" y="476" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; ask for a room</text>
+<text x="60" y="497" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  cmp       rax, 0               </text>
+<text x="396.7" y="497" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; was there no room?</text>
+<text x="60" y="519" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  je        .main_Pop_Registers  </text>
+<text x="396.7" y="519" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; then stop</text>
+<text x="60" y="541" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rbx, rax             </text>
+<text x="396.7" y="541" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; keep the address</text>
+<text x="60" y="563" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       dword [rbx], 30      </text>
+<text x="396.7" y="563" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; store the first number</text>
+<text x="60" y="584" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       dword [rbx+4], 12    </text>
+<text x="396.7" y="584" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; store the second number</text>
+<text x="60" y="606" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       dword [rbx+8], 42    </text>
+<text x="396.7" y="606" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; store the sum</text>
+<text x="60" y="628" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       edx, [rbx]           </text>
+<text x="396.7" y="628" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the first number</text>
+<text x="60" y="650" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r8d, [rbx+4]         </text>
+<text x="396.7" y="650" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the second number</text>
+<text x="60" y="671" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       r9d, [rbx+8]         </text>
+<text x="396.7" y="671" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the sum</text>
+<text x="60" y="693" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text]          </text>
+<text x="396.7" y="693" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="715" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 051</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

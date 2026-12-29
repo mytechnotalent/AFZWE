@@ -1,0 +1,74 @@
+{
+ "columns": [
+  "edx:u",
+  "eax:u",
+  "ecx",
+  "CF"
+ ],
+ "step": 3,
+ "ask": [
+  "info registers edx eax ecx eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 3000000000",
+   "?",
+   "3000000000",
+   "?",
+   "?"
+  ],
+  [
+   "mov ecx, 2",
+   "?",
+   "3000000000",
+   "2",
+   "?"
+  ],
+  [
+   "mul ecx",
+   "1",
+   "1705032704",
+   "2",
+   "1"
+  ],
+  [
+   "mov eax, 7",
+   "1",
+   "7",
+   "2",
+   "1"
+  ],
+  [
+   "mul ecx",
+   "0",
+   "14",
+   "2",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff78239145a <main+10>:\tmul    ecx\n"
+  ],
+  [
+   "info registers edx eax ecx eflags",
+   "edx            0x79dd30            7986480\neax            0xb2d05e00          -1294967296\necx            0x2                 2\neflags         0x206               [ PF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers edx eax ecx eflags",
+   "edx            0x1                 1\neax            0x65a0bc00          1705032704\necx            0x2                 2\neflags         0xa07               [ CF PF IF OF ]\n"
+  ]
+ ]
+}

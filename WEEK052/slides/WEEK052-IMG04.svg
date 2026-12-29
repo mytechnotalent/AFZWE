@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Giving</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 52: Build Your Own Heap: A Tiny Allocator and a Label on Every Room</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Someone wants 40 bytes. With the header that is 56, rounded up</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">64. The function walks from header to header until it finds a</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">free piece that is large enough.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Read the last line but one. The function returns the address</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">behind the header. The caller never learns that there are notes</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">in front of the room.</text>
+<rect x="40" y="389" width="1120" height="356" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="428" font-family="'Courier New',monospace" font-size="23.3" fill="#00d4ff" xml:space="preserve">.Give_Look:</text>
+<text x="60" y="457" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  cmp       qword [rax+Piece.free], 0  </text>
+<text x="605.3" y="457" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; does somebody use it?</text>
+<text x="60" y="487" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  je        .Give_Next                 </text>
+<text x="605.3" y="487" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; yes, go on</text>
+<text x="60" y="517" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  cmp       [rax+Piece.size], r10      </text>
+<text x="605.3" y="517" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; is it large enough?</text>
+<text x="60" y="547" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  jae       .Give_Found                </text>
+<text x="605.3" y="547" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; yes, take it</text>
+<text x="60" y="577" font-family="'Courier New',monospace" font-size="23.3" fill="#00d4ff" xml:space="preserve">.Give_Next:</text>
+<text x="60" y="607" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  add       rax, [rax+Piece.size]      </text>
+<text x="605.3" y="607" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; go to the next piece</text>
+<text x="60" y="636" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  cmp       rax, r11                   </text>
+<text x="605.3" y="636" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; is this the end?</text>
+<text x="60" y="666" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  jb        .Give_Look                 </text>
+<text x="605.3" y="666" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; no, look at it</text>
+<text x="60" y="696" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  xor       eax, eax                   </text>
+<text x="605.3" y="696" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; there is no room</text>
+<text x="60" y="726" font-family="'Courier New',monospace" font-size="23.3" fill="#c0c0c0" xml:space="preserve">  ret                                  </text>
+<text x="605.3" y="726" font-family="'Courier New',monospace" font-size="23.3" fill="#888" xml:space="preserve">; return to caller</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 052</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

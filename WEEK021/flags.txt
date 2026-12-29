@@ -1,0 +1,5 @@
+  1 +   2 =   3   CF 0  ZF 0  SF 0  OF 0
+200 + 100 =  44   CF 1  ZF 0  SF 0  OF 0
+100 + 100 = 200   CF 0  ZF 0  SF 1  OF 1
+251 +   5 =   0   CF 1  ZF 1  SF 0  OF 0
+128 + 128 =   0   CF 1  ZF 1  SF 0  OF 1

@@ -1,0 +1,7 @@
+things 0
+broken 0
+fixed 0
+turn 0
+barrels 0
+smoke 0
+magnet 0

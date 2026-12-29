@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">What switching costs</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 2: Electricity and Switches: How a Transistor Becomes a One and a Zero</text>
+<rect x="40" y="120" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The gate of a transistor is like a tiny bucket. To</text>
+<text x="105" y="202" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">turn it on, electrons must be moved, and to turn it</text>
+<text x="105" y="243" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">off, they must move again. This has two results that</text>
+<text x="105" y="285" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">you can feel.</text>
+<rect x="40" y="323" width="1120" height="149" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="363" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="363" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Time. Moving charge takes time, for one transistor</text>
+<text x="105" y="405" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">only some millionths of a millionth of a second. But</text>
+<text x="105" y="446" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">signals go through many transistors in a row.</text>
+<rect x="40" y="485" width="1120" height="190" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="525" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="525" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Heat. Each move costs a little energy, and it</text>
+<text x="105" y="566" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">becomes heat. A few billion transistors, several</text>
+<text x="105" y="608" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">billion times in a second: that is why the fan</text>
+<text x="105" y="650" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">starts when you play a game.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 002</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

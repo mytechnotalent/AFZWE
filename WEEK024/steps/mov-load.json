@@ -1,0 +1,54 @@
+{
+ "columns": [
+  "eax",
+  "[Number]:dw"
+ ],
+ "step": 1,
+ "ask": [
+  "info registers eax",
+  "x/1dw &Number"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "100"
+  ],
+  [
+   "mov eax, [Number]",
+   "100",
+   "100"
+  ],
+  [
+   "mov eax, 5",
+   "5",
+   "100"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff661421450 <main>:\tmov    eax,DWORD PTR [rip+0x1baa]        # 0x7ff661423000 <__data_start__>\n"
+  ],
+  [
+   "info registers eax",
+   "eax            0x61427170          1631744368\n"
+  ],
+  [
+   "x/1dw &Number",
+   "0x7ff661423000 <__data_start__>:\t100\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax",
+   "eax            0x64                100\n"
+  ],
+  [
+   "x/1dw &Number",
+   "0x7ff661423000 <__data_start__>:\t100\n"
+  ]
+ ]
+}

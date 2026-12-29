@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Ten times one tenth</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 60: Floating-Point Numbers: xmm Registers, Rounding and Converting</text>
+<rect x="40" y="120" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A float has 24 exact bits. For whole numbers up to 16,777,216 it is exact,</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">and then the gaps begin. 16,777,216 + 1 is 16,777,216 again. The 1 is simply</text>
+<text x="105" y="205" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">lost.</text>
+<rect x="40" y="231" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">comiss and ucomiss compare two floats and set the flags. They are nearly the</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">same. Only for “not a number” comiss can raise an alarm, and ucomiss stays</text>
+<text x="105" y="316" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">calm.</text>
+<rect x="40" y="342" width="1120" height="45" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="370" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Flags it changes: CF, ZF and PF. SF and OF become 0.</text>
+<rect x="40" y="402" width="1120" height="333" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="436" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="457" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="479" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 40        </text>
+<text x="335.4" y="479" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="501" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xorps     xmm0, xmm0     </text>
+<text x="335.4" y="501" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; nothing is added yet</text>
+<text x="60" y="523" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       ecx, 10        </text>
+<text x="335.4" y="523" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; ten times</text>
+<text x="60" y="544" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Next:</text>
+<text x="60" y="566" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  addss     xmm0, [Tenth]  </text>
+<text x="335.4" y="566" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; add one tenth</text>
+<text x="60" y="588" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  dec       ecx            </text>
+<text x="335.4" y="588" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; one time less</text>
+<text x="60" y="610" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  jnz       .main_Next     </text>
+<text x="335.4" y="610" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; repeat for all</text>
+<text x="60" y="631" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Compare:</text>
+<text x="60" y="653" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  xor       r8d, r8d       </text>
+<text x="335.4" y="653" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; expect that they are different</text>
+<text x="60" y="675" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  ucomiss   xmm0, [One]    </text>
+<text x="335.4" y="675" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; compare with 1</text>
+<text x="60" y="697" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sete      r8b            </text>
+<text x="335.4" y="697" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; 1 if both are equal</text>
+<text x="60" y="718" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 060</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">A million pixels</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 85: Light and Shaders: A Program Inside the Graphics Card</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Our window has 640 × 400 = 256,000 points. On a large screen it</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">is 8 million. And that 60 times per second, with 10 or 20</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">calculations for each point.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The small programs for these lanes are called shaders. “To</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">shade” means to give light and shadow.</text>
+<rect x="40" y="355" width="1120" height="358" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="388" font-family="'Courier New',monospace" font-size="25" fill="#00ff41" xml:space="preserve"></text>
+<text x="420.6" y="388" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">Processor</text>
+<text x="781.2" y="388" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">Graphics card</text>
+<line x1="50" y1="404" x2="1150" y2="404" stroke="#1a1a2e"/>
+<text x="60" y="433" font-family="'Courier New',monospace" font-size="25" fill="#00ff41" xml:space="preserve">How many calculate at</text>
+<text x="60" y="464" font-family="'Courier New',monospace" font-size="25" fill="#00ff41" xml:space="preserve">once?</text>
+<text x="420.6" y="433" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">a few cores</text>
+<text x="781.2" y="433" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">thousands of small</text>
+<text x="781.2" y="464" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">lanes</text>
+<line x1="50" y1="480" x2="1150" y2="480" stroke="#1a1a2e"/>
+<text x="60" y="509" font-family="'Courier New',monospace" font-size="25" fill="#00ff41" xml:space="preserve">How quick is each one?</text>
+<text x="420.6" y="509" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">very</text>
+<text x="781.2" y="509" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">medium</text>
+<line x1="50" y1="525" x2="1150" y2="525" stroke="#1a1a2e"/>
+<text x="60" y="554" font-family="'Courier New',monospace" font-size="25" fill="#00ff41" xml:space="preserve">What is it good at?</text>
+<text x="420.6" y="554" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">many different things,</text>
+<text x="420.6" y="585" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">one after the other</text>
+<text x="781.2" y="554" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">the same thing, a</text>
+<text x="781.2" y="585" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">million times</text>
+<line x1="50" y1="602" x2="1150" y2="602" stroke="#1a1a2e"/>
+<text x="60" y="630" font-family="'Courier New',monospace" font-size="25" fill="#00ff41" xml:space="preserve">Compare it with</text>
+<text x="420.6" y="630" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">a few clever</text>
+<text x="420.6" y="662" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">craftspeople</text>
+<text x="781.2" y="630" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">a stadium full of</text>
+<text x="781.2" y="662" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">people with pocket</text>
+<text x="781.2" y="693" font-family="'Courier New',monospace" font-size="25" fill="#c0c0c0" xml:space="preserve">calculators</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 085</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

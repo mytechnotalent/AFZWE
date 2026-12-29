@@ -1,0 +1,7 @@
+light 0
+night 0
+fog 0
+broken 0
+fixed 0
+poster 0
+lamp 0

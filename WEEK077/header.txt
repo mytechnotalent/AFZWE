@@ -1,0 +1,12 @@
+PWAD with 11 lumps, directory at 7656
+MAP01     place    12  size     0
+THINGS    place    12  size   210
+LINEDEFS  place   222  size  1050
+SIDEDEFS  place  1272  size  2370
+VERTEXES  place  3642  size   316
+SEGS      place  3958  size  1404
+SSECTORS  place  5362  size   136
+NODES     place  5498  size   924
+SECTORS   place  6422  size   416
+REJECT    place  6838  size    32
+BLOCKMAP  place  6870  size   786

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">A row of switches</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 28: Bits: and, or, xor, not and Masks</text>
+<rect x="40" y="120" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="149" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="149" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">test is to and what cmp is to sub. It calculates the AND, sets the flags</text>
+<text x="105" y="179" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">and throws the result away. If the bit is 0, the result is 0, and ZF</text>
+<text x="105" y="209" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">becomes 1.</text>
+<rect x="40" y="236" width="1120" height="47" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="265" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="265" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">The | in the last line is an OR that NASM calculates.</text>
+<rect x="40" y="292" width="1120" height="77" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="321" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="321" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">Why or and not add? If the player already has the red key, add would turn</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">4 into 8, and that is another bit. or can be done twice without damage.</text>
+<rect x="40" y="385" width="1120" height="132" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="427" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">KEY_BLUE                      equ 1  </text>
+<text x="659.5" y="427" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; bit 0</text>
+<text x="60" y="461" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">KEY_YELLOW                    equ 2  </text>
+<text x="659.5" y="461" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; bit 1</text>
+<text x="60" y="496" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">KEY_RED                       equ 4  </text>
+<text x="659.5" y="496" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; bit 2</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 028</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

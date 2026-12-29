@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">imul: the one you will use</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 26: Multiplying: imul, mul and Results in Two Registers</text>
+<rect x="40" y="120" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The i stands for integer, a whole number with a sign. But you can also use</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">it for numbers without a sign.</text>
+<rect x="40" y="202" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="230" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="230" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Multiplies, and minds the sign. With two operands the product replaces the</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">first one. With three operands the first one gets the product of the other</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">two.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Flags it changes: CF and OF are 1 if the result did not fit. ZF and SF mean</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">nothing.</text>
+<rect x="40" y="402" width="1120" height="202" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Instruction</text>
+<text x="368.3" y="437" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Meaning</text>
+<line x1="50" y1="455" x2="1150" y2="455" stroke="#1a1a2e"/>
+<text x="60" y="486" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">imul eax, ecx</text>
+<text x="368.3" y="486" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">eax becomes eax × ecx</text>
+<line x1="50" y1="503" x2="1150" y2="503" stroke="#1a1a2e"/>
+<text x="60" y="534" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">imul eax, ecx, 12</text>
+<text x="368.3" y="534" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">eax becomes ecx × 12, and ecx stays</text>
+<line x1="50" y1="552" x2="1150" y2="552" stroke="#1a1a2e"/>
+<text x="60" y="583" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">imul eax, [Width]</text>
+<text x="368.3" y="583" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">eax becomes eax × the number in memory</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 026</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

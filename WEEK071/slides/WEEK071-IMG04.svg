@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Many files, one program</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 71: The 3D Engine: The Plan, Many Files and the First Window</text>
+<rect x="40" y="120" width="1120" height="77" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="149" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="149" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">Until now, each of your programs was one file. With 7802 lines that would</text>
+<text x="105" y="179" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">be no fun: you would search for hours. So every part gets its own file.</text>
+<rect x="40" y="206" width="1120" height="77" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="235" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="235" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">If global is missing, NASM is happy with both files, because it only sees</text>
+<text x="105" y="265" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">one at a time. The linker complains: “undefined reference to Sine”.</text>
+<rect x="40" y="292" width="1120" height="77" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="321" font-family="'Courier New',monospace" font-size="23" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="321" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">Some things are needed in every file: the size of the window, the colors,</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="23" fill="#c0c0c0" xml:space="preserve">and the structs from chapter 36. Would you type them 19 times?</text>
+<rect x="40" y="385" width="1120" height="173" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="420" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">global Sine</text>
+<text x="271.0" y="420" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">in the file that has the function: “Others may use</text>
+<text x="271.0" y="454" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">this name.”</text>
+<line x1="50" y1="471" x2="1150" y2="471" stroke="#1a1a2e"/>
+<text x="60" y="502" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">extern Sine</text>
+<text x="271.0" y="502" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">in the file that wants it: “This name comes from</text>
+<text x="271.0" y="536" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">somewhere else.”</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 071</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

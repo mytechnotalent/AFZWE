@@ -1,0 +1,12 @@
+list 0
+sizes 0
+highest 0
+insert 0
+grid 0
+order 0
+gaps 0
+broken 0
+fixed 0
+reverse 0
+count 0
+walls 0

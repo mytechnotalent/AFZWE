@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">One function for five lists</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 78: The Map: Vertexes, Linedefs, Sidedefs, Sectors and Things</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Every list is read in the same way: find the lump, divide its</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">size by the size of an entry, get memory, and call a small</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">function for each entry.</text>
+<rect x="40" y="251" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Compare with the last chapter: 1050 bytes of linedefs / 14 = 75.</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">It fits.</text>
+<rect x="40" y="355" width="1120" height="158" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="395" font-family="'Courier New',monospace" font-size="25.3" fill="#00d4ff" xml:space="preserve">Vertex_List:</text>
+<text x="60" y="428" font-family="'Courier New',monospace" font-size="25.3" fill="#c0c0c0" xml:space="preserve">  dq        "VERTEXES", Read_Vertex, 0  </text>
+<text x="667.3" y="428" font-family="'Courier New',monospace" font-size="25.3" fill="#888" xml:space="preserve">; name and reader, no items yet</text>
+<text x="60" y="460" font-family="'Courier New',monospace" font-size="25.3" fill="#c0c0c0" xml:space="preserve">  dd        0, 4, Vertex_size, 0        </text>
+<text x="667.3" y="460" font-family="'Courier New',monospace" font-size="25.3" fill="#888" xml:space="preserve">; count, bytes there and here</text>
+<text x="60" y="492" font-family="'Courier New',monospace" font-size="25.3" fill="#00d4ff" xml:space="preserve">Sector_List:</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 078</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Four classic mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 51: The Heap: malloc, free and Four Classic Mistakes</text>
+<rect x="40" y="120" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">1. The leak. A room is never given back. The program works, but it</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">needs more and more memory. After three hours the game stutters, and</text>
+<text x="105" y="212" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">then it dies.</text>
+<rect x="40" y="241" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="271" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">2. Use after free. You gave the room back, but you still use its</text>
+<text x="105" y="302" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">address. Perhaps the old number is still there. Perhaps another room</text>
+<text x="105" y="334" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">lies there now.</text>
+<rect x="40" y="362" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="392" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="392" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">3. Double free. You give the same room back two times. The lists</text>
+<text x="105" y="424" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">inside the heap become wrong, and the program breaks later at a</text>
+<text x="105" y="455" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">completely different place.</text>
+<rect x="40" y="484" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="514" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="514" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">4. Too far. You write behind the end of the room. There lie the notes</text>
+<text x="105" y="545" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">of the heap itself, as you will see in the next chapter. Again the</text>
+<text x="105" y="576" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">crash comes later.</text>
+<rect x="40" y="605" width="1120" height="112" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="635" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="635" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Good programs have a simple rule against all four: every room has</text>
+<text x="105" y="666" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">exactly one owner. Write into the comment of a function who has to</text>
+<text x="105" y="697" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">give the room back.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 051</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

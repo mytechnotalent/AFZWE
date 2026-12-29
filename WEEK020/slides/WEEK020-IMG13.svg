@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="318" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">two's complement</text>
+<text x="352.1" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The way to store numbers below zero. The highest</text>
+<text x="352.1" y="194" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">place has a value below zero.</text>
+<line x1="50" y1="211" x2="1150" y2="211" stroke="#1a1a2e"/>
+<text x="60" y="242" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">signed, unsigned</text>
+<text x="352.1" y="242" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">With a sign and without a sign.</text>
+<line x1="50" y1="260" x2="1150" y2="260" stroke="#1a1a2e"/>
+<text x="60" y="291" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">sign bit</text>
+<text x="352.1" y="291" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The highest bit. It is 1 for numbers below zero.</text>
+<line x1="50" y1="309" x2="1150" y2="309" stroke="#1a1a2e"/>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">sign extend</text>
+<text x="352.1" y="340" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">To fill new places with copies of the sign bit.</text>
+<line x1="50" y1="357" x2="1150" y2="357" stroke="#1a1a2e"/>
+<text x="60" y="388" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">movsx</text>
+<text x="352.1" y="388" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Copies a small number into a large register and</text>
+<text x="352.1" y="422" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">keeps its sign.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 020</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">13</text>
+</svg>

@@ -1,0 +1,12 @@
+clock 0
+wide 0
+crash 3221225620
+change 0
+order 2
+gaps 100
+trace 7
+broken forever
+fixed 30
+seconds 205
+digits 12
+tile 83

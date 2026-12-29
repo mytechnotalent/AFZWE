@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">When there is only one register</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 18: Encoding: How an Instruction Becomes Bytes</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">add eax, 3 has one register and a number. So the field reg would</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">be empty. It is used for something else: it says which</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">calculation is meant.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">NASM looks at your number and takes the shorter form by itself.</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">“Fits into one byte” means here from −128 to 127. You will</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">understand that after chapter 16.</text>
+<rect x="40" y="389" width="1120" height="105" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="424" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">000</text>
+<text x="141.1" y="424" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">001</text>
+<text x="222.3" y="424" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">010</text>
+<text x="303.4" y="424" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">011</text>
+<text x="384.5" y="424" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">100</text>
+<text x="465.7" y="424" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">101</text>
+<text x="546.8" y="424" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">110</text>
+<text x="627.9" y="424" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">111</text>
+<line x1="50" y1="442" x2="1150" y2="442" stroke="#1a1a2e"/>
+<text x="60" y="473" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">add</text>
+<text x="141.1" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">or</text>
+<text x="222.3" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">adc</text>
+<text x="303.4" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">sbb</text>
+<text x="384.5" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">and</text>
+<text x="465.7" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">sub</text>
+<text x="546.8" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">xor</text>
+<text x="627.9" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">cmp</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 018</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">06</text>
+</svg>

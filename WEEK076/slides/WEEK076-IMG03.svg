@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">A cube</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 76: Projection: What Is Behind Us, a Cube and the Graphics Card</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">The cube doesn't move. The eye walks around it, always 220 units</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">away, and looks to the middle.</text>
+<rect x="40" y="224" width="1120" height="477" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="266" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">Cube_Corners:</text>
+<text x="60" y="300" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        -50.0, -50.0, -50.0     </text>
+<text x="643.3" y="300" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; corner 0, below</text>
+<text x="60" y="335" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        50.0, -50.0, -50.0      </text>
+<text x="643.3" y="335" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; corner 1, below</text>
+<text x="60" y="369" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        50.0, 50.0, -50.0       </text>
+<text x="643.3" y="369" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; corner 2, below</text>
+<text x="60" y="404" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        -50.0, 50.0, -50.0      </text>
+<text x="643.3" y="404" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; corner 3, below</text>
+<text x="60" y="438" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        -50.0, -50.0, 50.0      </text>
+<text x="643.3" y="438" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; corner 4, above</text>
+<text x="60" y="473" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        50.0, -50.0, 50.0       </text>
+<text x="643.3" y="473" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; corner 5, above</text>
+<text x="60" y="508" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        50.0, 50.0, 50.0        </text>
+<text x="643.3" y="508" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; corner 6, above</text>
+<text x="60" y="542" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  dd        -50.0, 50.0, 50.0       </text>
+<text x="643.3" y="542" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; corner 7, above</text>
+<text x="60" y="577" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">Cube_Edges:</text>
+<text x="60" y="611" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  db        0, 1, 1, 2, 2, 3, 3, 0  </text>
+<text x="643.3" y="611" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the lower square</text>
+<text x="60" y="646" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  db        4, 5, 5, 6, 6, 7, 7, 4  </text>
+<text x="643.3" y="646" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; the upper square</text>
+<text x="60" y="680" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  db        0, 4, 1, 5, 2, 6, 3, 7  </text>
+<text x="643.3" y="680" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; four edges between them</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 076</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

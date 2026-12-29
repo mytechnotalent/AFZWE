@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The chain</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 55: Linked Lists: Data That Points to Data</text>
+<rect x="40" y="120" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Think of a treasure hunt. On each piece of paper stands a word, and the</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">place of the next piece. The papers can lie anywhere in the city.</text>
+<rect x="40" y="202" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="230" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="230" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The instruction mov rbx, [rbx+Node.next] is worth a second look. It loads an</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">address from the place at which the address itself points. You go to the</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">next node.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The order of these lines is important. If you change First before you have</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">stored the old address, the whole rest of the chain is lost.</text>
+<rect x="40" y="402" width="1120" height="270" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="444" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">struc Node     </text>
+<text x="303.0" y="444" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; one part of the chain</text>
+<text x="60" y="478" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.next:</text>
+<text x="60" y="513" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  resq      1  </text>
+<text x="303.0" y="513" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; address of the next one, or 0</text>
+<text x="60" y="547" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">.number:</text>
+<text x="60" y="582" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  resd      1  </text>
+<text x="303.0" y="582" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; what it holds</text>
+<text x="60" y="616" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  alignb    8  </text>
+<text x="303.0" y="616" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; 4 empty bytes</text>
+<text x="60" y="651" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">endstruc</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 055</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

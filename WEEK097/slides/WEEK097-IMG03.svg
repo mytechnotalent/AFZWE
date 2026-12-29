@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">The same rooms</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 97: A Tour of the Real FighterVex: Reading a Large Program</text>
+<rect x="40" y="120" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Let us look at the four most interesting ideas.</text>
+<rect x="40" y="190" width="1120" height="515" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="211" font-family="'Courier New',monospace" font-size="15" font-weight="bold" fill="#00d4ff" xml:space="preserve">Your engine</text>
+<text x="249.3" y="211" font-family="'Courier New',monospace" font-size="15" font-weight="bold" fill="#00d4ff" xml:space="preserve">FighterVex</text>
+<text x="646.0" y="211" font-family="'Courier New',monospace" font-size="15" font-weight="bold" fill="#00d4ff" xml:space="preserve">What is more there</text>
+<line x1="50" y1="221" x2="1150" y2="221" stroke="#1a1a2e"/>
+<text x="60" y="238" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">wad.asm</text>
+<text x="249.3" y="238" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">wad.asm</text>
+<text x="646.0" y="238" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">up to 32 WADs; a map can bring its own pictures</text>
+<line x1="50" y1="248" x2="1150" y2="248" stroke="#1a1a2e"/>
+<text x="60" y="265" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">map.asm</text>
+<text x="249.3" y="265" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">map.asm</text>
+<text x="646.0" y="265" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">the same lists</text>
+<line x1="50" y1="275" x2="1150" y2="275" stroke="#1a1a2e"/>
+<text x="60" y="292" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">picture.asm</text>
+<text x="249.3" y="292" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">textures.asm, looks.asm</text>
+<text x="646.0" y="292" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">PNG and JPG files, animated walls, switches that</text>
+<text x="646.0" y="311" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">change</text>
+<line x1="50" y1="321" x2="1150" y2="321" stroke="#1a1a2e"/>
+<text x="60" y="338" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">wall.asm, floor.asm</text>
+<text x="249.3" y="338" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">mesh.asm</text>
+<text x="646.0" y="338" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">all surfaces are calculated once and stay on the</text>
+<text x="646.0" y="357" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">graphics card</text>
+<line x1="50" y1="366" x2="1150" y2="366" stroke="#1a1a2e"/>
+<text x="60" y="384" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">light.asm</text>
+<text x="249.3" y="384" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">view.asm, shaders</text>
+<text x="646.0" y="384" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">a sky, smooth edges, a picture with more points than</text>
+<text x="646.0" y="402" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">your screen has</text>
+<line x1="50" y1="412" x2="1150" y2="412" stroke="#1a1a2e"/>
+<text x="60" y="430" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">solid.asm</text>
+<text x="249.3" y="430" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">body.asm, grid.asm</text>
+<text x="646.0" y="430" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">only near lines are tested</text>
+<line x1="50" y1="439" x2="1150" y2="439" stroke="#1a1a2e"/>
+<text x="60" y="456" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">trace.asm</text>
+<text x="249.3" y="456" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">trace.asm, fight.asm</text>
+<text x="646.0" y="456" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">missiles, explosions, also floors and ceilings</text>
+<line x1="50" y1="466" x2="1150" y2="466" stroke="#1a1a2e"/>
+<text x="60" y="484" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">door.asm</text>
+<text x="249.3" y="484" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">movers.asm, keys.asm</text>
+<text x="646.0" y="484" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">keys, lines that work when you step over them</text>
+<line x1="50" y1="493" x2="1150" y2="493" stroke="#1a1a2e"/>
+<text x="60" y="510" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">thing.asm</text>
+<text x="249.3" y="510" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">sprites.asm, items.asm</text>
+<text x="646.0" y="510" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">all sprites in one go</text>
+<line x1="50" y1="520" x2="1150" y2="520" stroke="#1a1a2e"/>
+<text x="60" y="538" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">weapon.asm</text>
+<text x="249.3" y="538" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">weapons.asm</text>
+<text x="646.0" y="538" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">nine weapons</text>
+<line x1="50" y1="547" x2="1150" y2="547" stroke="#1a1a2e"/>
+<text x="60" y="564" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">enemy.asm</text>
+<text x="249.3" y="564" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">enemies.asm, noise.asm</text>
+<text x="646.0" y="564" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">all enemies of Doom II; noise goes from room to room</text>
+<line x1="50" y1="574" x2="1150" y2="574" stroke="#1a1a2e"/>
+<text x="60" y="592" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">health.asm</text>
+<text x="249.3" y="592" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">health.asm, hud.asm, exits.asm, menu.asm</text>
+<text x="646.0" y="592" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">a menu, a full screen, the next map</text>
+<line x1="50" y1="601" x2="1150" y2="601" stroke="#1a1a2e"/>
+<text x="60" y="618" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve">sound.asm</text>
+<text x="249.3" y="618" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">sound.asm, music.asm</text>
+<text x="646.0" y="618" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">many voices at once</text>
+<line x1="50" y1="628" x2="1150" y2="628" stroke="#1a1a2e"/>
+<text x="60" y="646" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve"></text>
+<text x="249.3" y="646" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">net.asm, events.asm, copies.asm, mates.asm</text>
+<text x="646.0" y="646" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">up to four players over a network</text>
+<line x1="50" y1="655" x2="1150" y2="655" stroke="#1a1a2e"/>
+<text x="60" y="672" font-family="'Courier New',monospace" font-size="15" fill="#00ff41" xml:space="preserve"></text>
+<text x="249.3" y="672" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">config.asm, options.asm</text>
+<text x="646.0" y="672" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">settings from a text file, and the test button of the</text>
+<text x="646.0" y="691" font-family="'Courier New',monospace" font-size="15" fill="#c0c0c0" xml:space="preserve">editor</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 097</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

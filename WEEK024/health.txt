@@ -1,0 +1,2 @@
+health 65  hits 1
+health 30  hits 2

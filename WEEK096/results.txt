@@ -1,0 +1,10 @@
+game 0
+list 0
+scope 0
+broken 0
+fixed 0
+board 0
+tone 0
+laser 0
+hit 0
+coin 0

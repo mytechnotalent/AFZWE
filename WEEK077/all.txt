@@ -1,0 +1,6 @@
+lumps so far: 3610
+MAP01 is entry 0
+lumps so far: 8970
+MAP01 is entry 0
+lumps so far: 8981
+MAP01 is entry 8970

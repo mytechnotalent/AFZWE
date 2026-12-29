@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Three short ones</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 19: Adding and Subtracting: add, sub, inc, dec and neg</text>
+<rect x="40" y="120" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">inc and dec are for counting. You will meet neg in the next</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">chapter.</text>
+<rect x="40" y="218" width="1120" height="53" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="250" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="250" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Adds 1. It has only one operand.</text>
+<rect x="40" y="281" width="1120" height="87" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="314" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="314" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">Flags it changes: it sets some. They have a chapter of their</text>
+<text x="105" y="348" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">own, chapter 17.</text>
+<rect x="40" y="385" width="1120" height="202" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="420" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Instruction</text>
+<text x="271.0" y="420" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">What it does</text>
+<text x="790.2" y="420" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">Name</text>
+<line x1="50" y1="438" x2="1150" y2="438" stroke="#1a1a2e"/>
+<text x="60" y="469" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">inc eax</text>
+<text x="271.0" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">adds 1</text>
+<text x="790.2" y="469" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">increment</text>
+<line x1="50" y1="486" x2="1150" y2="486" stroke="#1a1a2e"/>
+<text x="60" y="517" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">dec eax</text>
+<text x="271.0" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">subtracts 1</text>
+<text x="790.2" y="517" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">decrement</text>
+<line x1="50" y1="535" x2="1150" y2="535" stroke="#1a1a2e"/>
+<text x="60" y="566" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">neg eax</text>
+<text x="271.0" y="566" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">turns 5 into −5, and −5 into 5</text>
+<text x="790.2" y="566" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">negate</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 019</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">05</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Common mistakes</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 79: The Map: From Above and Standing Up in 3D</text>
+<rect x="40" y="120" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="160" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">movzx for places. X and Y have a sign. With movzx,</text>
+<text x="105" y="202" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">−64 becomes 65,472, and the corner is far away.</text>
+<rect x="40" y="240" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="280" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="280" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">movsx for numbers of entries. They have no sign.</text>
+<text x="105" y="322" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Here movzx is right.</text>
+<rect x="40" y="360" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="400" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="400" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The left side of a wall is used. back is 0 there.</text>
+<text x="105" y="442" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Always ask first.</text>
+<rect x="40" y="480" width="1120" height="107" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="520" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00ff41" xml:space="preserve">4</text>
+<text x="105" y="520" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">The lists are read in the wrong order. Then the</text>
+<text x="105" y="562" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">addresses point at lists that don't exist yet.</text>
+<rect x="40" y="600" width="1120" height="66" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="640" font-family="'Courier New',monospace" font-size="32" font-weight="bold" fill="#00d4ff" xml:space="preserve">5</text>
+<text x="105" y="640" font-family="'Courier New',monospace" font-size="32" fill="#c0c0c0" xml:space="preserve">Y isn't turned around. The map is a mirror picture.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 079</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

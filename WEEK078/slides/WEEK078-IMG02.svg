@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Five lists</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 78: The Map: Vertexes, Linedefs, Sidedefs, Sectors and Things</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">You make a thin room between two others. Its floor is higher</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">than a step, its ceiling lower. So you see through the gap, and</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">your legs don't get through.</text>
+<rect x="40" y="251" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="284" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="284" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">All numbers are words, 16 bits with a sign: from −32,768 to</text>
+<text x="105" y="318" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">32,767. A player is 56 units high, a door 128 wide. So a map can</text>
+<text x="105" y="351" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">be about 500 doors wide. That is enough.</text>
+<rect x="40" y="389" width="1120" height="356" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="418" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">Lump</text>
+<text x="192.2" y="418" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">In the editor</text>
+<text x="390.5" y="418" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">Bytes</text>
+<text x="483.1" y="418" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">What one entry says</text>
+<line x1="50" y1="433" x2="1150" y2="433" stroke="#1a1a2e"/>
+<text x="60" y="458" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">VERTEXES</text>
+<text x="192.2" y="458" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">vertex</text>
+<text x="390.5" y="458" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">4</text>
+<text x="483.1" y="458" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A corner: X and Y.</text>
+<line x1="50" y1="472" x2="1150" y2="472" stroke="#1a1a2e"/>
+<text x="60" y="498" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">LINEDEFS</text>
+<text x="192.2" y="498" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">linedef</text>
+<text x="390.5" y="498" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">14</text>
+<text x="483.1" y="498" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A line from one corner to another one. What does</text>
+<text x="483.1" y="525" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">it do? Which sides does it have?</text>
+<line x1="50" y1="539" x2="1150" y2="539" stroke="#1a1a2e"/>
+<text x="60" y="565" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">SIDEDEFS</text>
+<text x="192.2" y="565" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">sidedef</text>
+<text x="390.5" y="565" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">30</text>
+<text x="483.1" y="565" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">One side of a line: which pictures are on it, and</text>
+<text x="483.1" y="592" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">which room is there?</text>
+<line x1="50" y1="606" x2="1150" y2="606" stroke="#1a1a2e"/>
+<text x="60" y="632" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">SECTORS</text>
+<text x="192.2" y="632" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">sector</text>
+<text x="390.5" y="632" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">26</text>
+<text x="483.1" y="632" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">A room: how high are floor and ceiling, how</text>
+<text x="483.1" y="659" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">bright is it, which pictures?</text>
+<line x1="50" y1="674" x2="1150" y2="674" stroke="#1a1a2e"/>
+<text x="60" y="699" font-family="'Courier New',monospace" font-size="22" fill="#00ff41" xml:space="preserve">THINGS</text>
+<text x="192.2" y="699" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">thing</text>
+<text x="390.5" y="699" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">10</text>
+<text x="483.1" y="699" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Something that stands there: place, angle and</text>
+<text x="483.1" y="726" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">kind.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 078</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

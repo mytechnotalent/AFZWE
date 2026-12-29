@@ -1,0 +1,10 @@
+many 0
+wipe 0
+align 0
+library 0
+order 42
+broken 2
+fixed 42
+five 15
+box 0
+digit 0

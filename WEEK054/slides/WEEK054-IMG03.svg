@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Writing and reading</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 54: Files: Reading, Writing and Your Own Hex Viewer</text>
+<rect x="40" y="120" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">wb means write bytes, and it makes the file empty if it exists</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">already. rb means read bytes. The b is important on Windows.</text>
+<rect x="40" y="210" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">fopen returns 0 if it didn't work: the file doesn't exist, the disk is</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">full, or you have no right to use it. Always ask.</text>
+<rect x="40" y="300" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">In between the program sets the number in memory to 0. So 4,250 can</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">only come from the disk.</text>
+<rect x="40" y="396" width="1120" height="235" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="438" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">Name_File:</text>
+<text x="60" y="472" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  db        "score.dat", 0  </text>
+<text x="513.7" y="472" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; name of the file</text>
+<text x="60" y="507" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">Mode_Write:</text>
+<text x="60" y="541" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  db        "wb", 0         </text>
+<text x="513.7" y="541" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; write bytes, begin empty</text>
+<text x="60" y="576" font-family="'Courier New',monospace" font-size="27" fill="#00d4ff" xml:space="preserve">Mode_Read:</text>
+<text x="60" y="610" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">  db        "rb", 0         </text>
+<text x="513.7" y="610" font-family="'Courier New',monospace" font-size="27" fill="#888" xml:space="preserve">; read bytes</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 054</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">03</text>
+</svg>

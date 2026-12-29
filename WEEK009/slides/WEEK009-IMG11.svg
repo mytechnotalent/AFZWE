@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="483" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">main memory, RAM, DRAM</text>
+<text x="449.4" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The large memory of the computer. It keeps</text>
+<text x="449.4" y="194" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">bits as charge.</text>
+<line x1="50" y1="211" x2="1150" y2="211" stroke="#1a1a2e"/>
+<text x="60" y="242" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">capacitor</text>
+<text x="449.4" y="242" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A part that can hold charge.</text>
+<line x1="50" y1="260" x2="1150" y2="260" stroke="#1a1a2e"/>
+<text x="60" y="291" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">refresh</text>
+<text x="449.4" y="291" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Reading and writing back all cells before</text>
+<text x="449.4" y="325" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">their charge is lost.</text>
+<line x1="50" y1="342" x2="1150" y2="342" stroke="#1a1a2e"/>
+<text x="60" y="373" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">decoder</text>
+<text x="449.4" y="373" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A circuit that turns a number into one</text>
+<text x="449.4" y="407" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">wire that is on.</text>
+<line x1="50" y1="425" x2="1150" y2="425" stroke="#1a1a2e"/>
+<text x="60" y="456" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">address</text>
+<text x="449.4" y="456" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The number of a byte in memory.</text>
+<line x1="50" y1="473" x2="1150" y2="473" stroke="#1a1a2e"/>
+<text x="60" y="504" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">pointer</text>
+<text x="449.4" y="504" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">A number that is used as an address.</text>
+<line x1="50" y1="522" x2="1150" y2="522" stroke="#1a1a2e"/>
+<text x="60" y="553" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">little-endian</text>
+<text x="449.4" y="553" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">The lowest byte of a number comes first in</text>
+<text x="449.4" y="587" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">memory.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 009</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">11</text>
+</svg>

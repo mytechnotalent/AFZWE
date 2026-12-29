@@ -1,0 +1,74 @@
+{
+ "columns": [
+  "eax:b",
+  "ecx",
+  "ZF",
+  "SF"
+ ],
+ "step": 2,
+ "ask": [
+  "info registers eax eflags"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, 0b00000101",
+   "00000101",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "test eax, 0b00000100",
+   "00000101",
+   "?",
+   "0",
+   "0"
+  ],
+  [
+   "test eax, 0b00000010",
+   "00000101",
+   "?",
+   "1",
+   "0"
+  ],
+  [
+   "mov ecx, 0",
+   "00000101",
+   "0",
+   "1",
+   "0"
+  ],
+  [
+   "test ecx, ecx",
+   "00000101",
+   "0",
+   "1",
+   "0"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff73ee31455 <main+5>:\ttest   eax,0x4\n"
+  ],
+  [
+   "info registers eax eflags",
+   "eax            0x5                 5\neflags         0x206               [ PF IF ]\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "info registers eax eflags",
+   "eax            0x5                 5\neflags         0x202               [ IF ]\n"
+  ]
+ ]
+}

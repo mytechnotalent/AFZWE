@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">Two things it needs</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 42: Recursion: Functions That Call Themselves</text>
+<rect x="40" y="120" width="1120" height="121" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="152" font-family="'Courier New',monospace" font-size="26" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="152" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">There is nothing special about the call in the middle. The</text>
+<text x="105" y="186" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">processor doesn't know that the function calls itself. It pushes</text>
+<text x="105" y="220" font-family="'Courier New',monospace" font-size="26" fill="#c0c0c0" xml:space="preserve">a return address and jumps, as always.</text>
+<rect x="40" y="257" width="1120" height="487" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="295" font-family="'Courier New',monospace" font-size="22.4" fill="#00d4ff" xml:space="preserve">Factorial:</text>
+<text x="60" y="324" font-family="'Courier New',monospace" font-size="22.4" fill="#00d4ff" xml:space="preserve">.Factorial_Push_Registers:</text>
+<text x="60" y="352" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  push      rbx                       </text>
+<text x="570.8" y="352" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="381" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 32                   </text>
+<text x="570.8" y="381" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="410" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  mov       ebx, ecx                  </text>
+<text x="570.8" y="410" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; keep n</text>
+<text x="60" y="438" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  mov       eax, 1                    </text>
+<text x="570.8" y="438" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; the answer for 1</text>
+<text x="60" y="467" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  cmp       ebx, 1                    </text>
+<text x="570.8" y="467" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; is it the smallest case?</text>
+<text x="60" y="496" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  jle       .Factorial_Pop_Registers  </text>
+<text x="570.8" y="496" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; yes, return at once</text>
+<text x="60" y="524" font-family="'Courier New',monospace" font-size="22.4" fill="#00d4ff" xml:space="preserve">.Factorial_Smaller:</text>
+<text x="60" y="553" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  lea       ecx, [rbx-1]              </text>
+<text x="570.8" y="553" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; load n - 1</text>
+<text x="60" y="582" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  call      Factorial                 </text>
+<text x="570.8" y="582" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; solve the smaller task</text>
+<text x="60" y="610" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  imul      eax, ebx                  </text>
+<text x="570.8" y="610" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; multiply its answer by n</text>
+<text x="60" y="639" font-family="'Courier New',monospace" font-size="22.4" fill="#00d4ff" xml:space="preserve">.Factorial_Pop_Registers:</text>
+<text x="60" y="668" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  add       rsp, 32                   </text>
+<text x="570.8" y="668" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; release the stack</text>
+<text x="60" y="696" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  pop       rbx                       </text>
+<text x="570.8" y="696" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; pop rbx from the stack</text>
+<text x="60" y="725" font-family="'Courier New',monospace" font-size="22.4" fill="#c0c0c0" xml:space="preserve">  ret                                 </text>
+<text x="570.8" y="725" font-family="'Courier New',monospace" font-size="22.4" fill="#888" xml:space="preserve">; return to caller</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 042</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">02</text>
+</svg>

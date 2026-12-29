@@ -1,0 +1,12 @@
+codes 0
+upper 0
+to_text 0
+compare 0
+utf8 0
+order 0
+broken 0
+fixed 0
+palindrome 0
+secret 0
+length8 0
+digits6 0

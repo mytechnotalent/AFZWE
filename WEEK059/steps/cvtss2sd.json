@@ -1,0 +1,49 @@
+{
+ "columns": [
+  "xmm0:f",
+  "xmm1:d1",
+  "xmm0:x1"
+ ],
+ "step": 2,
+ "ask": [
+  "print $xmm1.v2_double[0]"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [Number]",
+   "0.75",
+   "?",
+   "0x3F400000"
+  ],
+  [
+   "cvtss2sd xmm1, xmm0",
+   "0.75",
+   "0.75",
+   "0x3F400000"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff78bf31458 <main+8>:\tcvtss2sd xmm1,xmm0\n"
+  ],
+  [
+   "print $xmm1.v2_double[0]",
+   "$1 = 1.9104028324215891e+137\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm1.v2_double[0]",
+   "$2 = 0.75\n"
+  ]
+ ]
+}

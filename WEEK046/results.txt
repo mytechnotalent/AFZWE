@@ -1,0 +1,4 @@
+adventure 0
+larger 0
+drop 0
+locks 0

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">sub</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 19: Adding and Subtracting: add, sub, inc, dec and neg</text>
+<rect x="40" y="120" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="150" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="150" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">sub eax, 3 subtracts 3 from eax. The order matters: sub eax, ecx is</text>
+<text x="105" y="181" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">eax − ecx, and not the other way around.</text>
+<rect x="40" y="210" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="240" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="240" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">If you had 14 in the last line, you probably used an old number. Line</text>
+<text x="105" y="271" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">4 needs eax as it is after line 3. That is what tracing is for.</text>
+<rect x="40" y="300" width="1120" height="80" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="330" font-family="'Courier New',monospace" font-size="24" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="330" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">Subtracts the second operand from the first one. The order matters:</text>
+<text x="105" y="361" font-family="'Courier New',monospace" font-size="24" fill="#c0c0c0" xml:space="preserve">sub a, b is a − b.</text>
+<rect x="40" y="396" width="1120" height="251" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="431" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">After line</text>
+<text x="254.7" y="431" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">eax</text>
+<text x="335.9" y="431" font-family="'Courier New',monospace" font-size="27" font-weight="bold" fill="#00d4ff" xml:space="preserve">ecx</text>
+<line x1="50" y1="449" x2="1150" y2="449" stroke="#1a1a2e"/>
+<text x="60" y="480" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">1 and 2</text>
+<text x="254.7" y="480" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">10</text>
+<text x="335.9" y="480" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">4</text>
+<line x1="50" y1="497" x2="1150" y2="497" stroke="#1a1a2e"/>
+<text x="60" y="528" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">3</text>
+<text x="254.7" y="528" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">6</text>
+<text x="335.9" y="528" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">4</text>
+<line x1="50" y1="546" x2="1150" y2="546" stroke="#1a1a2e"/>
+<text x="60" y="577" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">4</text>
+<text x="254.7" y="577" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">6</text>
+<text x="335.9" y="577" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">10</text>
+<line x1="50" y1="594" x2="1150" y2="594" stroke="#1a1a2e"/>
+<text x="60" y="625" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">5</text>
+<text x="254.7" y="625" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">12</text>
+<text x="335.9" y="625" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">10</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 019</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>

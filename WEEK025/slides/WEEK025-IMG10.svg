@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">New Words</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Say each one in your own words</text>
+<rect x="40" y="125" width="1120" height="435" rx="8" fill="#12121a" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="160" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">db, dw, dd, dq</text>
+<text x="449.4" y="160" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Put values with 1, 2, 4 or 8 bytes into</text>
+<text x="449.4" y="194" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">memory.</text>
+<line x1="50" y1="211" x2="1150" y2="211" stroke="#1a1a2e"/>
+<text x="60" y="242" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">resb, resw, resd, resq</text>
+<text x="449.4" y="242" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Reserve room without a value.</text>
+<line x1="50" y1="260" x2="1150" y2="260" stroke="#1a1a2e"/>
+<text x="60" y="291" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">square brackets</text>
+<text x="449.4" y="291" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Use what lies at this address.</text>
+<line x1="50" y1="309" x2="1150" y2="309" stroke="#1a1a2e"/>
+<text x="60" y="340" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">lea</text>
+<text x="449.4" y="340" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Puts an address into a register and does</text>
+<text x="449.4" y="373" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">not read memory.</text>
+<line x1="50" y1="391" x2="1150" y2="391" stroke="#1a1a2e"/>
+<text x="60" y="422" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">load, store</text>
+<text x="449.4" y="422" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">Read from memory into a register, and</text>
+<text x="449.4" y="456" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">write back.</text>
+<line x1="50" y1="473" x2="1150" y2="473" stroke="#1a1a2e"/>
+<text x="60" y="504" font-family="'Courier New',monospace" font-size="27" fill="#00ff41" xml:space="preserve">aligned</text>
+<text x="449.4" y="504" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">At an address that can be divided by the</text>
+<text x="449.4" y="538" font-family="'Courier New',monospace" font-size="27" fill="#c0c0c0" xml:space="preserve">size.</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 025</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">10</text>
+</svg>

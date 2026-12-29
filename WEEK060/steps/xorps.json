@@ -1,0 +1,45 @@
+{
+ "columns": [
+  "xmm0:f",
+  "xmm0:x1"
+ ],
+ "step": 2,
+ "ask": [
+  "print $xmm0.v4_float"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?"
+  ],
+  [
+   "movss xmm0, [Speed]",
+   "2.5",
+   "0x40200000"
+  ],
+  [
+   "xorps xmm0, xmm0",
+   "0",
+   "0x00000000"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff754501458 <main+8>:\txorps  xmm0,xmm0\n"
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$1 = {2.5, 0, 0, 0}\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print $xmm0.v4_float",
+   "$2 = {0, 0, 0, 0}\n"
+  ]
+ ]
+}

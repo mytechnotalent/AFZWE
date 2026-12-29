@@ -1,0 +1,8 @@
+table 0
+unit 0
+sight 0
+broken 0
+fixed 0
+side 0
+cone 0
+hunter 0

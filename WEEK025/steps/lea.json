@@ -1,0 +1,82 @@
+{
+ "columns": [
+  "rcx:@Table",
+  "rdx:@Table",
+  "eax"
+ ],
+ "step": 3,
+ "ask": [
+  "print/x $rdx",
+  "print &Table"
+ ],
+ "rows": [
+  [
+   "",
+   "?",
+   "?",
+   "?"
+  ],
+  [
+   "lea rcx, [Table]",
+   "Table",
+   "?",
+   "?"
+  ],
+  [
+   "mov eax, [rcx]",
+   "Table",
+   "?",
+   "10"
+  ],
+  [
+   "lea rdx, [rcx+8]",
+   "Table",
+   "Table+8",
+   "10"
+  ],
+  [
+   "mov eax, [rdx]",
+   "Table",
+   "Table+8",
+   "30"
+  ],
+  [
+   "mov ecx, 5",
+   "?",
+   "Table+8",
+   "30"
+  ],
+  [
+   "lea eax, [rcx+rcx*4]",
+   "?",
+   "Table+8",
+   "25"
+  ]
+ ],
+ "talk": [
+  [
+   "x/i $rip",
+   "=> 0x7ff7c4e71459 <main+9>:\tlea    rdx,[rcx+0x8]\n"
+  ],
+  [
+   "print/x $rdx",
+   "$1 = 0x70dd30\n"
+  ],
+  [
+   "print &Table",
+   "$2 = (<data variable, no debug info> *) 0x7ff7c4e73000 <__data_start__>\n"
+  ],
+  [
+   "stepi",
+   ""
+  ],
+  [
+   "print/x $rdx",
+   "$3 = 0x7ff7c4e73008\n"
+  ],
+  [
+   "print &Table",
+   "$4 = (<data variable, no debug info> *) 0x7ff7c4e73000 <__data_start__>\n"
+  ]
+ ]
+}

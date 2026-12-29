@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 800" width="1200" height="800">
+<rect width="1200" height="800" fill="#0a0a0f"/>
+<text x="600" y="54" font-family="'Courier New',monospace" font-size="42" font-weight="bold" text-anchor="middle" fill="#00ff41" xml:space="preserve">What happens to the rest?</text>
+<text x="600" y="90" font-family="'Courier New',monospace" font-size="20" text-anchor="middle" fill="#888" xml:space="preserve">Week 17: Registers: One Box, Many Names from rax down to al</text>
+<rect x="40" y="120" width="1120" height="102" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="148" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00ff41" xml:space="preserve">1</text>
+<text x="105" y="148" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Is that a mistake of the processor? No, it was done on purpose, and it has</text>
+<text x="105" y="176" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">to do with chapter 10. A modern processor works on many instructions at</text>
+<text x="105" y="205" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">once.</text>
+<rect x="40" y="231" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="259" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#00d4ff" xml:space="preserve">2</text>
+<text x="105" y="259" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">In a game: Colors are bytes, so you often write to al. Then make sure that</text>
+<text x="105" y="287" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">you know what the rest holds.</text>
+<rect x="40" y="314" width="1120" height="74" rx="8" fill="#0f0f16" stroke="#1a1a2e" stroke-width="1"/>
+<text x="60" y="341" font-family="'Courier New',monospace" font-size="22" font-weight="bold" fill="#ffaa00" xml:space="preserve">3</text>
+<text x="105" y="341" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">Copies a small number into a larger register and fills the rest with zeros.</text>
+<text x="105" y="370" font-family="'Courier New',monospace" font-size="22" fill="#c0c0c0" xml:space="preserve">The second operand has 8 or 16 bits, the first one 32 or 64.</text>
+<rect x="40" y="402" width="1120" height="333" rx="8" fill="#0f0f16" stroke="#00ff41" stroke-width="2"/>
+<text x="60" y="436" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">main:</text>
+<text x="60" y="457" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Push_Registers:</text>
+<text x="60" y="479" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  push      rbx                      </text>
+<text x="437.5" y="479" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; push rbx to the stack</text>
+<text x="60" y="501" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  sub       rsp, 32                  </text>
+<text x="437.5" y="501" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; reserve space on the stack</text>
+<text x="60" y="523" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Byte:</text>
+<text x="60" y="544" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rbx, 0x1122334455667788  </text>
+<text x="437.5" y="544" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; fill all 64 bits</text>
+<text x="60" y="566" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       bl, 0xFF                 </text>
+<text x="437.5" y="566" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; write the lowest byte</text>
+<text x="60" y="588" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  lea       rcx, [Text_Bl]           </text>
+<text x="437.5" y="588" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load address of the line</text>
+<text x="60" y="610" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rdx, rbx                 </text>
+<text x="437.5" y="610" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; load the whole register</text>
+<text x="60" y="631" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  call      printf                   </text>
+<text x="437.5" y="631" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; show it</text>
+<text x="60" y="653" font-family="'Courier New',monospace" font-size="17" fill="#00d4ff" xml:space="preserve">.main_Word:</text>
+<text x="60" y="675" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       rbx, 0x1122334455667788  </text>
+<text x="437.5" y="675" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; fill all 64 bits again</text>
+<text x="60" y="697" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">  mov       bx, 0xFFFF               </text>
+<text x="437.5" y="697" font-family="'Courier New',monospace" font-size="17" fill="#888" xml:space="preserve">; write the lowest two bytes</text>
+<text x="60" y="718" font-family="'Courier New',monospace" font-size="17" fill="#c0c0c0" xml:space="preserve">...</text>
+<rect x="40" y="762" width="1120" height="1" fill="#00ff41" opacity="0.3"/>
+<text x="40" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">ASSEMBLER FROM ZERO // WEEK 017</text>
+<text text-anchor="end" x="1160" y="786" font-family="'Courier New',monospace" font-size="16" fill="#888" xml:space="preserve">04</text>
+</svg>
