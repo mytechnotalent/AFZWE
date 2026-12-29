@@ -23,6 +23,14 @@ By using this repository and course, you acknowledge and agree that:
 
 <br>
 
+# Today's Tutorial [December 29, 2026]
+## Lesson 397: RP2350 ARM Assembler Course (Chapter 27: gpio.s Part 1 — GPIO_Config)
+This lesson will teach GPIO config within the MCU.
+
+-> Click [HERE](https://github.com/mytechnotalent/RP2350-ARM-ASM-Tutorial/blob/main/CHAPTER-27.md) to read the lesson and see the code.
+
+<br>
+
 # Assembler from Zero (Windows Edition)
 A FREE comprehensive step-by-step x64 assembler course for Windows, from a light switch to your own 3D game engine. It is made for people who have never programmed. A 7th grader can follow it.
 
