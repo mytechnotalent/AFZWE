@@ -251,7 +251,7 @@ def check_script(text: str) -> Iterator[str]:
 
 
 #: Files without text, pictures and libraries.
-BINARY = {".png", ".a", ".wad", ".pdf"}
+BINARY = {".png", ".a", ".wad", ".pdf", ".pyc", ".obj", ".o", ".exe"}
 #: Check for each kind of file.
 CHECKS = {".asm": check_asm, ".inc": check_asm, ".py": check_python, ".ps1": check_script}
 
